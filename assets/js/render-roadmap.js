@@ -143,7 +143,7 @@ function setHeader(rdata) {
   const claim = init && (init.claims || []).find((c) => c.id === rdata.lead_ref.claim);
   const src = claim && DATA.sourceById.get(claim.source_id);
   lead.replaceChildren(document.createTextNode(rdata.lead + " "));
-  if (src) lead.append("Source: ", el("a", { href: `sources.html#src-${src.id}`, text: src.title }), ".");
+  if (src) lead.append("Source: ", el("a", { href: `sources.html#src-${encodeURIComponent(src.id)}`, text: src.title }), ".");
 }
 
 function buildFilters(rdata) {

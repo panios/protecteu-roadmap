@@ -178,7 +178,6 @@ export function el(tag, attrs = {}, children = []) {
     if (v == null) continue;
     if (k === "class") node.className = v;
     else if (k === "text") node.textContent = v;
-    else if (k === "html") node.innerHTML = v;
     else if (k === "dataset") Object.assign(node.dataset, v);
     else if (k.startsWith("on") && typeof v === "function") {
       node.addEventListener(k.slice(2).toLowerCase(), v);
@@ -208,14 +207,34 @@ export function statusBadge(status) {
   });
 }
 
-/** An external link to a primary source. Opens in a new tab, carries rel=noopener,
- *  shows a visible ↗ glyph (decorative), and appends a screen-reader-only
- *  "(opens in new tab)" so the behaviour is announced, not silent. */
+/** True only for absolute http(s) URLs. Rejects javascript:, data:, file:,
+ *  protocol-relative and malformed URLs — the defence that stops a tampered data
+ *  file from producing a clickable code-execution link. */
+export function isSafeHttpUrl(href) {
+  try {
+    const p = new URL(href).protocol;
+    return p === "http:" || p === "https:";
+  } catch {
+    return false;
+  }
+}
+
+/** An external link to a primary source. Opens in a new tab with
+ *  rel="noopener noreferrer" (no tabnabbing, no referrer leak), shows a visible ↗
+ *  glyph, and a screen-reader-only "(opens in new tab)". If the URL is not a valid
+ *  http(s) address it is rendered as plain text — never a clickable href — so a
+ *  malicious value injected via the JSON data can never be activated by a visitor. */
 export function extLink(href, label, extraClass = "") {
+  if (!isSafeHttpUrl(href)) {
+    return el("span", {
+      class: `ext-link-blocked${extraClass ? " " + extraClass : ""}`,
+      title: "Link omitted: source URL is not a valid http(s) address",
+    }, el("span", { text: label }));
+  }
   return el("a", {
     class: `ext-link${extraClass ? " " + extraClass : ""}`,
     href,
-    rel: "noopener",
+    rel: "noopener noreferrer",
     target: "_blank",
   }, [
     el("span", { text: label }),

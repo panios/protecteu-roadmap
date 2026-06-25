@@ -164,7 +164,7 @@
     "date": "2025-06-24",
     "date_precision": "day",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
-    "archive_url": "http://web.archive.org/web/20260228093946/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0349",
+    "archive_url": "https://web.archive.org/web/20260228093946/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0349",
     "is_primary": true,
     "note": "CELEX 52025DC0349. Use the HTML full text (https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349) for verbatim quotes. Six numbered chapters: data retention, lawful interception, digital forensics, decryption, standardisation, AI. Action list states 'deliver a technology roadmap on encryption (in Q2-2026)' and 'In 2025, the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate.'"
   },
@@ -177,7 +177,7 @@
     "date": "2025-06-24",
     "date_precision": "day",
     "url": "https://home-affairs.ec.europa.eu/news/commission-presents-roadmap-effective-and-lawful-access-data-law-enforcement-2025-06-24_en",
-    "archive_url": "http://web.archive.org/web/20260521071231/https://home-affairs.ec.europa.eu/news/commission-presents-roadmap-effective-and-lawful-access-data-law-enforcement-2025-06-24_en",
+    "archive_url": "https://web.archive.org/web/20260521071231/https://home-affairs.ec.europa.eu/news/commission-presents-roadmap-effective-and-lawful-access-data-law-enforcement-2025-06-24_en",
     "is_primary": true,
     "note": "DG Home announcement mirror of COM(2025) 349. Lists the six focus areas with key actions and target years; states 'In 2026, the Commission will present a Technology Roadmap on encryption...' and the Europol decryption capability 'from 2030'."
   },
@@ -411,7 +411,7 @@
     "date": "2025-12-04",
     "date_precision": "day",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0743",
-    "archive_url": "http://web.archive.org/web/20260217093600/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0743",
+    "archive_url": "https://web.archive.org/web/20260217093600/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0743",
     "is_primary": true,
     "note": "EU Drugs Strategy. Cover page verbatim: 'Brussels, 4.12.2025 / COM(2025) 743 final / ... on the EU Drugs Strategy'. The formal CELEX title does NOT contain a '2026-2030' year range; that label appears only on EUDA's catalogue filename. Document text says it is 'based on five pillars'. EUDA-hosted PDF mirror is Cloudflare-blocked; EUR-Lex is the canonical primary source."
   },
@@ -424,7 +424,7 @@
     "date": "2025-12-04",
     "date_precision": "day",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0744",
-    "archive_url": "http://web.archive.org/web/20260210145908/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0744",
+    "archive_url": "https://web.archive.org/web/20260210145908/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0744",
     "is_primary": true,
     "note": "EU Action Plan against drug trafficking. Cover page verbatim: 'Brussels, 4.12.2025 / COM(2025) 744 final / ... on the EU Action Plan against drug trafficking'. Formal title has no year range; body states it covers actions 'from 2026 to 2030'. Body enumerates Action 1 through Action 19 and 'six priority areas'. EUDA filename labels it '2026-on'."
   },
@@ -437,7 +437,7 @@
     "date": "2025-12-03",
     "date_precision": "day",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0747",
-    "archive_url": "http://web.archive.org/web/20260419174647/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025PC0747",
+    "archive_url": "https://web.archive.org/web/20260419174647/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025PC0747",
     "is_primary": true,
     "note": "Drug precursors proposal. Title confirmed from EUR-Lex bibliographic notice (CELEX 52025PC0747). Cover date is 3.12.2025 (one day before the 4 Dec package presentation) per EUDA filename and presented as part of the 4 Dec package. Full-text EUR-Lex page exceeded fetch size limit (not extracted verbatim); title and existence confirmed. Repeals Reg (EC) 273/2004 and 111/2005."
   },
@@ -489,7 +489,7 @@
     "date": "2025-12-04",
     "date_precision": "day",
     "url": "https://home-affairs.ec.europa.eu/news/commission-presents-new-eu-drugs-strategy-and-action-plan-against-drug-trafficking-2025-12-04_en",
-    "archive_url": "http://web.archive.org/web/20251231153748/https://home-affairs.ec.europa.eu/news/commission-presents-new-eu-drugs-strategy-and-action-plan-against-drug-trafficking-2025-12-04_en",
+    "archive_url": "https://web.archive.org/web/20251231153748/https://home-affairs.ec.europa.eu/news/commission-presents-new-eu-drugs-strategy-and-action-plan-against-drug-trafficking-2025-12-04_en",
     "is_primary": true,
     "note": "DG Home news mirror of the 4 Dec 2025 package. Used for structural corroboration (5 focus areas, six priority areas, precursors proposal). Does not display COM numbers or the operational-action count; rely on EUR-Lex and the presscorner print PDFs for those."
   },
