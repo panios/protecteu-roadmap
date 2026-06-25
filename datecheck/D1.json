@@ -1,0 +1,57 @@
+[
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "vat-data-access",
+    "milestone_id": "vat-proposal",
+    "label": "Proposal tabled (COM 2025/685)",
+    "claimed": "2025-11",
+    "source_id": "com-2025-685",
+    "verdict": "correct",
+    "correct_date": "2025-11",
+    "note": "Primary source COM(2025) 685 final (EUR-Lex CELEX 52025PC0685, HTML full text) cover page reads verbatim 'Brussels, 14.11.2025 / COM(2025) 685 final / 2025/0348 (CNS)'. The proposal was tabled 14 November 2025, so month 11 (November 2025) is correct. Claim c1 quote matches the cover dateline. Label honestly reflects a tabled proposal."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "vat-data-access",
+    "milestone_id": "vat-council",
+    "label": "ECOFIN Council position agreed",
+    "claimed": "2026-04",
+    "source_id": "dgtaxud-council-position-2026-05-05",
+    "verdict": "wrong",
+    "correct_date": "2026-05",
+    "note": "WRONG MONTH. The cited primary source (DG TAXUD news page, slug dated 2026-05-05) does NOT state '30 April 2026'; its opening sentence reads verbatim 'Today, Member States meeting at the ECOFIN Council agreed their position on the reform, largely maintaining the objectives and approach of the Commission proposal with some precisions.' 'Today' on a 5 May 2026 page = 5 May 2026. Independently confirmed: ECOFIN met on 5 May 2026 (consilium.europa.eu/en/meetings/ecofin/2026/05/05/) and the Council press release 'VAT fraud: Council agrees to strengthen cooperation with EU investigative bodies' is dated 5 May 2026; ECOFIN reached the general approach on 5 May 2026. The roadmap's month 4 (April) and the underlying claim c8 text's '30 April 2026' are unsupported by the cited source and appear conflated with a 30 April 2026 preparatory Presidency compromise document (Council doc ST-8538/26, dated 30 April 2026), which is not the date the Council agreed its position. Correct primary-sourced date: 2026-05 (5 May 2026)."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "vat-data-access",
+    "milestone_id": "vat-legacy",
+    "label": "EPPO/OLAF access to VIES, SURVEILLANCE & CESOP (proposed from Sep 2026)",
+    "claimed": "2026-09",
+    "source_id": "com-2025-685",
+    "verdict": "correct",
+    "correct_date": "2026-09",
+    "note": "Primary source COM(2025) 685 final new Article 49a(1) / 49b(1) state verbatim: (a) 'From 1 September 2026 until 30 June 2032, the information referred to in Article 17(1), points (a), (b) and (c)' [legacy VIES]; (b) 'From 1 September 2026, the information referred to in Article 17(1), points (e) and (f)' [SURVEILLANCE]; (c) 'From 1 September 2026, the information referred to in Article 24b(3)' [CESOP]. Article 2 confirms 'Article 1, points (1), (2), (4) and (5) shall apply from 1 September 2026.' So 1 Sep 2026 (month 9) is correct for legacy VIES + SURVEILLANCE + CESOP access. Label correctly flags it as 'proposed' (not-yet-adopted CNS file); honest."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "vat-data-access",
+    "milestone_id": "vat-central",
+    "label": "Access to central VIES (proposed from Jul 2030)",
+    "claimed": "2030-07",
+    "source_id": "com-2025-685",
+    "verdict": "correct",
+    "correct_date": "2030-07",
+    "note": "Primary source COM(2025) 685 final new Article 49a(1)(d) / 49b(1)(d) state verbatim 'From 1 July 2030, the information referred to in Article 24g(2)' [central VIES, Art. 24g(2)]. Article 2 confirms 'Article 1, point (3), shall apply from 1 July 2030.' Explanatory Memorandum ties this to the central VIES replacing the legacy VIES at that moment. So 1 Jul 2030 (month 7) is correct. Label correctly flags it as 'proposed'; honest."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "vat-data-access",
+    "milestone_id": "vat-legacy-end",
+    "label": "Legacy-VIES window ends (proposed Jun 2032)",
+    "claimed": "2032-06",
+    "source_id": "com-2025-685",
+    "verdict": "correct",
+    "correct_date": "2032-06",
+    "note": "Primary source COM(2025) 685 final new Article 49a(1)(a) / 49b(1)(a) state verbatim 'From 1 September 2026 until 30 June 2032, the information referred to in Article 17(1), points (a), (b) and (c)'. The legacy-VIES access window ends 30 June 2032 (month 6, year 2032) — correct. This is the proposed END of the legacy-VIES window (legacy VIES is replaced by central VIES from 1 Jul 2030), not a go-live; label 'Legacy-VIES window ends (proposed Jun 2032)' is accurate and honestly flagged as 'proposed'."
+  }
+]

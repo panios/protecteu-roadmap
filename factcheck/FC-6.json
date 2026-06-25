@@ -1,0 +1,110 @@
+[
+  {
+    "initiative_id": "firearms-trafficking-directive",
+    "claim_id": "c1",
+    "verdict": "verified",
+    "checked_by": "FC-6",
+    "checked_date": "2026-06-25",
+    "source_id": "ip-26-421",
+    "source_checked_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_421/IP_26_421_EN.pdf",
+    "is_primary": true,
+    "quote_or_locator_confirmed": true,
+    "note": "Verified against IP/26/421 print/API PDF (extracted via pdftotext; presscorner JS detail page not used). Opening paragraph reads verbatim: 'The European Commission has presented a proposal for a directive to combat firearms trafficking and other firearms-related offences in the EU.' Dateline 'Brussels, 26 February 2026'. Quote matches the source exactly."
+  },
+  {
+    "initiative_id": "firearms-trafficking-directive",
+    "claim_id": "c2",
+    "verdict": "verified",
+    "checked_by": "FC-6",
+    "checked_date": "2026-06-25",
+    "source_id": "com-2026-102",
+    "source_checked_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0102",
+    "is_primary": true,
+    "quote_or_locator_confirmed": true,
+    "note": "Verified against EUR-Lex CELEX 52026PC0102 (HTML). Cover page shows 'COM(2026) 102 final' and procedure '2026/0059 (COD)', dateline 'Brussels, 26.2.2026', full title 'Proposal for a DIRECTIVE ... on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260'. Amendment to Directive (EU) 2024/1260 confirmed (Article 20). All three quote elements present. The registration-date vs presentation-date discrepancy (27/02 vs 26/02) is noted in the source registry and not normalised."
+  },
+  {
+    "initiative_id": "firearms-trafficking-directive",
+    "claim_id": "c3",
+    "verdict": "verified",
+    "checked_by": "FC-6",
+    "checked_date": "2026-06-25",
+    "source_id": "ip-26-421",
+    "source_checked_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_421/IP_26_421_EN.pdf",
+    "is_primary": true,
+    "quote_or_locator_confirmed": true,
+    "note": "Verified verbatim in IP/26/421 print PDF, opening paragraph: 'This is the first legislative initiative to be adopted under the European Internal Security Strategy, ProtectEU.' The site's summary wording ('first legislative initiative adopted under ProtectEU') is an accurate paraphrase of this primary-source sentence. Corroborated on the DG Home mirror (dghome-news-firearms-2026-02-26): 'This is the first legislative initiative to be adopted under the Protect EU European Internal Security Strategy.'"
+  },
+  {
+    "initiative_id": "firearms-trafficking-directive",
+    "claim_id": "c4",
+    "verdict": "verified",
+    "checked_by": "FC-6",
+    "checked_date": "2026-06-25",
+    "source_id": "ip-26-421",
+    "source_checked_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_421/IP_26_421_EN.pdf",
+    "is_primary": true,
+    "quote_or_locator_confirmed": true,
+    "note": "Penalty tiers verified verbatim in IP/26/421 print PDF ('EU-wide definitions and penalties' section): 'Member States should set an upper limit of penalties ... of at least 2 years of imprisonment for the creation, acquisition, possession and dissemination of 3D blueprints, at least 5 years for the possession of illicit firearms, essential components and ammunition, and at least 8 years for the trafficking and manufacturing of illicit firearms.' The claim's ellipsis correctly omits 'essential components and ammunition'. Independently corroborated by the operative articles of COM(2026) 102 (EUR-Lex CELEX 52026PC0102): Art. 5(2) sets at least two years for 3D blueprints, at least five years for illicit possession, at least eight years for trafficking and manufacturing."
+  },
+  {
+    "initiative_id": "firearms-trafficking-directive",
+    "claim_id": "c5",
+    "verdict": "verified",
+    "checked_by": "FC-6",
+    "checked_date": "2026-06-25",
+    "source_id": "ip-26-421",
+    "source_checked_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_421/IP_26_421_EN.pdf",
+    "is_primary": true,
+    "quote_or_locator_confirmed": true,
+    "note": "Both limbs verified in IP/26/421 print PDF. 'Stronger cross-border cooperation' section: 'The proposal includes an obligation for Member States to establish a National Firearms Focal Point. It enables operational cooperation between Member States...'. 'Improved data collection and criminal analysis' section: 'This includes a minimum dataset to register firearms seized by law enforcement or other competent authorities.' Both corroborated in COM(2026) 102 operative text (Art. 15 central National Firearms Focal Point; Art. 17 minimum dataset for registering seized firearms, detailed in the Annex)."
+  },
+  {
+    "initiative_id": "firearms-trafficking-directive",
+    "claim_id": "c6",
+    "verdict": "verified",
+    "checked_by": "FC-6",
+    "checked_date": "2026-06-25",
+    "source_id": "dghome-news-firearms-2026-02-26",
+    "source_checked_url": "https://home-affairs.ec.europa.eu/news/commission-proposes-new-rules-combat-trafficking-illicit-firearms-2026-02-26_en",
+    "is_primary": true,
+    "quote_or_locator_confirmed": true,
+    "note": "Verified on the DG Home news mirror (is_primary true): '3D printing of firearms: illicit creation, acquisition, possession and dissemination of blueprints (maximum penalty of at least 2 years)'. The same wording appears in IP/26/421 print PDF ('the illicit creation, acquisition, possession and dissemination of blueprints for 3D printing of firearms') and is matched by COM(2026) 102 Art. 5(2)(d). Claim wording supported."
+  },
+  {
+    "initiative_id": "organised-crime-modernised-rules",
+    "claim_id": "c1",
+    "verdict": "verified",
+    "checked_by": "FC-6",
+    "checked_date": "2026-06-25",
+    "source_id": "ip-25-920",
+    "source_checked_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_920/IP_25_920_EN.pdf",
+    "is_primary": true,
+    "quote_or_locator_confirmed": true,
+    "note": "Verified verbatim in IP/25/920 print/API PDF (extracted via pdftotext). Under the section heading 'Fighting serious and organised crime', the bullet list contains exactly: 'A new legal framework on organised crime, with stronger rules on investigations,'. ANNOUNCEMENT claim, accurately framed. Underlying Communication is COM(2025) 148 final."
+  },
+  {
+    "initiative_id": "organised-crime-modernised-rules",
+    "claim_id": "c2",
+    "verdict": "partially-verified",
+    "checked_by": "FC-6",
+    "checked_date": "2026-06-25",
+    "source_id": "dghome-news-oc-consultation-2026-01-22",
+    "source_checked_url": "https://home-affairs.ec.europa.eu/news/public-consultation-new-eu-rules-fight-organised-crime-2026-01-22_en",
+    "is_primary": true,
+    "quote_or_locator_confirmed": false,
+    "note": "Gist confirmed but one specific identifier not verifiable on the cited primary source. The DG Home news page (2026-01-22) verbatim confirms: opened a public consultation 'to help prepare new EU rules to counter organised crime'; the consultation 'aims to gather views on: the implementation of the Framework Decision; the scale of the threat from organised crime; ...'; and 'open for feedback until 10 April 2026 (midnight Brussels time)'. However, the cited page names only 'the Framework Decision' generically and does NOT state the number '2008/841/JHA' verbatim. The earlier call-for-evidence page (2025-06-19) also does not contain '2008/841' or 'Framework Decision'. The Have-your-say initiative 14639 portal page is a JavaScript app and could not be decoded (alternatives attempted: the public-consultation sub-page, Wayback — fetch unavailable). The number 2008/841/JHA is factually the EU organised-crime Framework Decision, but per the cut/adversarial rule the cited primary source does not support the specific reference verbatim. EXACT VERIFYING REWRITE: 'In January 2026 the Commission opened a public consultation to prepare new EU rules to fight organised crime, gathering views on the implementation of the Framework Decision on organised crime, open for feedback until 10 April 2026.' (drop the '2008/841/JHA' identifier, or re-source it to a primary page that states the number, to reach verified)."
+  },
+  {
+    "initiative_id": "children-against-crime-action-plan",
+    "claim_id": "c1",
+    "verdict": "verified",
+    "checked_by": "FC-6",
+    "checked_date": "2026-06-25",
+    "source_id": "ip-25-920",
+    "source_checked_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_920/IP_25_920_EN.pdf",
+    "is_primary": true,
+    "quote_or_locator_confirmed": true,
+    "note": "Verified verbatim in IP/25/920 print/API PDF. Under the section heading 'Fighting serious and organised crime', the bullet list contains exactly: 'An Action Plan on the Protection of Children against Crime,'. ANNOUNCEMENT claim, accurately framed. Target year 2027 and the 'no standalone document published' status are not asserted in this claim's text (they sit in the initiative summary), so this claim's text is fully supported by the quote. Distinct from the separate child-sexual-abuse legislative file, as the source note flags."
+  }
+]

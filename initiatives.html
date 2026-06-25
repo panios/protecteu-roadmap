@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Initiatives — ProtectEU Roadmap</title>
+  <meta name="description" content="Filterable index of every ProtectEU initiative, by theme and status.">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="initiatives.html">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container-wide" data-site-nav></div>
+  </header>
+
+  <main id="main">
+    <div class="container-wide">
+
+      <div class="page-intro">
+        <h1>Initiatives</h1>
+        <p>
+          Every initiative tracked under the ProtectEU European Internal Security Strategy.
+          Filter by theme and status; select a card for the source-traced detail page.
+          For the focused, milestone-level view of the data-access strand, see the
+          <a href="index.html">roadmap</a>.
+        </p>
+        <p class="coverage-note" data-coverage hidden></p>
+      </div>
+
+      <div class="controls">
+        <div class="control">
+          <label for="sel-theme">Theme</label>
+          <select id="sel-theme" data-select-theme></select>
+        </div>
+        <div class="control">
+          <label for="sel-status">Status</label>
+          <select id="sel-status" data-select-status></select>
+        </div>
+      </div>
+
+      <p class="result-count" data-cards-count aria-live="polite"></p>
+
+      <section class="card-grid" data-cards aria-label="Initiatives"></section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide">
+      <p><strong>Unofficial.</strong> This is an independent explainer, not a European Commission product.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/render-initiatives.js"></script>
+</body>
+</html>

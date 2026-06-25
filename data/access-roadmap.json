@@ -1,0 +1,230 @@
+{
+  "title": "Lawful & effective access to data — implementation roadmap",
+  "lead": "On 24 June 2025 the Commission presented the Roadmap for lawful and effective access to data for law enforcement (COM(2025) 349 final), a deliverable of ProtectEU structured around six focus areas. Each track below shows that roadmap's dated milestones — plus the related deliverables since tabled — with every milestone traceable to a primary source.",
+  "lead_ref": {
+    "initiative": "lawful-access-roadmap",
+    "claim": "c1"
+  },
+  "anchor_initiative": "lawful-access-roadmap",
+  "note": "Each milestone references an already-verified claim in roadmap.json by {initiative, claim}; it renders only if that claim is verified. Placement year/status are taken from the cited claim. No milestone introduces a fact that is not in a verified, primary-sourced claim.",
+  "tracks": [
+    {
+      "id": "vat-data-access",
+      "label": "VAT data access (EPPO/OLAF)",
+      "milestones": [
+        {
+          "id": "vat-proposal",
+          "label": "Proposal tabled (COM 2025/685)",
+          "year": 2025,
+          "month": 11,
+          "status": "tabled",
+          "ref": {
+            "initiative": "eppo-olaf-vat-access-2025",
+            "claim": "c1"
+          }
+        },
+        {
+          "id": "vat-council",
+          "label": "ECOFIN Council position agreed",
+          "year": 2026,
+          "month": 5,
+          "status": "tabled",
+          "ref": {
+            "initiative": "eppo-olaf-vat-access-2025",
+            "claim": "c8"
+          }
+        },
+        {
+          "id": "vat-legacy",
+          "label": "EPPO/OLAF access to VIES, SURVEILLANCE & CESOP (proposed from Sep 2026)",
+          "year": 2026,
+          "month": 9,
+          "status": "announced",
+          "ref": {
+            "initiative": "eppo-olaf-vat-access-2025",
+            "claim": "c5"
+          }
+        },
+        {
+          "id": "vat-central",
+          "label": "Access to central VIES (proposed from Jul 2030)",
+          "year": 2030,
+          "month": 7,
+          "status": "announced",
+          "ref": {
+            "initiative": "eppo-olaf-vat-access-2025",
+            "claim": "c6"
+          }
+        },
+        {
+          "id": "vat-legacy-end",
+          "label": "Legacy-VIES window ends (proposed Jun 2032)",
+          "year": 2032,
+          "month": 6,
+          "status": "announced",
+          "ref": {
+            "initiative": "eppo-olaf-vat-access-2025",
+            "claim": "c7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "data-retention",
+      "label": "Data retention",
+      "milestones": [
+        {
+          "id": "dr-launch",
+          "label": "Impact-assessment process launched",
+          "year": 2025,
+          "month": 5,
+          "status": "in-preparation",
+          "ref": {
+            "initiative": "data-retention-impact-assessment",
+            "claim": "c1"
+          }
+        },
+        {
+          "id": "dr-ia",
+          "label": "Impact assessment due (Q1 2026)",
+          "year": 2026,
+          "month": 3,
+          "status": "in-preparation",
+          "ref": {
+            "initiative": "data-retention-impact-assessment",
+            "claim": "c2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lawful-interception",
+      "label": "Lawful interception",
+      "milestones": [
+        {
+          "id": "li-eio-tabled",
+          "label": "EIO revision tabled (recast Directive)",
+          "year": 2026,
+          "month": 6,
+          "status": "tabled",
+          "ref": {
+            "initiative": "europol-eurojust-package-2026",
+            "claim": "c5"
+          }
+        },
+        {
+          "id": "li-eio-2027",
+          "label": "EIO strengthening foreseen (by 2027)",
+          "year": 2027,
+          "month": 6,
+          "status": "announced",
+          "ref": {
+            "initiative": "lawful-access-roadmap",
+            "claim": "c5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digital-forensics",
+      "label": "Digital forensics",
+      "milestones": [
+        {
+          "id": "df-coe",
+          "label": "Europol forensics centre of excellence — gap & needs analysis (from 2026)",
+          "year": 2026,
+          "month": 6,
+          "status": "announced",
+          "ref": {
+            "initiative": "lawful-access-roadmap",
+            "claim": "c9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "decryption-encryption",
+      "label": "Decryption & encryption",
+      "milestones": [
+        {
+          "id": "de-roadmap",
+          "label": "Technology Roadmap on encryption (Q2 2026)",
+          "year": 2026,
+          "month": 5,
+          "status": "announced",
+          "ref": {
+            "initiative": "technology-roadmap-encryption",
+            "claim": "c2"
+          }
+        },
+        {
+          "id": "de-expert",
+          "label": "Encryption expert group conclusions (by 2026)",
+          "year": 2026,
+          "month": 12,
+          "status": "announced",
+          "ref": {
+            "initiative": "technology-roadmap-encryption",
+            "claim": "c3"
+          }
+        },
+        {
+          "id": "de-decrypt",
+          "label": "Europol next-generation decryption (from 2030)",
+          "year": 2030,
+          "month": 1,
+          "status": "announced",
+          "ref": {
+            "initiative": "lawful-access-roadmap",
+            "claim": "c7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI for law enforcement",
+      "milestones": [
+        {
+          "id": "ai-tools",
+          "label": "AI tools for digital-evidence analysis (2025–2028)",
+          "year": 2025,
+          "month": 6,
+          "status": "in-preparation",
+          "ref": {
+            "initiative": "lawful-access-roadmap",
+            "claim": "c8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "data-sharing",
+      "label": "Secure data-sharing",
+      "milestones": [
+        {
+          "id": "ds-psds",
+          "label": "Police Shared Data Space & sovereign Europol cloud",
+          "year": 2026,
+          "month": 6,
+          "status": "tabled",
+          "ref": {
+            "initiative": "europol-eurojust-package-2026",
+            "claim": "c7"
+          }
+        },
+        {
+          "id": "ds-eudpr",
+          "label": "EUDPR amendment tabled (extends to EPPO)",
+          "year": 2026,
+          "month": 6,
+          "status": "tabled",
+          "ref": {
+            "initiative": "europol-eurojust-package-2026",
+            "claim": "c6"
+          }
+        }
+      ]
+    }
+  ]
+}

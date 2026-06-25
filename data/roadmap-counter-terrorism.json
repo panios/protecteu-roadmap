@@ -1,0 +1,56 @@
+{
+  "id": "counter-terrorism",
+  "title": "Counter-terrorism — implementation roadmap",
+  "lead": "On 26 February 2026 the Commission presented the ProtectEU Agenda to prevent and counter terrorism (COM(2026) 101 final), structured around six pillars from anticipating threats to international cooperation. Each track below shows the Agenda's dated milestones — plus related CT deliverables — with every milestone traceable to a verified primary source.",
+  "lead_ref": { "initiative": "counter-terrorism-agenda-2026", "claim": "c1" },
+  "anchor_initiative": "counter-terrorism-agenda-2026",
+  "note": "Each milestone references an already-verified claim in roadmap.json by {initiative, claim}; it renders only if that claim is verified. Placement year/status are taken from the cited claim's stated date (or the announcing instrument's date where the claim states none). No milestone introduces a fact that is not in a verified, primary-sourced claim.",
+  "tracks": [
+    {
+      "id": "online-radicalisation",
+      "label": "Online radicalisation & prevention",
+      "milestones": [
+        { "id": "or-toolbox", "label": "Prevention Toolbox for Minors announced", "year": 2026, "month": 2, "status": "announced", "ref": { "initiative": "counter-terrorism-agenda-2026", "claim": "c5" } },
+        { "id": "or-tco", "label": "TCO Regulation evaluation concluded (end 2026)", "year": 2026, "status": "announced", "ref": { "initiative": "counter-terrorism-agenda-2026", "claim": "c3" } }
+      ]
+    },
+    {
+      "id": "physical-threats",
+      "label": "Physical threats (firearms, 3D weapons, explosives)",
+      "milestones": [
+        { "id": "pt-firearms", "label": "Firearms-trafficking proposal (incl. 3D-printed blueprints)", "year": 2026, "month": 2, "status": "announced", "ref": { "initiative": "counter-terrorism-agenda-2026", "claim": "c7" } },
+        { "id": "pt-explosives", "label": "Explosives-precursors Regulation review", "year": 2026, "month": 2, "status": "in-preparation", "ref": { "initiative": "explosives-precursors-revision", "claim": "c1" } }
+      ]
+    },
+    {
+      "id": "detection-monitoring",
+      "label": "Detection & information-sharing",
+      "milestones": [
+        { "id": "dm-sis", "label": "SIS 'post-hit procedure' for terrorism alerts", "year": 2026, "month": 2, "status": "announced", "ref": { "initiative": "counter-terrorism-agenda-2026", "claim": "c4" } }
+      ]
+    },
+    {
+      "id": "terrorist-financing",
+      "label": "Terrorist financing",
+      "milestones": [
+        { "id": "tf-study", "label": "Financial-data retrieval study launched (early 2026)", "year": 2026, "status": "announced", "ref": { "initiative": "counter-terrorism-agenda-2026", "claim": "c6" } },
+        { "id": "tf-system", "label": "EU Financial Data Retrieval System established (by 2030)", "year": 2030, "status": "announced", "ref": { "initiative": "counter-terrorism-agenda-2026", "claim": "c6" } }
+      ]
+    },
+    {
+      "id": "response-capacity",
+      "label": "Response capacity & agencies",
+      "milestones": [
+        { "id": "rc-mandates", "label": "Europol & Eurojust mandate revisions for CT", "year": 2026, "month": 2, "status": "announced", "ref": { "initiative": "counter-terrorism-agenda-2026", "claim": "c9" } }
+      ]
+    },
+    {
+      "id": "external-cooperation",
+      "label": "External cooperation",
+      "milestones": [
+        { "id": "ec-wb-jap", "label": "Western Balkans CT Joint Action Plan signed", "year": 2025, "month": 10, "status": "adopted", "ref": { "initiative": "western-balkans-jap-ct-2025", "claim": "c1" } },
+        { "id": "ec-wb-2030", "label": "Western Balkans JAP runs until December 2030", "year": 2030, "month": 12, "status": "adopted", "ref": { "initiative": "western-balkans-jap-ct-2025", "claim": "c2" } }
+      ]
+    }
+  ]
+}

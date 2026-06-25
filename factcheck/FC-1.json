@@ -1,0 +1,162 @@
+[
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c1",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed against EUR-Lex CELEX 52025DC0148 (full-text HTML). Cover header reads exactly: EUROPEAN COMMISSION / Strasbourg, 1.4.2025 / COM(2025) 148 final, with title 'Communication ... on ProtectEU: a European Internal Security Strategy'. Locator (cover-page header, Strasbourg dateline, COM number) is accurate. IP/25/920 print PDF corroborates the 1 April 2025 date."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c2",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Quote found verbatim in the IP/25/920 print PDF (archive_url), opening paragraphs: 'The Strategy aims to foster a change of culture on internal security, with a whole of society approach involving citizens, businesses, researchers and civil society.' Source is is_primary=true. Claim text matches."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c3",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "IP/25/920 print PDF 'Key objectives and actions' carries exactly seven bold section headings, each matching the claim's enumeration verbatim: 'A new European internal security governance'; 'Anticipating security threats through new ways of sharing intelligence'; 'More effective tools for law enforcement and stronger JHA agencies'; 'Building resilience against hybrid threats'; 'Fighting serious and organised crime'; 'Combatting terrorism and violent extremism'; 'The EU as a strong global player on security'. Locator accurate; count of seven confirmed."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c4",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Quote found verbatim in IP/25/920 print PDF: 'The European Internal Security Strategy complements the Preparedness Union Strategy and the European Defence White Paper. Together with the forthcoming European Democracy Shield, they form a comprehensive framework for a safe, secure and resilient EU.' is_primary=true. Claim text matches."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c5",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Quote found verbatim in IP/25/920 print PDF under 'More effective tools for law enforcement and stronger JHA agencies': 'A new mandate for Europol to turn it into a truly operational police agency to reinforce support to Member States, Strengthening Frontex, Eurojust and ENISA and ensuring close cooperation between agencies'. ENISA named alongside Frontex/Eurojust as claim states. Forward-looking announcement language; verdict on announcement, not delivery."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c6",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Quote found verbatim in IP/25/920 print PDF under 'More effective tools...': 'A Roadmap on lawful and effective access to data for law enforcement, A Technology Roadmap on encryption, and an impact assessment with a view to updating the EU's data retention rules.' Announcement claim; delivery (COM(2025) 349) handled under separate initiative."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c7",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Quote found verbatim in IP/25/920 print PDF under 'Building resilience against hybrid threats': 'A new Cybersecurity Act, and new measures to secure cloud and telecom services and developing technological sovereignty' (source ends with a comma; claim renders a period - immaterial). Claim text ('new Cybersecurity Act and new measures to secure cloud and telecom services') supported. Announcement claim."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c8",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "All three condensed fragments confirmed present in IP/25/920 print PDF 'Building resilience against hybrid threats' bullets: '...including revision of procurement rules'; 'Reinforce the security of transport hubs, with an EU Ports Strategy...'; 'An Action Plan against chemical, biological, radiological and nuclear (CBRN) threats.' Ellipses in the stored quote correctly bridge consecutive bullets. Announcement claim. Claim text supported."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c9",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Locator-only claim verified against IP/25/920 print PDF 'Fighting serious and organised crime' bullet list, which contains verbatim: 'A new legal framework on organised crime, with stronger rules on investigations', 'A new Strategy and Action Plan on Drugs and Drugs Trafficking', 'An Action Plan on the Protection of Children against Crime', and 'New legislation against firearms trafficking'. All four announced items in the claim text present. Announcement claim."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c10",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Both condensed fragments confirmed in IP/25/920 print PDF 'Fighting serious and organised crime' section: 'Strengthening the 'Follow the Money' approach, including by full transposition of the new rules on asset recovery and confiscation' and 'new EU Strategies on Trafficking in Human Beings and on Victims' Rights.' Ellipsis bridges the intervening firearms bullet correctly. Announcement claim; claim text supported."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c11",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Quote found verbatim in IP/25/920 print PDF 'Combatting terrorism and violent extremism' bullets: 'A new EU Agenda on preventing and countering terrorism and violent extremism, A new toolbox to prevent radicalization, Feasibility study for a new EU-wide system to track terrorist financing.' (source spells 'radicalization'; matches claim quote). Announcement claim; CT Agenda delivery (COM(2026) 101) separate."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c12",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Quote found verbatim in IP/25/920 print PDF under 'More effective tools...': 'with 85% of criminal investigations relying on digital information, this includes lawful access to data'. The claim's 'around 85%' phrasing is additionally supported by the co-source QANDA/25/921 print PDF: 'Around 85% of criminal investigations now rely on law enforcement authorities' ability to access digital information.' Cited primary source carries the quote; claim text supported."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c13",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Locator verified against IP/25/920 print PDF 'Background': 'the Internal Security Strategy actions are backed by evidence from the EU Serious and Organised Crime Threat Assessment (EU-SOCTA). The assessment presented on 18 March highlights priority crime areas...'. EU-SOCTA name and the 18 March 2025 presentation date both present (year 2025 from the 1 April 2025 release context). Claim text supported."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c14",
+    "verification": {
+      "status": "partially-verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "IP/25/920 (footer ref 'IP/25/920', dateline 'Strasbourg, 1 April 2025') and QANDA/25/921 (footer ref 'QANDA/25/921', same dateline) confirmed verbatim from their print PDFs. FS/25/922 existence and reference confirmed primarily: the IP/25/920 print PDF embeds a 'Factsheet' hyperlink to https://ec.europa.eu/commission/presscorner/detail/en/fs_25_922 and lists it under 'For More Information'. BUT the factsheet's own date could not be confirmed - its print/API PDF (.../print/en/fs_25_922/FS_25_922_EN.pdf) returns HTTP 404, so 'dated 1 April 2025' for the FS rests on co-launch inference, not the FS primary text. EXACT REWRITE to reach verified: 'The strategy was accompanied at launch by a press release (IP/25/920) and a Q&A (QANDA/25/921), both dated 1 April 2025, with a factsheet (FS/25/922) also published alongside.' (drops the unconfirmed FS date from the 'all dated' assertion)."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c15",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Quote found verbatim in QANDA/25/921 print PDF: '...publish comprehensive guidelines to protect minors and introduce a privacy-protective age verification solution in 2025, which will provide an essential safeguard until the EU Digital Identity Wallet becomes available in 2026.' ('privacy-protective' wraps across a line break in the PDF; the hyphen is part of the compound, not a discrepancy.) is_primary=true; explicit 2025 target confirmed. Claim text supported."
+    }
+  },
+  {
+    "initiative_id": "protecteu-strategy",
+    "claim_id": "c16",
+    "verification": {
+      "status": "partially-verified",
+      "checked_by": "FC-1",
+      "checked_date": "2026-06-25",
+      "note": "Gist supported: IP/25/920 print PDF 'Anticipating security threats through new ways of sharing intelligence' reads 'Enhance intelligence-sharing by Member States with the EU's Single Intelligence Analysis Capacity (SIAC)'. But the stored quote 'enhance intelligence-sharing with the EU's Single Intelligence Analysis Capacity (SIAC)' is NOT verbatim - it omits 'by Member States', so it fails the verbatim-quote requirement for a verified verdict. EXACT FIX: change the quote field to 'Enhance intelligence-sharing by Member States with the EU's Single Intelligence Analysis Capacity (SIAC)' (verbatim); claim text then verifies."
+    }
+  }
+]

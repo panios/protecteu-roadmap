@@ -1,0 +1,224 @@
+{
+  "sources": [
+    {
+      "id": "com-2025-349",
+      "title": "Roadmap for lawful and effective access to data for law enforcement",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 349 final",
+      "date": "2025-06-24",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Action list states the Commission will 'deliver a technology roadmap on encryption (in Q2-2026)' and 'In 2025, the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate.' HTML version at https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349"
+    },
+    {
+      "id": "com-2025-148",
+      "title": "ProtectEU: a European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 148 final",
+      "date": "2025-04-01",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Anchor strategy (Strasbourg, 1.4.2025). Forward-looking 'the Commission will...' language; original announcement of both the data-retention impact assessment and the Technology Roadmap on encryption."
+    },
+    {
+      "id": "dghome-encryption-page",
+      "title": "Encryption",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "url": "https://home-affairs.ec.europa.eu/policies/internal-security/lawful-access-data/encryption_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Policy page. Describes the Technology Roadmap on encryption in future tense ('The Commission will prepare...'); expert group to 'deliver its conclusions by 2026'. No statement that the roadmap has been published. Date is approximate (page not dated; uses date of associated roadmap)."
+    },
+    {
+      "id": "dghome-data-retention-page",
+      "title": "Data retention",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-05-01",
+      "date_precision": "month",
+      "url": "https://home-affairs.ec.europa.eu/policies/internal-security/lawful-access-data/data-retention_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Policy page. States: 'In May 2025, the Commission launched the process to prepare an Impact Assessment on Retention of data by service providers for criminal proceedings.' No legislative-proposal date stated. Date approximate (page not dated)."
+    },
+    {
+      "id": "dghome-news-roadmap-2025-06-24",
+      "title": "Commission presents Roadmap for effective and lawful access to data for law enforcement",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-06-24",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-presents-roadmap-effective-and-lawful-access-data-law-enforcement-2025-06-24_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Official DG Home news mirror of the lawful-access roadmap. States 'In 2026, the Commission will present a Technology Roadmap on encryption...' and the Europol decryption capability 'from 2030'."
+    },
+    {
+      "id": "hys-14680",
+      "title": "Impact assessment on retention of data by service providers for criminal proceedings",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "have-your-say",
+      "ref_number": "14680",
+      "date": "2025-05-21",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14680-Impact-assessment-on-retention-of-data-by-service-providers-for-criminal-proceedings-_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Have-your-say detail page is a JS app (renders only 'Have your say'). Substantive status/dates obtained from the Commission Better Regulation API: https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/14680?language=EN — lead DG HOME, type SWD (impact assessment), stage PLANNING_WORKFLOW/ACTIVE, Commission adoption planned Q1 2026; CFE/IA consultation 2025-05-21 to 2025-06-18 (5024), public consultation 2025-06-20 to 2025-09-12 (5226). Use the API as locator; do not quote the JS page."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "technology-roadmap-encryption",
+      "name": "Technology Roadmap on encryption",
+      "short_name": "Encryption Technology Roadmap",
+      "ref_type": "none",
+      "ref_number": null,
+      "ref_status": "unverified",
+      "date": null,
+      "target_year": 2026,
+      "status": "announced",
+      "theme": "data-encryption",
+      "summary": "Under ProtectEU, the Commission has announced a Technology Roadmap on encryption to identify and assess technological solutions for lawful access to encrypted data while safeguarding cybersecurity and fundamental rights. It is to be delivered in 2026 (Q2-2026 per the lawful-access roadmap); as of mid-2026 no standalone document had been published.",
+      "related": ["lawful-access-roadmap", "protecteu-strategy", "data-retention-impact-assessment"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "Under ProtectEU, the Commission announced it will prepare a Technology Roadmap on encryption to identify and assess technological solutions enabling lawful access to encrypted data while safeguarding cybersecurity and fundamental rights.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "the preparation of a Technology Roadmap on encryption, to identify and assess technological solutions that would enable law enforcement authorities to access encrypted data in a lawful manner, safeguarding cybersecurity and fundamental rights",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim confirmed on EUR-Lex CELEX 52025DC0148. The strategy text couples it with the data-retention impact assessment in one sentence; quote trimmed to the encryption limb."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The lawful-access roadmap commits the Commission to deliver the Technology Roadmap on encryption in the second quarter of 2026.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+          "source_title": "Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": "deliver a technology roadmap on encryption (in Q2-2026)",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote from the action/timeline list of COM(2025) 349. Re-confirm exact wording and section in the HTML version (CELEX 52025DC0349) before marking verified."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "An expert group supporting the Technology Roadmap on encryption — comprising experts in law enforcement, cybersecurity, encryption, communication technologies, standardisation and fundamental rights — is to deliver its conclusions by 2026.",
+          "source_id": "dghome-encryption-page",
+          "source_url": "https://home-affairs.ec.europa.eu/policies/internal-security/lawful-access-data/encryption_en",
+          "source_title": "Encryption",
+          "source_date": "2025-06-24",
+          "quote": "The expert group tasked to support the Commission in this endeavour will include experts in law enforcement, cybersecurity, encryption, communication technologies, standardisation and fundamental rights to deliver its conclusions by 2026.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim from DG Home encryption policy page. Page is undated; source_date set to the associated roadmap date. As of June 2026 the page describes the roadmap in future tense and does not state it has been published."
+          }
+        }
+      ]
+    },
+    {
+      "id": "data-retention-impact-assessment",
+      "name": "Impact assessment on retention of data by service providers for criminal proceedings",
+      "short_name": "Data retention impact assessment",
+      "ref_type": "none",
+      "ref_number": "14680",
+      "ref_status": "confirmed",
+      "date": null,
+      "target_year": 2026,
+      "status": "in-preparation",
+      "theme": "data-encryption",
+      "summary": "In May 2025 the Commission launched an impact assessment (Have-your-say initiative 14680) on retention of data by service providers for criminal proceedings, with a view to updating EU data-retention rules. Public consultations ran in 2025; per the Commission's Better Regulation system the impact assessment is planned for Q1 2026. No dated legislative proposal is committed in any primary EU source.",
+      "related": ["lawful-access-roadmap", "protecteu-strategy", "technology-roadmap-encryption"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "In May 2025 the Commission launched the process to prepare an impact assessment on retention of data by service providers for criminal proceedings.",
+          "source_id": "dghome-data-retention-page",
+          "source_url": "https://home-affairs.ec.europa.eu/policies/internal-security/lawful-access-data/data-retention_en",
+          "source_title": "Data retention",
+          "source_date": "2025-05-01",
+          "quote": "In May 2025, the Commission launched the process to prepare an Impact Assessment on Retention of data by service providers for criminal proceedings.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim from DG Home data-retention policy page. Page is undated; source_date set to month (May 2025) per the sentence."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The data-retention impact assessment is registered as Commission initiative 14680, led by DG HOME, and per the Commission's Better Regulation system is planned for adoption (as a Staff Working Document) in the first quarter of 2026.",
+          "source_id": "hys-14680",
+          "source_url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14680-Impact-assessment-on-retention-of-data-by-service-providers-for-criminal-proceedings-_en",
+          "source_title": "Impact assessment on retention of data by service providers for criminal proceedings",
+          "source_date": "2025-05-21",
+          "quote": null,
+          "locator": "Commission Better Regulation API, brpapi/groupInitiatives/14680: leadDG HOME, type SWD, stage PLANNING_WORKFLOW/ACTIVE, Commission adoption planned Q1 2026 (2026-01-01 to 2026-03-31)",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Have-your-say HTML page is a JS app and cannot be quoted; data is from the Commission's own Better Regulation API (treated as primary for status/dates). Re-query the API at verification time as the planned quarter may shift. NOTE: Q1-2026 is the IMPACT ASSESSMENT SWD, not a legislative proposal."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "The Commission ran two public consultations on the initiative in 2025: a call for evidence / impact-assessment consultation (21 May to 18 June 2025) and an open public consultation (20 June to 12 September 2025).",
+          "source_id": "hys-14680",
+          "source_url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14680-Impact-assessment-on-retention-of-data-by-service-providers-for-criminal-proceedings-_en",
+          "source_title": "Impact assessment on retention of data by service providers for criminal proceedings",
+          "source_date": "2025-05-21",
+          "quote": null,
+          "locator": "Commission Better Regulation API, brpapi/groupInitiatives/14680: CFE/IA consultation 2025-05-21 to 2025-06-18 (5024 feedback); open public consultation 2025-06-20 to 2025-09-12 (5226 feedback)",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "From the Better Regulation API. Feedback counts may differ on the portal; re-check at verification time."
+          }
+        },
+        {
+          "id": "c4",
+          "text": "The lawful-access roadmap commits the Commission to prepare, in 2025, an impact assessment with a view to updating EU rules on data retention.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+          "source_title": "Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": "In 2025, the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Re-confirm exact wording and section in the EUR-Lex HTML version of COM(2025) 349 before marking verified."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "online-radicalisation",
+    "milestone_id": "or-toolbox",
+    "label": "Prevention Toolbox for Minors announced",
+    "claimed": "2026-02",
+    "source_id": "com-2026-101",
+    "verdict": "correct",
+    "correct_date": "2026-02",
+    "note": "COM(2026) 101 final, cover 'Brussels, 26.2.2026'. s.2.2.1 key-actions box: 'Develop a Prevention Toolbox for Minors, including a Parents' Guide...'. The Agenda gives NO separate forward date for the toolbox; status 'announced'. 2026-02 is genuinely the announcement (publication) date and the label says 'announced', so the publication date IS the milestone date. Not weak."
+  },
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "online-radicalisation",
+    "milestone_id": "or-tco",
+    "label": "TCO Regulation evaluation concluded (end 2026)",
+    "claimed": "2026",
+    "source_id": "com-2026-101",
+    "verdict": "correct",
+    "correct_date": "2026",
+    "note": "COM(2026) 101 final s.2.3.1 (line 408, verbatim): 'The Commission will conclude the evaluation of the TCO Regulation by the end of 2026.' Milestone year 2026 reflects the source's OWN forward date ('by the end of 2026'), which the label carries explicitly — not merely the Feb-2026 publication date. Correct."
+  },
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "physical-threats",
+    "milestone_id": "pt-firearms",
+    "label": "Firearms-trafficking proposal (incl. 3D-printed blueprints)",
+    "claimed": "2026-02",
+    "source_id": "com-2026-101",
+    "verdict": "correct",
+    "correct_date": "2026-02",
+    "note": "COM(2026) 101 final s.2.4.2 (lines 638-640, verbatim): proposal 'in early 2026, including the illicit creation, possession and dissemination of blueprints to manufacture 3-D printed firearms'. The proposal (COM(2026) 102 final) was actually tabled the SAME day, 26.2.2026 (sources.json com-2026-102, Brussels 26.2.2026). So 2026-02 is the genuine delivery/announcement month, not a publication-date stand-in for a later forward date. Correct."
+  },
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "physical-threats",
+    "milestone_id": "pt-explosives",
+    "label": "Explosives-precursors Regulation review",
+    "claimed": "2026-02",
+    "source_id": "explosives-precursors-revision",
+    "verdict": "correct",
+    "correct_date": "2026-02",
+    "note": "Claim explosives-precursors-revision c1 cites COM(2026) 101 final s.2.4.2 (line 643, verbatim): 'the Commission is reviewing the EU Regulation on explosives precursors' (footnote 43 = Reg (EU) 2019/1148). Present-tense REVIEW announcement; status 'in-preparation'. No separate forward date stated. 2026-02 = the Agenda's publication date, which is the correct date for this announcement; the label does not imply a different forward date. Correct."
+  },
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "detection-monitoring",
+    "milestone_id": "dm-sis",
+    "label": "SIS 'post-hit procedure' for terrorism alerts",
+    "claimed": "2026-02",
+    "source_id": "com-2026-101",
+    "verdict": "correct",
+    "correct_date": "2026-02",
+    "note": "COM(2026) 101 final s.2.4.1 (lines 579-580, verbatim): 'the Commission will propose a way forward on a 'post-hit procedure' to further share hits on terrorism-related alerts with volunteering Member States' (within the overall SIS evaluation). No separate forward date given for the post-hit procedure. 2026-02 is the announcement (publication) date and status 'announced'; label implies no other forward date. Correct."
+  },
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "terrorist-financing",
+    "milestone_id": "tf-study",
+    "label": "Financial-data retrieval study launched (early 2026)",
+    "claimed": "2026",
+    "source_id": "com-2026-101",
+    "verdict": "correct",
+    "correct_date": "2026",
+    "note": "COM(2026) 101 final s.2.5.1 (line 851, verbatim): 'the Commission will launch a study in early 2026'. Year 2026 reflects the source's own forward date ('in early 2026'), which the label carries. Note: 'early 2026' is broadly contemporaneous with the Feb-2026 publication, but the milestone year is sourced to the stated forward date, not used as a publication stand-in for a later event. Correct."
+  },
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "terrorist-financing",
+    "milestone_id": "tf-system",
+    "label": "EU Financial Data Retrieval System established (by 2030)",
+    "claimed": "2030",
+    "source_id": "com-2026-101",
+    "verdict": "correct",
+    "correct_date": "2030",
+    "note": "COM(2026) 101 final s.2.5.1 (line 853, verbatim): 'This system should be established by 2030'. Year 2030 is the source's explicit forward date for establishment, distinct from the Feb-2026 publication date. Label carries it. Correct — this is exactly the kind of forward-dated milestone that must NOT be collapsed to 2026."
+  },
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "response-capacity",
+    "milestone_id": "rc-mandates",
+    "label": "Europol & Eurojust mandate revisions for CT",
+    "claimed": "2026-02",
+    "source_id": "com-2026-101",
+    "verdict": "correct",
+    "correct_date": "2026-02",
+    "note": "COM(2026) 101 final s.2.5 key-actions box (line 968, verbatim): 'Propose revisions of the mandates of Europol and Eurojust, strengthening their roles in law enforcement and judicial response to terrorism'. This is the ANNOUNCEMENT in the Agenda (status 'announced'); the Agenda states no forward date for the proposal. 2026-02 correctly dates the announcement. (The actual proposals COM(2026) 580/570 were tabled 24.6.2026 and are tracked separately; the label here describes the announced action, not a delivery, so 2026-02 is not a mis-dated publication stand-in.) Correct."
+  },
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "external-cooperation",
+    "milestone_id": "ec-wb-jap",
+    "label": "Western Balkans CT Joint Action Plan signed",
+    "claimed": "2025-10",
+    "source_id": "western-balkans-jap-ct-2025",
+    "verdict": "correct",
+    "correct_date": "2025-10",
+    "note": "Claim western-balkans-jap-ct-2025 c1 (source dghome-wb-security-news-2025-10-30): signed 30 October 2025 in Sarajevo by Commissioner Brunner. JAP PDF (line 17): 'Building on the achievements of the previous Joint Action Plan signed in 2018'. Signature month 2025-10 matches exactly. This forward/event date is the genuine signing date, not the Feb-2026 Agenda publication. Correct."
+  },
+  {
+    "roadmap_file": "data/roadmap-counter-terrorism.json",
+    "track": "external-cooperation",
+    "milestone_id": "ec-wb-2030",
+    "label": "Western Balkans JAP runs until December 2030",
+    "claimed": "2030-12",
+    "source_id": "western-balkans-jap-ct-2025",
+    "verdict": "correct",
+    "correct_date": "2030-12",
+    "note": "JAP PDF (line 66, verbatim): 'through the actions foreseen in this plan, whose validity will extend until December 2030.' Milestone 2030-12 is the source's explicit validity end-date, distinct from the 2025-10 signing and the 2026-02 Agenda. Label carries it. Correct."
+  }
+]

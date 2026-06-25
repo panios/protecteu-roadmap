@@ -1,0 +1,2381 @@
+[
+  {
+    "id": "white-paper-defence-readiness-2030",
+    "name": "Joint White Paper for European Defence Readiness 2030",
+    "short_name": "Defence White Paper (Readiness 2030)",
+    "ref_type": "com",
+    "ref_number": "JOIN(2025) 120 final",
+    "ref_status": "confirmed",
+    "date": "2025-03-19",
+    "target_year": null,
+    "status": "published",
+    "theme": "companion-context",
+    "summary": "Companion context, not a ProtectEU deliverable. The Joint White Paper for European Defence Readiness 2030 (JOIN(2025) 120 final, 19 March 2025) is a separate Commission/High Representative defence-readiness document; ProtectEU cites it as a complementary initiative supporting EU defence capabilities.",
+    "related": [
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The Joint White Paper for European Defence Readiness 2030 is a Commission and High Representative document, reference JOIN(2025) 120 final, dated Brussels 19 March 2025.",
+        "source_id": "join-2025-120",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025JC0120",
+        "source_title": "JOINT WHITE PAPER for European Defence Readiness 2030",
+        "source_date": "2025-03-19",
+        "quote": null,
+        "locator": "JOIN(2025) 120 final, cover page (Brussels, 19.3.2025); CELEX 52025JC0120",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-9",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed against EUR-Lex CELEX 52025JC0120. Cover header verbatim: 'JOINT WHITE PAPER for European Defence Readiness 2030'; ref JOIN(2025) 120 final; cover place/date 'Brussels, 19.3.2025'. Joint Commission + High Representative authorship: the 'JC' CELEX designation denotes a joint document, and the EUR-Lex bibliographic record plus official EU/EEAS sources confirm the Commission and the High Representative jointly presented it on 19 March 2025. All asserted facts (Commission and High Representative document, ref JOIN(2025) 120 final, date 19 March 2025) match the primary source."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "ProtectEU cites the White Paper for European Defence Readiness 2030 as supporting the development and acquisition of defence capabilities across the EU.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "the White Paper for European Defence Readiness 2030, which supports the development and acquisition of defence capabilities across the EU to deter foreign adversaries.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-9",
+          "checked_date": "2026-06-25",
+          "note": "Quote located verbatim in the ProtectEU strategy (EUR-Lex CELEX 52025DC0148, full-text HTML): 'the White Paper for European Defence Readiness 2030, which supports the development and acquisition of defence capabilities across the EU to deter foreign adversaries.' This supports the claim that ProtectEU cites the White Paper as supporting the development and acquisition of defence capabilities across the EU (companion / not a ProtectEU deliverable). is_primary=true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "preparedness-union-strategy",
+    "name": "European Preparedness Union Strategy",
+    "short_name": "Preparedness Union Strategy",
+    "ref_type": "com",
+    "ref_number": "JOIN(2025) 130 final",
+    "ref_status": "confirmed",
+    "date": "2025-03-26",
+    "target_year": null,
+    "status": "published",
+    "theme": "companion-context",
+    "summary": "Companion context, not a ProtectEU deliverable. The European Preparedness Union Strategy (JOIN(2025) 130 final, 26 March 2025) is a separate Joint Communication of the Commission and the High Representative; ProtectEU cites it as a complementary all-hazards preparedness strategy.",
+    "related": [
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The European Preparedness Union Strategy is a Joint Communication of the Commission and the High Representative, reference JOIN(2025) 130 final, dated Brussels 26 March 2025.",
+        "source_id": "join-2025-130",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025JC0130",
+        "source_title": "Joint Communication to the European Parliament, the European Council, the Council, the European Economic and Social Committee and the Committee of the Regions on the European Preparedness Union Strategy",
+        "source_date": "2025-03-26",
+        "quote": null,
+        "locator": "JOIN(2025) 130 final, cover page (Brussels, 26.3.2025); CELEX 52025JC0130",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-9",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed against EUR-Lex CELEX 52025JC0130 (full-text HTML). Cover header verbatim: 'JOINT COMMUNICATION TO THE EUROPEAN PARLIAMENT, THE EUROPEAN COUNCIL, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS on the European Preparedness Union Strategy'. Document is a Joint Communication of the European Commission and the High Representative; ref JOIN(2025) 130 final; cover place/date 'Brussels, 26.3.2025'. All four asserted facts (Joint Communication, Commission + High Representative authorship, ref JOIN(2025) 130 final, date 26 March 2025) match the primary source."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "ProtectEU states that it complements the Preparedness Union Strategy, which sets out an integrated all-hazards approach to preparedness.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "This Strategy complements the Preparedness Union Strategy, which sets out an integrated all-hazards approach to preparedness for conflicts, human-induced and natural disasters, and crises.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-9",
+          "checked_date": "2026-06-25",
+          "note": "Quote located verbatim in the ProtectEU strategy (EUR-Lex CELEX 52025DC0148, full-text HTML): 'This Strategy complements the Preparedness Union Strategy, which sets out an integrated all-hazards approach to preparedness for conflicts, human-induced and natural disasters, and crises.' This directly supports the claim that ProtectEU states it complements the Preparedness Union Strategy (companion / not a ProtectEU deliverable). is_primary=true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "protecteu-strategy",
+    "name": "ProtectEU: a European Internal Security Strategy",
+    "short_name": "ProtectEU Strategy",
+    "ref_type": "com",
+    "ref_number": "COM(2025) 148 final",
+    "ref_status": "confirmed",
+    "date": "2025-04-01",
+    "target_year": null,
+    "status": "published",
+    "theme": "anchor-strategy",
+    "summary": "On 1 April 2025 the Commission presented ProtectEU, a European Internal Security Strategy (COM(2025) 148 final), setting out a workplan of deliverables and a new internal-security governance for the years ahead. It is the anchor that the rest of this roadmap tracks against.",
+    "related": [
+      "europol-eurojust-package-2026",
+      "lawful-access-roadmap",
+      "counter-terrorism-agenda-2026",
+      "eu-drugs-strategy-2025",
+      "cybersecurity-act-revision"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 1 April 2025 the European Commission presented ProtectEU, a European Internal Security Strategy, as a Communication (COM(2025) 148 final).",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": null,
+        "locator": "COM(2025) 148 final, cover page header: 'EUROPEAN COMMISSION / Strasbourg, 1.4.2025 / COM(2025) 148 final / ... on ProtectEU: a European Internal Security Strategy'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed against EUR-Lex CELEX 52025DC0148 (full-text HTML). Cover header reads exactly: EUROPEAN COMMISSION / Strasbourg, 1.4.2025 / COM(2025) 148 final, with title 'Communication ... on ProtectEU: a European Internal Security Strategy'. Locator (cover-page header, Strasbourg dateline, COM number) is accurate. IP/25/920 print PDF corroborates the 1 April 2025 date."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The strategy aims to foster a change of culture on internal security, with a whole-of-society approach involving citizens, businesses, researchers and civil society.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "The Strategy aims to foster a change of culture on internal security, with a whole of society approach involving citizens, businesses, researchers and civil society.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Quote found verbatim in the IP/25/920 print PDF (archive_url), opening paragraphs: 'The Strategy aims to foster a change of culture on internal security, with a whole of society approach involving citizens, businesses, researchers and civil society.' Source is is_primary=true. Claim text matches."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "The strategy's key objectives and actions are organised under seven headings: a new European internal security governance; anticipating security threats through new ways of sharing intelligence; more effective tools for law enforcement and stronger JHA agencies; building resilience against hybrid threats; fighting serious and organised crime; combatting terrorism and violent extremism; and the EU as a strong global player on security.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": null,
+        "locator": "IP/25/920 print PDF, section headings under 'Key objectives and actions'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "IP/25/920 print PDF 'Key objectives and actions' carries exactly seven bold section headings, each matching the claim's enumeration verbatim: 'A new European internal security governance'; 'Anticipating security threats through new ways of sharing intelligence'; 'More effective tools for law enforcement and stronger JHA agencies'; 'Building resilience against hybrid threats'; 'Fighting serious and organised crime'; 'Combatting terrorism and violent extremism'; 'The EU as a strong global player on security'. Locator accurate; count of seven confirmed."
+        }
+      },
+      {
+        "id": "c4",
+        "text": "ProtectEU complements the Preparedness Union Strategy and the European Defence White Paper and, together with the forthcoming European Democracy Shield, forms a comprehensive framework for a safe, secure and resilient EU.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "The European Internal Security Strategy complements the Preparedness Union Strategy and the European Defence White Paper. Together with the forthcoming European Democracy Shield, they form a comprehensive framework for a safe, secure and resilient EU.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Quote found verbatim in IP/25/920 print PDF: 'The European Internal Security Strategy complements the Preparedness Union Strategy and the European Defence White Paper. Together with the forthcoming European Democracy Shield, they form a comprehensive framework for a safe, secure and resilient EU.' is_primary=true. Claim text matches."
+        }
+      },
+      {
+        "id": "c5",
+        "text": "The strategy announces a new mandate for Europol to turn it into a truly operational police agency, and the strengthening of Frontex, Eurojust and ENISA with close cooperation between agencies.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "A new mandate for Europol to turn it into a truly operational police agency to reinforce support to Member States, Strengthening Frontex, Eurojust and ENISA and ensuring close cooperation between agencies",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Quote found verbatim in IP/25/920 print PDF under 'More effective tools for law enforcement and stronger JHA agencies': 'A new mandate for Europol to turn it into a truly operational police agency to reinforce support to Member States, Strengthening Frontex, Eurojust and ENISA and ensuring close cooperation between agencies'. ENISA named alongside Frontex/Eurojust as claim states. Forward-looking announcement language; verdict on announcement, not delivery."
+        }
+      },
+      {
+        "id": "c6",
+        "text": "The strategy announces a Roadmap on lawful and effective access to data for law enforcement, a Technology Roadmap on encryption, and an impact assessment with a view to updating the EU's data retention rules.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "A Roadmap on lawful and effective access to data for law enforcement, A Technology Roadmap on encryption, and an impact assessment with a view to updating the EU's data retention rules.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Quote found verbatim in IP/25/920 print PDF under 'More effective tools...': 'A Roadmap on lawful and effective access to data for law enforcement, A Technology Roadmap on encryption, and an impact assessment with a view to updating the EU's data retention rules.' Announcement claim; delivery (COM(2025) 349) handled under separate initiative."
+        }
+      },
+      {
+        "id": "c7",
+        "text": "Under resilience against hybrid threats the strategy announces a new Cybersecurity Act and new measures to secure cloud and telecom services.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "A new Cybersecurity Act, and new measures to secure cloud and telecom services and developing technological sovereignty.",
+        "locator": "IP/25/920 print PDF, 'Building resilience against hybrid threats' section",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Quote found verbatim in IP/25/920 print PDF under 'Building resilience against hybrid threats': 'A new Cybersecurity Act, and new measures to secure cloud and telecom services and developing technological sovereignty' (source ends with a comma; claim renders a period - immaterial). Claim text ('new Cybersecurity Act and new measures to secure cloud and telecom services') supported. Announcement claim."
+        }
+      },
+      {
+        "id": "c8",
+        "text": "Under resilience against hybrid threats the strategy announces a revision of procurement rules, an EU Ports Strategy, and an Action Plan against chemical, biological, radiological and nuclear (CBRN) threats.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "revision of procurement rules ... an EU Ports Strategy ... An Action Plan against chemical, biological, radiological and nuclear (CBRN) threats.",
+        "locator": "IP/25/920 print PDF, 'Building resilience against hybrid threats' section",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "All three condensed fragments confirmed present in IP/25/920 print PDF 'Building resilience against hybrid threats' bullets: '...including revision of procurement rules'; 'Reinforce the security of transport hubs, with an EU Ports Strategy...'; 'An Action Plan against chemical, biological, radiological and nuclear (CBRN) threats.' Ellipses in the stored quote correctly bridge consecutive bullets. Announcement claim. Claim text supported."
+        }
+      },
+      {
+        "id": "c9",
+        "text": "Under serious and organised crime the strategy announces a new legal framework on organised crime, a new Strategy and Action Plan on Drugs and Drugs Trafficking, an Action Plan on the Protection of Children against Crime, and new legislation against firearms trafficking.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": null,
+        "locator": "IP/25/920 print PDF, 'Fighting serious and organised crime' section (bullet list)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Locator-only claim verified against IP/25/920 print PDF 'Fighting serious and organised crime' bullet list, which contains verbatim: 'A new legal framework on organised crime, with stronger rules on investigations', 'A new Strategy and Action Plan on Drugs and Drugs Trafficking', 'An Action Plan on the Protection of Children against Crime', and 'New legislation against firearms trafficking'. All four announced items in the claim text present. Announcement claim."
+        }
+      },
+      {
+        "id": "c10",
+        "text": "Under serious and organised crime the strategy announces a strengthened 'Follow the Money' approach including full transposition of the new rules on asset recovery and confiscation, and new EU Strategies on Trafficking in Human Beings and on Victims' Rights.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "Strengthening the 'Follow the Money' approach, including by full transposition of the new rules on asset recovery and confiscation ... new EU Strategies on Trafficking in Human Beings and on Victims' Rights.",
+        "locator": "IP/25/920 print PDF, 'Fighting serious and organised crime' section",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Both condensed fragments confirmed in IP/25/920 print PDF 'Fighting serious and organised crime' section: 'Strengthening the 'Follow the Money' approach, including by full transposition of the new rules on asset recovery and confiscation' and 'new EU Strategies on Trafficking in Human Beings and on Victims' Rights.' Ellipsis bridges the intervening firearms bullet correctly. Announcement claim; claim text supported."
+        }
+      },
+      {
+        "id": "c11",
+        "text": "Under counter-terrorism the strategy announces a new EU Agenda on preventing and countering terrorism and violent extremism, a new toolbox to prevent radicalisation, and a feasibility study for a new EU-wide system to track terrorist financing.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "A new EU Agenda on preventing and countering terrorism and violent extremism, A new toolbox to prevent radicalization, Feasibility study for a new EU-wide system to track terrorist financing.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Quote found verbatim in IP/25/920 print PDF 'Combatting terrorism and violent extremism' bullets: 'A new EU Agenda on preventing and countering terrorism and violent extremism, A new toolbox to prevent radicalization, Feasibility study for a new EU-wide system to track terrorist financing.' (source spells 'radicalization'; matches claim quote). Announcement claim; CT Agenda delivery (COM(2026) 101) separate."
+        }
+      },
+      {
+        "id": "c12",
+        "text": "The strategy states that around 85% of criminal investigations rely on law enforcement authorities' ability to access digital information.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "with 85% of criminal investigations relying on digital information, this includes lawful access to data",
+        "locator": "IP/25/920 print PDF, 'More effective tools...' section",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Quote found verbatim in IP/25/920 print PDF under 'More effective tools...': 'with 85% of criminal investigations relying on digital information, this includes lawful access to data'. The claim's 'around 85%' phrasing is additionally supported by the co-source QANDA/25/921 print PDF: 'Around 85% of criminal investigations now rely on law enforcement authorities' ability to access digital information.' Cited primary source carries the quote; claim text supported."
+        }
+      },
+      {
+        "id": "c13",
+        "text": "The strategy's actions are backed by evidence from the EU Serious and Organised Crime Threat Assessment (EU-SOCTA), presented on 18 March 2025.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": null,
+        "locator": "IP/25/920 print PDF, 'Background' section (EU-SOCTA presented 18 March)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Locator verified against IP/25/920 print PDF 'Background': 'the Internal Security Strategy actions are backed by evidence from the EU Serious and Organised Crime Threat Assessment (EU-SOCTA). The assessment presented on 18 March highlights priority crime areas...'. EU-SOCTA name and the 18 March 2025 presentation date both present (year 2025 from the 1 April 2025 release context). Claim text supported."
+        }
+      },
+      {
+        "id": "c14",
+        "text": "The strategy was accompanied at launch by a press release (IP/25/920) and a Q&A (QANDA/25/921), both dated 1 April 2025, with a factsheet (FS/25/922) also published alongside.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": null,
+        "locator": "IP/25/920 print PDF footer ref 'IP/25/920' and 'For More Information' list (Factsheet, Questions and answers); QANDA/25/921 print PDF footer ref",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "IP/25/920 (footer ref 'IP/25/920', dateline 'Strasbourg, 1 April 2025') and QANDA/25/921 (footer ref 'QANDA/25/921', same dateline) confirmed verbatim from their print PDFs. FS/25/922 existence and reference confirmed primarily: the IP/25/920 print PDF embeds a 'Factsheet' hyperlink to https://ec.europa.eu/commission/presscorner/detail/en/fs_25_922 and lists it under 'For More Information'. BUT the factsheet's own date could not be confirmed - its print/API PDF (.../print/en/fs_25_922/FS_25_922_EN.pdf) returns HTTP 404, so 'dated 1 April 2025' for the FS rests on co-launch inference, not the FS primary text. EXACT REWRITE to reach verified: 'The strategy was accompanied at launch by a press release (IP/25/920) and a Q&A (QANDA/25/921), both dated 1 April 2025, with a factsheet (FS/25/922) also published alongside.' (drops the unconfirmed FS date from the 'all dated' assertion).  Editorial (per FC-1): dropped the factsheet from the 'both dated 1 April 2025' assertion because the FS/25/922 print PDF returns 404 and its own date could not be confirmed; IP/25/920 and QANDA/25/921 datelines confirmed verbatim."
+        }
+      },
+      {
+        "id": "c15",
+        "text": "In the Q&A the Commission committed to publish comprehensive guidelines to protect minors and to introduce a privacy-protective age verification solution in 2025.",
+        "source_id": "qanda-25-921",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_25_921",
+        "source_title": "Questions and answers on ProtectEU - a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "publish comprehensive guidelines to protect minors and introduce a privacy-protective age verification solution in 2025",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Quote found verbatim in QANDA/25/921 print PDF: '...publish comprehensive guidelines to protect minors and introduce a privacy-protective age verification solution in 2025, which will provide an essential safeguard until the EU Digital Identity Wallet becomes available in 2026.' ('privacy-protective' wraps across a line break in the PDF; the hyphen is part of the compound, not a discrepancy.) is_primary=true; explicit 2025 target confirmed. Claim text supported."
+        }
+      },
+      {
+        "id": "c16",
+        "text": "The strategy announces enhanced intelligence-sharing through the EU's Single Intelligence Analysis Capacity (SIAC).",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "Enhance intelligence-sharing by Member States with the EU's Single Intelligence Analysis Capacity (SIAC)",
+        "locator": "IP/25/920 print PDF, 'Anticipating security threats through new ways of sharing intelligence' section",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-1",
+          "checked_date": "2026-06-25",
+          "note": "Gist supported: IP/25/920 print PDF 'Anticipating security threats through new ways of sharing intelligence' reads 'Enhance intelligence-sharing by Member States with the EU's Single Intelligence Analysis Capacity (SIAC)'. But the stored quote 'enhance intelligence-sharing with the EU's Single Intelligence Analysis Capacity (SIAC)' is NOT verbatim - it omits 'by Member States', so it fails the verbatim-quote requirement for a verified verdict. EXACT FIX: change the quote field to 'Enhance intelligence-sharing by Member States with the EU's Single Intelligence Analysis Capacity (SIAC)' (verbatim); claim text then verifies.  Editorial (per FC-1): quote corrected to the verbatim source text (added 'by Member States')."
+        }
+      }
+    ]
+  },
+  {
+    "id": "lawful-access-roadmap",
+    "name": "Roadmap for lawful and effective access to data for law enforcement",
+    "short_name": "Lawful-access Roadmap",
+    "ref_type": "com",
+    "ref_number": "COM(2025) 349 final",
+    "ref_status": "confirmed",
+    "date": "2025-06-24",
+    "target_year": null,
+    "status": "published",
+    "theme": "data-encryption",
+    "summary": "On 24 June 2025 the Commission presented the Roadmap for lawful and effective access to data for law enforcement (COM(2025) 349 final), a ProtectEU deliverable structured around six areas — data retention, lawful interception, digital forensics, decryption, standardisation and AI — building on the work of the High-Level Group ('Going Dark') on access to data.",
+    "related": [
+      "protecteu-strategy",
+      "technology-roadmap-encryption",
+      "data-retention-impact-assessment",
+      "europol-eurojust-package-2026"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 24 June 2025 the European Commission presented the Roadmap for lawful and effective access to data for law enforcement (COM(2025) 349 final).",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": null,
+        "locator": "COM(2025) 349 final, cover (Brussels, 24.6.2025); title: Roadmap for lawful and effective access to data for law enforcement",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed against EUR-Lex CELEX 52025DC0349 (full-text HTML). Document is a 'COMMUNICATION FROM THE COMMISSION'; cover bears 'Brussels, 24.6.2025', 'COM(2025) 349 final', and the title 'Roadmap for lawful and effective access to data for law enforcement' verbatim. Locator accurate. DG Home news 2025-06-24 corroborates: 'On 24 June, the European Commission presented a Roadmap...'. Note: shares calendar day 24 June with the 2026 Europol package (coincidence, not normalised)."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The roadmap is a deliverable of ProtectEU, the European Internal Security Strategy presented in April 2025.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": "As set out in the European Internal Security Strategy ('ProtectEU'), security is the bedrock on which all our freedoms are built.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in CELEX 52025DC0349 opening sentence: 'As set out in the European Internal Security Strategy ('ProtectEU')[footnote 1], security is the bedrock on which all our freedoms are built.' (footnote marker between 'ProtectEU' and comma). Ties the roadmap to ProtectEU. ProtectEU (COM(2025) 148) was presented in April 2025 (1.4.2025) per CELEX 52025DC0148; 'April 2025' is accurate."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "The roadmap is structured around six focus areas: data retention, lawful interception, digital forensics, decryption, standardisation, and AI.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": null,
+        "locator": "COM(2025) 349 final, chapter headings I–VI (data retention; lawful interception; digital forensics; decrypting data; standardisation; AI)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Six numbered chapter headings I-VI confirmed verbatim in CELEX 52025DC0349 HTML: 'I. Ensuring the availability of digital evidence: data retention'; 'II. Obtaining evidence across systems and jurisdictions: lawful interception'; 'III. Retrieving evidence from devices seized in investigations: digital forensics'; 'IV. Ensuring that evidence can be read: decrypting data'; 'V. Reconciling technology and lawful access: standardisation'; 'VI. Analysing evidence effectively and lawfully: AI'. The six focus areas (data retention, lawful interception, digital forensics, decryption, standardisation, AI) match exactly. Locator accurate."
+        }
+      },
+      {
+        "id": "c4",
+        "text": "Under data retention, in 2025 the Commission will prepare an impact assessment with a view to updating EU rules on data retention.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": "the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Key-action bullet under chapter I confirmed verbatim in CELEX 52025DC0349: 'In 2025, the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate.' Quote ('the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate') is an exact substring; the year 2025 is stated in the same sentence ('In 2025'). Forward-looking announcement claim supported."
+        }
+      },
+      {
+        "id": "c5",
+        "text": "Under lawful interception, the Commission will assess the need to further strengthen the European Investigation Order by 2027.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": "assessing the need to further strengthen the European Investigation Order (by 2027)",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in CELEX 52025DC0349 (chapter II key actions): '...including assessing the need to further strengthen the European Investigation Order (by 2027);'. Quote 'assessing the need to further strengthen the European Investigation Order (by 2027)' is an exact substring. Forward-looking announcement claim supported. (NB the EIO recast was nonetheless tabled June 2026 as COM(2026) 313 per the Europol package — out of scope here.)"
+        }
+      },
+      {
+        "id": "c6",
+        "text": "Under decryption, the Commission will deliver a Technology Roadmap on encryption in Q2 2026 to identify and assess solutions enabling lawful access to encrypted data.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": "deliver a technology roadmap on encryption (in Q2-2026)",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Key-action bullet under chapter IV confirmed in CELEX 52025DC0349: 'deliver a technology roadmap on encryption (in Q2-2026);'. (HTML applies cosmetic letter-spacing inside words; rendered text is continuous.) Quote 'deliver a technology roadmap on encryption (in Q2-2026)' is verbatim. Forward-looking announcement claim supported. Tracked separately as technology-roadmap-encryption."
+        }
+      },
+      {
+        "id": "c7",
+        "text": "Under decryption, the Commission will support research and development of new decryption capacities to equip Europol with next-generation decryption capabilities from 2030.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": "support the research and development of new decryption capacities to equip Europol with next-generation decryption capabilities (from 2030)",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Key-action bullet under chapter IV confirmed verbatim in CELEX 52025DC0349: 'support the research and development of new decryption capacities to equip Europol with next-generation decryption capabilities (from 2030)'. Quote is an exact substring. The '2030' milestone independently corroborated on the DG Home encryption page ('well equipped after 2030'). Announcement claim supported."
+        }
+      },
+      {
+        "id": "c8",
+        "text": "Under AI, the Commission will foster the creation and uptake of new AI solutions for filtering and analysing digital evidence, in line with the AI Act, from 2025 to 2028.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": "Foster the creation and uptake of new AI solutions ... including through the full use of AI regulatory sandboxes ... in line with the AI Act (from 2025 to 2028)",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Full continuous bullet under chapter VI in CELEX 52025DC0349 reads: 'Foster the creation and uptake of new AI solutions and improve existing ones for filtering and analysing digital evidence, including through the full use of AI regulatory sandboxes for their development, testing and evaluation, in line with the AI Act (from 2025 to 2028);'. The elided quote's fragments ('Foster the creation and uptake of new AI solutions', 'including through the full use of AI regulatory sandboxes', 'in line with the AI Act (from 2025 to 2028)') are each verbatim and in source order. Claim text faithful. Announcement claim supported."
+        }
+      },
+      {
+        "id": "c9",
+        "text": "Under digital forensics, the Commission intends Europol to evolve into a centre of excellence for digital forensics, with a gap-and-needs analysis from 2026.",
+        "source_id": "dghome-news-roadmap-2025-06-24",
+        "source_url": "https://home-affairs.ec.europa.eu/news/commission-presents-roadmap-effective-and-lawful-access-data-law-enforcement-2025-06-24_en",
+        "source_title": "Commission presents Roadmap for effective and lawful access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": null,
+        "locator": "DG Home news 2025-06-24, 'Digital Forensics' section (Europol as centre of excellence, coordination from 2026)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "DG Home news page 2025-06-24 (primary mirror), Digital forensics section, states verbatim: 'The Commission, together with Europol, will coordinate a gap and needs analysis for technical solutions in digital forensics... Europol is invited to develop into a centre of excellence for operational expertise in the field of digital forensics and step up coordination with national authorities and private parties (from 2026).' Supports gap-and-needs analysis, centre-of-excellence-for-digital-forensics, and 'from 2026'. Claim's 'intends Europol to evolve into' is a faithful rendering of 'Europol is invited to develop into'. Corroborated by EPRS PE 775.880. Locator accurate."
+        }
+      },
+      {
+        "id": "c10",
+        "text": "The roadmap builds on the work of the High-Level Group on access to data for effective law enforcement, which delivered 42 recommendations in May and November 2024.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": "a High-Level Group on Access to Data for Law Enforcement (High-Level Group) was set up in 2023, delivering a set of 42 recommendations in May and November 2024",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in CELEX 52025DC0349: 'a High-Level Group on Access to Data for Law Enforcement (High-Level Group) was set up in 2023, delivering a set of 42 recommendations in May and November 2024.' The formal name, the figure 42, and the months May and November 2024 all match. Confirmed the COM text does NOT contain the words 'Going Dark' (correctly split from c11). Claim's slightly different long name ('on access to data for effective law enforcement') matches the group's full title used on the DG Home network page; gist preserved."
+        }
+      },
+      {
+        "id": "c11",
+        "text": "The Commission's contact mailbox for the High-Level Group on access to data for effective law enforcement is EC-HLG-GOING-DARK@ec.europa.eu, reflecting the group's association with the “going dark” problem.",
+        "source_id": "dghome-hlg-going-dark-network",
+        "source_url": "https://home-affairs.ec.europa.eu/networks/high-level-group-hlg-access-data-effective-law-enforcement_en",
+        "source_title": "High-Level Group (HLG) on access to data for effective law enforcement",
+        "source_date": "2023-06-01",
+        "quote": null,
+        "locator": "DG Home HLG network page (contact mailbox EC-HLG-GOING-DARK[at]ec.europa.eu)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "DG Home HLG network page confirms the page title 'High-Level Group (HLG) on access to data for effective law enforcement', that it was 'launched by the Commission in June 2023', and gives the contact mailbox 'EC-HLG-GOING-DARK[at]ec.europa.eu' (verbatim, including the body line 'EC-HLG-GOING-DARK'). The mailbox is solid primary evidence that the Commission internally associates this HLG with 'Going Dark', BUT the page nowhere states the group 'is known informally as the Going Dark group' — that wording is an inference not literally supported by the cited text. Verifying rewrite: 'The Commission's contact mailbox for the High-Level Group on access to data for effective law enforcement is EC-HLG-GOING-DARK@ec.europa.eu, reflecting the group's association with the \"going dark\" problem.' Re-check at that wording to reach verified.  Editorial (per FC-3): reframed to the mailbox fact actually present on the cited DG Home page; the 'informally known as the Going Dark group' wording was an inference not in the source."
+        }
+      }
+    ]
+  },
+  {
+    "id": "western-balkans-jap-ct-2025",
+    "name": "Joint Action Plan on Preventing and Countering of Terrorism and Violent Extremism for the Western Balkans",
+    "short_name": "Western Balkans CT Joint Action Plan",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "confirmed",
+    "date": "2025-10-30",
+    "target_year": null,
+    "status": "adopted",
+    "theme": "counter-terrorism",
+    "summary": "On 30 October 2025 the Commission and the Western Balkan partners signed a new Joint Action Plan on Preventing and Countering of Terrorism and Violent Extremism for the Western Balkans, valid until December 2030, building on the 2018 plan.",
+    "related": [
+      "counter-terrorism-agenda-2026",
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 30 October 2025 the EU and the Western Balkan partners signed a new Joint Action Plan on Preventing and Countering of Terrorism and Violent Extremism for the Western Balkans.",
+        "source_id": "dghome-wb-security-news-2025-10-30",
+        "source_url": "https://home-affairs.ec.europa.eu/news/commission-strengthens-security-cooperation-western-balkans-2025-10-30_en",
+        "source_title": "Commission strengthens security cooperation with Western Balkans",
+        "source_date": "2025-10-30",
+        "quote": null,
+        "locator": "DG Home news 2025-10-30 (signed in Sarajevo by Commissioner Magnus Brunner in the margins of the EU-Western Balkans Ministerial Forum on JHA)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "DG Home news page (is_primary:true, dated 2025-10-30) states verbatim: 'On 30 October, Commissioner for Internal Affairs and Migration, Magnus Brunner signed a new Joint Action Plan on Preventing and Countering Terrorism and Violent Extremism between the EU and its Western Balkan partners, in the margins of the EU-Western Balkans Ministerial Forum on Justice and Home Affairs in Sarajevo, Bosnia and Herzegovina.' Confirms date/place/signatory/forum in the locator. Note: news-page title omits 'of' ('Countering Terrorism'); the signed JAP PDF uses the authoritative form 'Countering of Terrorism', which the claim text follows. Claim has no quote field, so no verbatim mismatch."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The Joint Action Plan's validity extends until December 2030 and it builds on the previous Joint Action Plan signed in 2018.",
+        "source_id": "jap-western-balkans-2025",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/3ea6f8be-5967-4fb8-95ad-28d9e9bf11de_en?filename=The+new+Joint+Action+Plan+on+PCTVE+for+the+Western+Balkans.pdf",
+        "source_title": "The new Joint Action Plan on Preventing and Countering of Terrorism and Violent Extremism for the Western Balkans",
+        "source_date": "2025-10-30",
+        "quote": "through the actions foreseen in this plan, whose validity will extend until December 2030",
+        "locator": "Joint Action Plan PDF, p.2",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Signed JAP PDF (DG Home document-download, is_primary:true) verified verbatim: p.2 'All Western Balkan partners and the EU intend to work towards achieving these five objectives through the actions foreseen in this plan, whose validity will extend until December 2030.' (claim quote matches the December-2030 limb). Title page: 'Building on the achievements of the previous Joint Action Plan signed in 2018'. Document also states it 'does not, nor is it intended to, create any binding, legal or financial obligations' — supports non-binding framing (no COM/OJ ref). Locator 'p.2' correct."
+        }
+      }
+    ]
+  },
+  {
+    "id": "european-democracy-shield",
+    "name": "European Democracy Shield",
+    "short_name": "European Democracy Shield",
+    "ref_type": "com",
+    "ref_number": "JOIN(2025) 791 final",
+    "ref_status": "confirmed",
+    "date": "2025-11-12",
+    "target_year": null,
+    "status": "published",
+    "theme": "companion-context",
+    "summary": "Companion context, not a ProtectEU deliverable. The European Democracy Shield (JOIN(2025) 791 final, 12 November 2025) is a separate Commission/High Representative initiative on democratic resilience; ProtectEU (April 2025) announced the Commission would propose it, and it was delivered in November 2025.",
+    "related": [
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The European Democracy Shield: Empowering Strong and Resilient Democracies is a Commission and High Representative Joint Communication, reference JOIN(2025) 791 final, dated Brussels 12 November 2025.",
+        "source_id": "join-2025-791",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025JC0791",
+        "source_title": "European Democracy Shield: Empowering Strong and Resilient Democracies",
+        "source_date": "2025-11-12",
+        "quote": null,
+        "locator": "JOIN(2025) 791 final, cover page (Brussels, 12.11.2025); CELEX 52025JC0791",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-9",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed against EUR-Lex CELEX 52025JC0791. Title with subtitle confirmed: 'European Democracy Shield: Empowering Strong and Resilient Democracies'; ref JOIN(2025) 791 final; cover place/date 'Brussels, 12.11.2025'. Document is a Joint Communication of the European Commission and the High Representative (JC CELEX designation). All asserted facts (Commission and High Representative Joint Communication, ref JOIN(2025) 791 final, date 12 November 2025, full title incl. subtitle) match the primary source. This is the DELIVERY document (Nov 2025), distinct from the ProtectEU announcement verified in c2."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "In ProtectEU (April 2025) the Commission announced it would propose a European Democracy Shield to strengthen democratic resilience in the EU.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "The Commission will also propose a European Democracy Shield to strengthen democratic resilience in the EU.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-9",
+          "checked_date": "2026-06-25",
+          "note": "Quote located verbatim in the ProtectEU strategy (EUR-Lex CELEX 52025DC0148, full-text HTML, April 2025): 'The Commission will also propose a European Democracy Shield to strengthen democratic resilience in the EU.' This is a future-tense ANNOUNCEMENT in ProtectEU (April 2025) and is verified as such; it is distinct from the delivery document JOIN(2025) 791 (12 Nov 2025) verified separately in c1. is_primary=true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "drug-precursors-regulation-2025",
+    "name": "Proposal for a Regulation on monitoring and controlling drug precursors",
+    "short_name": "Drug precursors Regulation",
+    "ref_type": "com",
+    "ref_number": "COM(2025) 747 final",
+    "ref_status": "confirmed",
+    "date": "2025-12-03",
+    "target_year": null,
+    "status": "tabled",
+    "theme": "organised-crime-drugs-firearms",
+    "summary": "Alongside the Drugs Strategy and Action Plan, the Commission tabled a proposal for a Regulation on monitoring and controlling drug precursors (COM(2025) 747 final), repealing Regulations (EC) No 273/2004 and (EC) No 111/2005.",
+    "related": [
+      "eu-drugs-strategy-2025",
+      "eu-action-plan-drug-trafficking-2025"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The Commission proposed a Regulation on monitoring and controlling drug precursors, repealing Regulations (EC) No 273/2004 and (EC) No 111/2005 (COM(2025) 747 final).",
+        "source_id": "com-2025-747",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0747",
+        "source_title": "Proposal for a Regulation of the European Parliament and of the Council on monitoring and controlling drug precursors and repealing Regulations (EC) No 273/2004 and (EC) No 111/2005",
+        "source_date": "2025-12-03",
+        "quote": null,
+        "locator": "EUR-Lex bibliographic notice, CELEX 52025PC0747 (title)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-5",
+          "checked_date": "2026-06-25",
+          "note": "Verified against EUR-Lex CELEX 52025PC0747 full-text HTML (downloaded via legal-content/EN/TXT/HTML; PDF endpoint exceeded fetch size limit, HTML used instead). Title reads verbatim: 'Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on monitoring and controlling drug precursors and repealing Regulations (EC) No 273/2004 and (EC) No 111/2005'. Cover header: 'Brussels, 3.12.2025' and 'COM(2025) 747 final'. Repeal of Reg (EC) No 273/2004 and Reg (EC) No 111/2005 confirmed in title. NB cover date is 3.12.2025 (one day before the 4 Dec package presentation), as flagged in the source registry note. is_primary=true."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The precursors proposal introduces new measures including real-time reporting of significant seizures, an urgency procedure for faster control of substances, and a ban on designer precursors.",
+        "source_id": "ip-25-2923",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2923",
+        "source_title": "Commission presents new EU Drugs Strategy and Action Plan against drug trafficking to protect citizens and disrupt criminal networks",
+        "source_date": "2025-12-04",
+        "quote": "real-time reporting of significant seizures of drug precursors, an urgency procedure for faster controlling of substances, as well as a ban on designer precursors",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-5",
+          "checked_date": "2026-06-25",
+          "note": "Verified against the IP/25/2923 print/API PDF (pdftotext). Exact verbatim substring present: 'real-time reporting of significant seizures of drug precursors, an urgency procedure for faster controlling of substances, as well as a ban on designer precursors'. The claim text accurately paraphrases the three measures. The further detail 'categories reduced from 4 to 3' is correctly NOT encoded (it is a non-primary lead). is_primary=true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eu-drugs-strategy-2025",
+    "name": "Communication on the EU Drugs Strategy",
+    "short_name": "EU Drugs Strategy",
+    "ref_type": "com",
+    "ref_number": "COM(2025) 743 final",
+    "ref_status": "confirmed",
+    "date": "2025-12-04",
+    "target_year": null,
+    "status": "published",
+    "theme": "organised-crime-drugs-firearms",
+    "summary": "On 4 December 2025 the Commission presented a new EU Drugs Strategy (COM(2025) 743 final), a key ProtectEU deliverable, taking a whole-of-society approach built on five pillars.",
+    "related": [
+      "eu-action-plan-drug-trafficking-2025",
+      "drug-precursors-regulation-2025",
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 4 December 2025 the Commission presented a new EU Drugs Strategy, set out in a Communication to the European Parliament and the Council (COM(2025) 743 final).",
+        "source_id": "com-2025-743",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0743",
+        "source_title": "Communication from the Commission to the European Parliament and the Council on the EU Drugs Strategy",
+        "source_date": "2025-12-04",
+        "quote": null,
+        "locator": "COM(2025) 743 final, cover page (Brussels, 4.12.2025; 'COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL on the EU Drugs Strategy')",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-5",
+          "checked_date": "2026-06-25",
+          "note": "Verified against EUR-Lex CELEX 52025DC0743 full PDF (downloaded via legal-content/EN/TXT/PDF, 26 pp). Cover page reads verbatim: 'Brussels, 4.12.2025 / COM(2025) 743 final / COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL / on the EU Drugs Strategy'. Date 4.12.2025, COM number, title, and addressees all match. Confirmed the formal title carries NO '2026-2030' year range (the only '2026-2030' strings in the document refer to the unrelated LGBTIQ+ Equality Strategy). The press release IP/25/2923 ('Brussels, 4 December 2025') corroborates the presentation date. is_primary=true."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The EU Drugs Strategy is announced as a key deliverable under the European Internal Security Strategy, ProtectEU.",
+        "source_id": "ip-25-2923",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2923",
+        "source_title": "Commission presents new EU Drugs Strategy and Action Plan against drug trafficking to protect citizens and disrupt criminal networks",
+        "source_date": "2025-12-04",
+        "quote": "Announced by President von der Leyen in the political guidelines and a key deliverable under the European Internal Security Strategy, ProtectEU",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-5",
+          "checked_date": "2026-06-25",
+          "note": "Verified against the IP/25/2923 print/API PDF (archive_url: presscorner/api/files/document/print/en/ip_25_2923/IP_25_2923_EN.pdf), extracted with pdftotext. The claim quote is an exact verbatim substring: 'Announced by President von der Leyen in the political guidelines and a key deliverable under the European Internal Security Strategy, ProtectEU'. Full source sentence continues '...ProtectEU, they set out a comprehensive EU response...'; the quote correctly stops at 'ProtectEU'. is_primary=true."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "The EU Drugs Strategy is based on five pillars.",
+        "source_id": "com-2025-743",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0743",
+        "source_title": "Communication from the Commission to the European Parliament and the Council on the EU Drugs Strategy",
+        "source_date": "2025-12-04",
+        "quote": "It is based on five pillars aiming to:",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-5",
+          "checked_date": "2026-06-25",
+          "note": "Verified against EUR-Lex CELEX 52025DC0743 full PDF. The body states verbatim 'It is based on five pillars aiming to:' followed by exactly five numbered pillars (1 enhance preparedness; 2 protect public health; 3 improve security and protect society; 4 address drug-related harm; 5 build strong partnerships). NB the press release IP/25/2923 calls these '5 key areas' (different noun, same five); the claim's 'pillars' wording is sourced to the COM text itself. is_primary=true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eu-action-plan-drug-trafficking-2025",
+    "name": "Communication on the EU Action Plan against drug trafficking",
+    "short_name": "Action Plan vs drug trafficking",
+    "ref_type": "com",
+    "ref_number": "COM(2025) 744 final",
+    "ref_status": "confirmed",
+    "date": "2025-12-04",
+    "target_year": null,
+    "status": "published",
+    "theme": "organised-crime-drugs-firearms",
+    "summary": "On 4 December 2025 the Commission presented the EU Action Plan against drug trafficking (COM(2025) 744 final), complementing the EU Drugs Strategy, with 19 operational actions across six priority areas covering the period 2026 to 2030.",
+    "related": [
+      "eu-drugs-strategy-2025",
+      "drug-precursors-regulation-2025",
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 4 December 2025 the Commission presented the EU Action Plan against drug trafficking, set out in a Communication to the European Parliament and the Council (COM(2025) 744 final).",
+        "source_id": "com-2025-744",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0744",
+        "source_title": "Communication from the Commission to the European Parliament and the Council on the EU Action Plan against drug trafficking",
+        "source_date": "2025-12-04",
+        "quote": null,
+        "locator": "COM(2025) 744 final, cover page (Brussels, 4.12.2025; 'COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL on the EU Action Plan against drug trafficking')",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-5",
+          "checked_date": "2026-06-25",
+          "note": "Verified against EUR-Lex CELEX 52025DC0744 full PDF (downloaded via legal-content/EN/TXT/PDF, 21 pp). Cover page reads verbatim: 'Brussels, 4.12.2025 / COM(2025) 744 final / COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL / on the EU Action Plan against drug trafficking'. Date, COM number, title, addressees all match. Presentation date corroborated by IP/25/2923 ('Brussels, 4 December 2025'). is_primary=true."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The Action Plan complements the EU Drugs Strategy with 19 operational actions across six priority areas.",
+        "source_id": "ip-25-2923",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2923",
+        "source_title": "Commission presents new EU Drugs Strategy and Action Plan against drug trafficking to protect citizens and disrupt criminal networks",
+        "source_date": "2025-12-04",
+        "quote": "The EU Action Plan against drug trafficking complements the EU Drugs Strategy, with 19 key operational actions across six priority areas",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-5",
+          "checked_date": "2026-06-25",
+          "note": "Verified against the IP/25/2923 print/API PDF (pdftotext). Exact verbatim substring present: 'The EU Action Plan against drug trafficking complements the EU Drugs Strategy, with 19 key operational actions across six priority areas'. Independently corroborated by COM(2025) 744 body, which states 'This action plan focuses on six priority areas' and enumerates 'Action 1' through 'Action 19' (19 distinct actions). The claim's '19 operational actions' is supported by the source's '19 key operational actions' / 19 enumerated Actions. is_primary=true."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "The Action Plan outlines the key actions necessary at EU level from 2026 to 2030.",
+        "source_id": "com-2025-744",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0744",
+        "source_title": "Communication from the Commission to the European Parliament and the Council on the EU Action Plan against drug trafficking",
+        "source_date": "2025-12-04",
+        "quote": "This document outlines the key actions necessary at the EU level from 2026 to 2030 to fight drug trafficking and the criminal networks involved.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-5",
+          "checked_date": "2026-06-25",
+          "note": "Verified against EUR-Lex CELEX 52025DC0744 full PDF. Body states verbatim: 'This document outlines the key actions necessary at the EU level from 2026 to 2030 to fight drug trafficking and the criminal networks involved.' The '2026 to 2030' range is genuinely in the ACTION PLAN's primary text (unlike the Strategy COM 743, whose title carries no year range) - flagged nuance confirmed against the correct source. is_primary=true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity-act-revision",
+    "name": "Cybersecurity Act review and revision (Cybersecurity Act 2)",
+    "short_name": "Cybersecurity Act 2",
+    "ref_type": "com",
+    "ref_number": "COM(2026) 11 final",
+    "ref_status": "confirmed",
+    "date": "2026-01-20",
+    "target_year": null,
+    "status": "published",
+    "theme": "resilience-hybrid-cyber",
+    "summary": "ProtectEU announced a review and revision of the Cybersecurity Act in 2025; the Commission delivered it on 20 January 2026 as a Regulation repealing Regulation (EU) 2019/881 (the 'Cybersecurity Act 2'), reinforcing ENISA, simplifying certification and adding an ICT supply-chain security framework, accompanied by a NIS2 amendment directive.",
+    "related": [
+      "protecteu-strategy",
+      "cloud-cybersecure-measures"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In ProtectEU (April 2025) the Commission announced it would review and revise the Cybersecurity Act in 2025.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "review and revise the Cybersecurity Act in 2025",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Quote 'review and revise the Cybersecurity Act in 2025' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 (Resilience against hybrid threats / cyber) of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. is_primary=true. Announcement claim (2025 target)."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "On 20 January 2026 the Commission proposed a revised Cybersecurity Act: a Regulation on ENISA, the European cybersecurity certification framework and ICT supply chain security, repealing Regulation (EU) 2019/881.",
+        "source_id": "com-2026-11",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0011",
+        "source_title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2)",
+        "source_date": "2026-01-20",
+        "quote": null,
+        "locator": "COM(2026) 11 final, cover page (Strasbourg, 20.1.2026); title verbatim from EUR-Lex CELEX 52026PC0011",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed from EUR-Lex CELEX 52026PC0011: title verbatim 'Proposal for a Regulation ... on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2)'; cover header 'Strasbourg, 20.1.2026'; repeals Regulation (EU) 2019/881. is_primary=true. Delivery one year after the strategy's 2025 target."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "The 20 January 2026 cybersecurity package also includes a proposal for a Directive amending the NIS 2 Directive (Directive (EU) 2022/2555) for simplification measures and alignment with the Cybersecurity Act.",
+        "source_id": "com-2026-13",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0013",
+        "source_title": "Proposal for a Directive of the European Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the Cybersecurity Act",
+        "source_date": "2026-01-20",
+        "quote": null,
+        "locator": "COM(2026) 13 final, cover page (Strasbourg, 20.1.2026); title verbatim from EUR-Lex CELEX 52026PC0013",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed from EUR-Lex CELEX 52026PC0013: title verbatim 'Proposal for a Directive ... amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the Cybersecurity Act'; cover header 'Strasbourg, 20.1.2026'; amends NIS2 (Directive (EU) 2022/2555). DG CNECT mirror and IP/26/105 confirm it is part of the same 20 Jan 2026 cybersecurity package. is_primary=true."
+        }
+      },
+      {
+        "id": "c4",
+        "text": "The Commission presented the cybersecurity package on 20 January 2026 under the title 'Commission strengthens EU cybersecurity resilience and capabilities' (IP/26/105).",
+        "source_id": "ip-26-105",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_105",
+        "source_title": "Commission strengthens EU cybersecurity resilience and capabilities",
+        "source_date": "2026-01-20",
+        "quote": "Commission strengthens EU cybersecurity resilience and capabilities",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Title 'Commission strengthens EU cybersecurity resilience and capabilities' confirmed VERBATIM from the official DG CNECT mirror (digital-strategy.ec.europa.eu, published 20 Jan 2026) AND from the presscorner print/API PDF (IP_26_105_EN.pdf), which decoded this pass and showed the same headline. IP/26/105 ref confirmed from presscorner URL path. Both sources is_primary=true; presscorner detail page itself is a JS app and is not used for the quote."
+        }
+      }
+    ]
+  },
+  {
+    "id": "counter-terrorism-agenda-2026",
+    "name": "ProtectEU: Agenda to prevent and counter terrorism",
+    "short_name": "Counter-terrorism Agenda",
+    "ref_type": "com",
+    "ref_number": "COM(2026) 101 final",
+    "ref_status": "confirmed",
+    "date": "2026-02-26",
+    "target_year": null,
+    "status": "published",
+    "theme": "counter-terrorism",
+    "summary": "On 26 February 2026 the Commission presented COM(2026) 101 final, 'ProtectEU: Agenda to prevent and counter terrorism', structured around six pillars; among its priority actions are a prevention toolbox against radicalisation of minors, a possible strengthening of the Terrorist Content Online Regulation, a Schengen Information System 'post-hit procedure', and a new EU Financial Data Retrieval System.",
+    "related": [
+      "protecteu-strategy",
+      "firearms-trafficking-directive",
+      "western-balkans-jap-ct-2025",
+      "lawful-access-roadmap",
+      "europol-eurojust-package-2026",
+      "explosives-precursors-revision",
+      "cbrn-preparedness-response-action-plan"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 26 February 2026 the Commission presented the ProtectEU Agenda to prevent and counter terrorism (COM(2026) 101 final).",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": "Brussels, 26.2.2026 COM(2026) 101 final ... ProtectEU: Agenda to prevent and counter terrorism",
+        "locator": "COM(2026) 101 final, cover page",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Cover page of COM(2026) 101 final (DG Home document-download mirror, is_primary:true) read verbatim via pdftotext: 'Brussels, 26.2.2026' (p.1), 'COM(2026) 101 final' (p.1), title 'ProtectEU: Agenda to prevent and counter terrorism' (p.1). Claim quote condenses these three fragments with an ellipsis; accurate. Date 26 Feb 2026 and ref match. Corroborated by Council cover note ST 6763/2026 ('No. Cion doc.: COM(2026) 101 final')."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The Agenda is structured around six pillars: anticipating threats; preventing radicalisation; protecting people online; protecting people in the physical environment; responding to threats and attacks; and cooperating with international partners.",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": null,
+        "locator": "COM(2026) 101 final, section 2 headings 2.1-2.6 (pp. 3-19)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Six pillar headings confirmed verbatim from COM(2026) 101 final section 2: '2.1 Anticipating threats', '2.2 Preventing radicalisation', '2.3 Protecting people online', '2.4 Protecting people in the physical environment', '2.5 Responding to threats and attacks', '2.6 Cooperating with international partners'. Each appears as a numbered section heading exactly as written in the claim. Locator 's.2.1-2.6' correct."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "The Agenda announces that the Commission will conclude the evaluation of the Terrorist Content Online (TCO) Regulation by the end of 2026 and, based on it, explore a further strengthening of the Regulation.",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": "The Commission will conclude the evaluation of the TCO Regulation by the end of 2026. Based on the evaluation, the Commission will explore a further strengthening of the TCO Regulation",
+        "locator": "COM(2026) 101 final, s.2.3.1",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in COM(2026) 101 final s.2.3.1: 'The Commission will conclude the evaluation of the TCO Regulation by the end of 2026. Based on the evaluation, the Commission will explore a further strengthening of the TCO Regulation'. Forward-looking announcement, not a delivery. Key-actions box also reads 'Explore the revision of the TCO Regulation, based on its evaluation'."
+        }
+      },
+      {
+        "id": "c4",
+        "text": "The Agenda announces a Schengen Information System 'post-hit procedure' to further share hits on terrorism-related alerts with volunteering Member States, to be proposed in the SIS evaluation.",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": "the Commission will propose a way forward on a 'post-hit procedure' to further share hits on terrorism-related alerts with volunteering Member States",
+        "locator": "COM(2026) 101 final, s.2.4.1",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in COM(2026) 101 final s.2.4.1: 'the Commission will propose a way forward on a ‘post-hit procedure’ to further share hits on terrorism-related alerts with volunteering Member States' (in the context of the overall SIS evaluation). Key-actions box repeats: 'Propose a way forward on a post-hit procedure in the SIS evaluation'. Announcement."
+        }
+      },
+      {
+        "id": "c5",
+        "text": "The Agenda announces a Prevention Toolbox for Minors, including a Parents' Guide, to counter the radicalisation of minors.",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": "Develop a Prevention Toolbox for Minors, including a Parents' Guide to Protecting Young Minds from Radicalisation in the online environment",
+        "locator": "COM(2026) 101 final, s.2.2.1 key-actions box",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in COM(2026) 101 final s.2.2.1 key-actions box: 'Develop a Prevention Toolbox for Minors, including a Parents’ Guide to Protecting Young Minds from Radicalisation in the online environment' (source continues '...and practical models for hotlines...'; quoted portion exact). Conclusion (s.3) lists 'a prevention toolbox to counter the radicalisation of minors' as a priority initiative. Announcement."
+        }
+      },
+      {
+        "id": "c6",
+        "text": "The Agenda announces an EU-wide system to enable the retrieval of financial data for tracking terrorist financing and organised crime proceeds, with a study to be launched in early 2026 and the system to be established by 2030.",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": "the Commission will launch a study in early 2026 to assess and identify the measures necessary to establish a future new EU-wide system to enable the retrieval of financial data ... This system should be established by 2030",
+        "locator": "COM(2026) 101 final, s.2.5.1",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in COM(2026) 101 final s.2.5.1: 'the Commission will launch a study in early 2026 to assess and identify the measures necessary to establish a future new EU-wide system to enable the retrieval of financial data ... This system should be established by 2030'. Ellipsis correctly elides 'for the purpose of tracking terrorist financing and organised crime proceeds.' Key-actions box names 'an EU Financial data Retrieval System'. Announcement only; no instrument tabled."
+        }
+      },
+      {
+        "id": "c7",
+        "text": "The Agenda announces a legislative proposal to harmonise the criminalisation of firearms trafficking and other firearms-related offences in early 2026, including blueprints to manufacture 3D-printed firearms.",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": "The Commission will present a legislative proposal to harmonise the criminalisation of firearms trafficking and other firearms-related offences in early 2026, including the illicit creation, possession and dissemination of blueprints to manufacture 3-D printed firearms",
+        "locator": "COM(2026) 101 final, s.2.4.2",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in COM(2026) 101 final s.2.4.2: 'The Commission will present a legislative proposal to harmonise the criminalisation of firearms trafficking and other firearms-related offences in early 2026, including the illicit creation, possession and dissemination of blueprints to manufacture 3-D printed firearms'. Exact match. This proposal was delivered the same day as COM(2026) 102 (firearms-trafficking-directive)."
+        }
+      },
+      {
+        "id": "c8",
+        "text": "The Agenda announces that the Commission is reviewing the EU Regulation on the marketing and use of explosives precursors (Regulation (EU) 2019/1148).",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": "the Commission is reviewing the EU Regulation on explosives precursors",
+        "locator": "COM(2026) 101 final, s.2.4.2 (footnote 43 identifies Regulation (EU) 2019/1148)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in COM(2026) 101 final s.2.4.2: 'the Commission is reviewing the EU Regulation on explosives precursors' (footnote 43 identifies Regulation (EU) 2019/1148 of 20 June 2019). Status confirmed adversarially: the Agenda announces a REVIEW only ('is reviewing' / key-actions box 'Review the Regulation on explosives precursors'); no revision COM proposal tabled. No tabled-revision/amendment language found in the document."
+        }
+      },
+      {
+        "id": "c9",
+        "text": "The Agenda announces that the Commission will propose revisions of the mandates of Europol and Eurojust to strengthen their roles in the law enforcement and judicial response to terrorism.",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": "Propose revisions of the mandates of Europol and Eurojust, strengthening their roles in law enforcement and judicial response to terrorism",
+        "locator": "COM(2026) 101 final, s.2.5 key-actions box",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in COM(2026) 101 final s.2.5 key-actions box: 'Propose revisions of the mandates of Europol and Eurojust, strengthening their roles in law enforcement and judicial response to terrorism'. Exact match. Linked to the Europol/Eurojust package (IP/26/1420, 24 Jun 2026) tracked separately."
+        }
+      }
+    ]
+  },
+  {
+    "id": "firearms-trafficking-directive",
+    "name": "Proposal for a Directive on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260",
+    "short_name": "Firearms Trafficking Directive",
+    "ref_type": "com",
+    "ref_number": "COM(2026) 102 final",
+    "ref_status": "confirmed",
+    "date": "2026-02-26",
+    "target_year": null,
+    "status": "tabled",
+    "theme": "organised-crime-drugs-firearms",
+    "summary": "On 26 February 2026, alongside the counter-terrorism Agenda, the Commission tabled COM(2026) 102 final, a proposed Directive on combating firearms trafficking and other firearms-related offences — described by the Commission as the first legislative initiative adopted under ProtectEU — introducing EU-wide common definitions and minimum penalties and covering blueprints for 3D-printed firearms.",
+    "related": [
+      "protecteu-strategy",
+      "organised-crime-modernised-rules",
+      "counter-terrorism-agenda-2026"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 26 February 2026 the Commission presented a proposal for a Directive to combat firearms trafficking and other firearms-related offences in the EU.",
+        "source_id": "ip-26-421",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_421",
+        "source_title": "Commission proposes EU-wide rules against the trafficking of illicit firearms",
+        "source_date": "2026-02-26",
+        "quote": "The European Commission has presented a proposal for a directive to combat firearms trafficking and other firearms-related offences in the EU.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-6",
+          "checked_date": "2026-06-25",
+          "note": "Verified against IP/26/421 print/API PDF (extracted via pdftotext; presscorner JS detail page not used). Opening paragraph reads verbatim: 'The European Commission has presented a proposal for a directive to combat firearms trafficking and other firearms-related offences in the EU.' Dateline 'Brussels, 26 February 2026'. Quote matches the source exactly."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The proposal is COM(2026) 102 final, procedure 2026/0059 (COD), and amends Directive (EU) 2024/1260.",
+        "source_id": "com-2026-102",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0102",
+        "source_title": "Proposal for a Directive of the European Parliament and of the Council on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260",
+        "source_date": "2026-02-26",
+        "quote": "COM(2026) 102 final 2026/0059 (COD)",
+        "locator": "COM(2026) 102 final, cover page (Brussels, 26.2.2026); CELEX 52026PC0102; corroborated by EUR-Lex procedure 2026_59",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-6",
+          "checked_date": "2026-06-25",
+          "note": "Verified against EUR-Lex CELEX 52026PC0102 (HTML). Cover page shows 'COM(2026) 102 final' and procedure '2026/0059 (COD)', dateline 'Brussels, 26.2.2026', full title 'Proposal for a DIRECTIVE ... on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260'. Amendment to Directive (EU) 2024/1260 confirmed (Article 20). All three quote elements present. The registration-date vs presentation-date discrepancy (27/02 vs 26/02) is noted in the source registry and not normalised."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "The Commission described the firearms proposal as the first legislative initiative to be adopted under the ProtectEU European Internal Security Strategy.",
+        "source_id": "ip-26-421",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_421",
+        "source_title": "Commission proposes EU-wide rules against the trafficking of illicit firearms",
+        "source_date": "2026-02-26",
+        "quote": "This is the first legislative initiative to be adopted under the European Internal Security Strategy, ProtectEU.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-6",
+          "checked_date": "2026-06-25",
+          "note": "Verified verbatim in IP/26/421 print PDF, opening paragraph: 'This is the first legislative initiative to be adopted under the European Internal Security Strategy, ProtectEU.' The site's summary wording ('first legislative initiative adopted under ProtectEU') is an accurate paraphrase of this primary-source sentence. Corroborated on the DG Home mirror (dghome-news-firearms-2026-02-26): 'This is the first legislative initiative to be adopted under the Protect EU European Internal Security Strategy.'"
+        }
+      },
+      {
+        "id": "c4",
+        "text": "The proposal sets minimum upper-limit penalties of at least 2 years for 3D-printing blueprints, at least 5 years for possession of illicit firearms, and at least 8 years for trafficking and manufacturing of illicit firearms.",
+        "source_id": "ip-26-421",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_421",
+        "source_title": "Commission proposes EU-wide rules against the trafficking of illicit firearms",
+        "source_date": "2026-02-26",
+        "quote": "at least 2 years of imprisonment for the creation, acquisition, possession and dissemination of 3D blueprints, at least 5 years for the possession of illicit firearms ... and at least 8 years for the trafficking and manufacturing of illicit firearms.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-6",
+          "checked_date": "2026-06-25",
+          "note": "Penalty tiers verified verbatim in IP/26/421 print PDF ('EU-wide definitions and penalties' section): 'Member States should set an upper limit of penalties ... of at least 2 years of imprisonment for the creation, acquisition, possession and dissemination of 3D blueprints, at least 5 years for the possession of illicit firearms, essential components and ammunition, and at least 8 years for the trafficking and manufacturing of illicit firearms.' The claim's ellipsis correctly omits 'essential components and ammunition'. Independently corroborated by the operative articles of COM(2026) 102 (EUR-Lex CELEX 52026PC0102): Art. 5(2) sets at least two years for 3D blueprints, at least five years for illicit possession, at least eight years for trafficking and manufacturing."
+        }
+      },
+      {
+        "id": "c5",
+        "text": "The proposal obliges each Member State to establish a National Firearms Focal Point for operational cross-border cooperation, and introduces a minimum dataset for registering seized firearms.",
+        "source_id": "ip-26-421",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_421",
+        "source_title": "Commission proposes EU-wide rules against the trafficking of illicit firearms",
+        "source_date": "2026-02-26",
+        "quote": "The proposal includes an obligation for Member States to establish a National Firearms Focal Point.",
+        "locator": "IP/26/421 print PDF, 'Stronger cross-border cooperation' and 'Improved data collection' sections",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-6",
+          "checked_date": "2026-06-25",
+          "note": "Both limbs verified in IP/26/421 print PDF. 'Stronger cross-border cooperation' section: 'The proposal includes an obligation for Member States to establish a National Firearms Focal Point. It enables operational cooperation between Member States...'. 'Improved data collection and criminal analysis' section: 'This includes a minimum dataset to register firearms seized by law enforcement or other competent authorities.' Both corroborated in COM(2026) 102 operative text (Art. 15 central National Firearms Focal Point; Art. 17 minimum dataset for registering seized firearms, detailed in the Annex)."
+        }
+      },
+      {
+        "id": "c6",
+        "text": "The proposed Directive covers the illicit creation, acquisition, possession and dissemination of blueprints to manufacture 3D-printed firearms.",
+        "source_id": "dghome-news-firearms-2026-02-26",
+        "source_url": "https://home-affairs.ec.europa.eu/news/commission-proposes-new-rules-combat-trafficking-illicit-firearms-2026-02-26_en",
+        "source_title": "Commission proposes new rules to combat the trafficking of illicit firearms",
+        "source_date": "2026-02-26",
+        "quote": "3D printing of firearms: illicit creation, acquisition, possession and dissemination of blueprints (maximum penalty of at least 2 years)",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-6",
+          "checked_date": "2026-06-25",
+          "note": "Verified on the DG Home news mirror (is_primary true): '3D printing of firearms: illicit creation, acquisition, possession and dissemination of blueprints (maximum penalty of at least 2 years)'. The same wording appears in IP/26/421 print PDF ('the illicit creation, acquisition, possession and dissemination of blueprints for 3D printing of firearms') and is matched by COM(2026) 102 Art. 5(2)(d). Claim wording supported."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eu-ports-strategy",
+    "name": "EU Ports Strategy",
+    "short_name": "EU Ports Strategy",
+    "ref_type": "com",
+    "ref_number": "COM(2026) 112 final",
+    "ref_status": "confirmed",
+    "date": "2026-03-04",
+    "target_year": null,
+    "status": "published",
+    "theme": "resilience-hybrid-cyber",
+    "summary": "ProtectEU announced an EU Ports Strategy for 2025; the Commission adopted it on 4 March 2026 as a Communication (COM(2026) 112 final) to strengthen the competitiveness, resilience, security and sustainability of Europe's ports.",
+    "related": [
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In ProtectEU (April 2025) the Commission announced it would propose an EU Ports Strategy in 2025.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "propose an EU Ports Strategy in 2025",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Quote 'propose an EU Ports Strategy in 2025' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. (Note: the body narrative uses different wording 'In developing the upcoming EU Ports Strategy ...'; the exact quoted clause is the Key-actions bullet.) is_primary=true. Announcement claim (2025 target)."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "On 4 March 2026 the Commission adopted the EU Ports Strategy, a Communication to strengthen the competitiveness, resilience, security and sustainability of Europe's ports.",
+        "source_id": "com-2026-112",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0112",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions - EU Ports Strategy",
+        "source_date": "2026-03-04",
+        "quote": null,
+        "locator": "COM(2026) 112 final, cover page (Brussels, 4.3.2026); title and COM number verbatim from EUR-Lex CELEX 52026DC0112",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed from EUR-Lex CELEX 52026DC0112: title verbatim 'Communication from the Commission ... - EU Ports Strategy'; COM(2026) 112 final; cover header 'Brussels, 4.3.2026'. Document addresses competitiveness, resilience, security and sustainability of ports. is_primary=true. Delivery one year after the strategy's 2025 target."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "DG MOVE described the EU Ports Strategy as a comprehensive framework to step up the competitiveness, resilience, security and sustainability of Europe's ports.",
+        "source_id": "dg-move-ports-strategy-2026",
+        "source_url": "https://transport.ec.europa.eu/news-events/news/commission-unveils-eu-ports-strategy-strengthen-competitiveness-security-and-sustainability-european-2026-03-04_en",
+        "source_title": "Commission unveils EU Ports Strategy to strengthen competitiveness, security and sustainability of European ports",
+        "source_date": "2026-03-04",
+        "quote": "a comprehensive framework to step up the competitiveness, resilience, security and sustainability of Europe's ports",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Quote 'a comprehensive framework to step up the competitiveness, resilience, security and sustainability of Europe's ports' confirmed VERBATIM in the first paragraph of the DG MOVE news page (transport.ec.europa.eu, 4 Mar 2026): 'The European Commission today adopted the EU Ports Strategy, a comprehensive framework to step up the competitiveness, resilience, security and sustainability of Europe's ports.' is_primary=true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "europol-eurojust-package-2026",
+    "name": "Commission package strengthening Europol and Eurojust",
+    "short_name": "Europol/Eurojust package",
+    "ref_type": "ip",
+    "ref_number": "IP/26/1420",
+    "ref_status": "confirmed",
+    "date": "2026-06-24",
+    "target_year": null,
+    "status": "tabled",
+    "theme": "eu-security-agencies",
+    "summary": "On 24 June 2026 the Commission tabled a package to strengthen Europol and Eurojust as part of ProtectEU, comprising two regulations strengthening the two agencies' mandates, a recast Directive revising the European Investigation Order and introducing a new European Remote Participation Order, and a regulation amending the Data Protection Regulation for Union institutions and bodies (EUDPR).",
+    "related": [
+      "protecteu-strategy",
+      "lawful-access-roadmap",
+      "counter-terrorism-agenda-2026",
+      "frontex-reinforcement-2026"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 24 June 2026 the European Commission presented a package to strengthen Europol and Eurojust to step up the fight against cross-border crime and terrorism.",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "locator": "IP/26/1420 print PDF, title and dateline 'Brussels, 24 June 2026'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Verified against the IP/26/1420 print/API PDF (archive_url; pdftotext clean). Title verbatim: 'Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism'. Dateline 'Brussels, 24 June 2026' and footer reference 'IP/26/1420' both present. Source is_primary:true. Claim text ('presented a package to strengthen Europol and Eurojust to step up the fight against cross-border crime and terrorism') supported."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The package includes two regulations to strengthen the mandates of Europol and Eurojust, a revision of the European Investigation Order, and amendments to the Data Protection Regulation for Union institutions and bodies.",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": "The package includes two regulations to strengthen the mandates of Europol and Eurojust, a revision of the European Investigation Order, and amendments to the Data Protection Regulation for Union institutions and bodies.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the IP/26/1420 print PDF: 'The package includes two regulations to strengthen the mandates of Europol and Eurojust, a revision of the European Investigation Order, and amendments to the Data Protection Regulation for Union institutions and bodies.' Source is_primary:true. The four component COM numbers are confirmed separately under c3-c6."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "The proposal to strengthen Europol is Regulation COM(2026) 580 final (2026/0165 (COD)), which amends Regulations (EU) 2018/1726 and (EU) 2024/982 and repeals Regulation (EU) 2016/794.",
+        "source_id": "com-2026-580",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0580",
+        "source_title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Law Enforcement Cooperation (Europol), amending Regulation (EU) 2018/1726 and Regulation (EU) 2024/982, and repealing Regulation (EU) 2016/794",
+        "source_date": "2026-06-24",
+        "quote": "COM(2026) 580 final",
+        "locator": "Proposal cover page: 'Brussels, 24.6.2026 / COM(2026) 580 final / 2026/0165 (COD)'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "COM number read directly from the proposal cover page in the actual PDF (com-2026-580 archive_url, home-affairs document download; application/pdf, 1.45 MB). Cover reads verbatim: 'Brussels, 24.6.2026 / COM(2026) 580 final / 2026/0165 (COD)' and title 'on the European Union Agency for Law Enforcement Cooperation (Europol), amending Regulation (EU) 2018/1726 and Regulation (EU) 2024/982, and repealing Regulation (EU) 2016/794'. Service docs {SEC(2026) 580 final} - {SWD(2026) 580-582 final} also on cover. Source is_primary:true. NB: EUR-Lex CELEX 52026PC0580 (the claim source_url) still returns HTTP 404 'The requested document does not exist' on 2026-06-25 (same-day-tabled docs not yet indexed); OEIL procedure 2026_165 also still 404. COM number verified solely from the cover-page PDF I read, which per protocol supports 'verified' on this is_primary:true source. Recommend the CELEX URL be flipped to resolvable once EUR-Lex indexes it."
+        }
+      },
+      {
+        "id": "c4",
+        "text": "The proposal to strengthen Eurojust is Regulation COM(2026) 570 final (2026/0164 (COD)), which repeals Regulation (EU) 2018/1727.",
+        "source_id": "com-2026-570",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0570",
+        "source_title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Criminal Justice Cooperation (Eurojust) and repealing Regulation (EU) 2018/1727",
+        "source_date": "2026-06-24",
+        "quote": "COM(2026) 570 final",
+        "locator": "Proposal cover page: 'Brussels, 24.6.2026 / COM(2026) 570 final / 2026/0164 (COD)'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "COM number read directly from the proposal cover page in the actual PDF (com-2026-570 archive_url, commission.europa.eu document download; 127-page PDF). Cover reads verbatim: 'Brussels, 24.6.2026 / COM(2026) 570 final / 2026/0164 (COD)' and title 'on the European Union Agency for Criminal Justice Cooperation (Eurojust) and repealing Regulation (EU) 2018/1727'. Service docs {SEC(2026) 570 final} - {SWD(2026) 570-573 final} on cover. Source is_primary:true. NB: EUR-Lex CELEX 52026PC0570 (claim source_url) still HTTP 404 on 2026-06-25; OEIL procedure 2026_164 still 404. COM number verified from the cover-page PDF I read."
+        }
+      },
+      {
+        "id": "c5",
+        "text": "The revision of the European Investigation Order takes the form of a recast Directive, COM(2026) 313 final (2026/0172 (COD)), which also introduces a new European Remote Participation Order.",
+        "source_id": "com-2026-313",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0313",
+        "source_title": "Proposal for a Directive of the European Parliament and of the Council regarding the European Investigation Order in criminal matters and the European Remote Participation Order (recast)",
+        "source_date": "2026-06-23",
+        "quote": "COM(2026) 313 final",
+        "locator": "Proposal cover page: 'Brussels, 23.6.2026 / COM(2026) 313 final / 2026/0172 (COD)'; title 'regarding the European Investigation Order in criminal matters and the European Remote Participation Order (recast)'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "COM number read directly from the proposal cover page in the actual PDF (com-2026-313 archive_url, commission.europa.eu document download). Cover reads verbatim: 'Brussels, 23.6.2026 / COM(2026) 313 final / 2026/0172 (COD)' and title 'DIRECTIVE ... regarding the European Investigation Order in criminal matters and the European Remote Participation Order (recast)'. Single recast Directive carrying both the revised EIO and the new ERPO, confirmed. Cover date 23.6.2026 (one day before the 24 June presentation) is genuine, not normalised. Source is_primary:true. CORROBORATION: the EUR-Lex/OEIL procedure page 2026_172 (https://eur-lex.europa.eu/procedure/EN/2026_172) IS now live (HTTP 200) and shows '2026/0172/COD' with the verbatim title; the CELEX HTML page 52026PC0313 itself still returns HTTP 404. COM number verified from the cover-page PDF I read; title independently corroborated on EUR-Lex."
+        }
+      },
+      {
+        "id": "c6",
+        "text": "The amendment to the Data Protection Regulation for Union institutions and bodies (Regulation (EU) 2018/1725) is Regulation COM(2026) 314 final (2026/0173 (COD)).",
+        "source_id": "com-2026-314",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0314",
+        "source_title": "Proposal for a Regulation of the European Parliament and of the Council amending Regulation (EU) 2018/1725 of the European Parliament and of the Council on the protection of natural persons with regard to the processing of personal data by the Union institutions, bodies, offices and agencies and on the free movement of such data",
+        "source_date": "2026-06-23",
+        "quote": "COM(2026) 314 final",
+        "locator": "Proposal cover page: 'Brussels, 23.6.2026 / COM(2026) 314 final / 2026/0173 (COD)'; title 'amending Regulation (EU) 2018/1725'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "COM number read directly from the proposal cover page in the actual PDF (com-2026-314 archive_url, commission.europa.eu document download). Cover reads verbatim: 'Brussels, 23.6.2026 / COM(2026) 314 final / 2026/0173 (COD)' and title 'REGULATION ... amending Regulation (EU) 2018/1725 ... on the protection of natural persons with regard to the processing of personal data by the Union institutions, bodies, offices and agencies and on the free movement of such data' (the EUDPR). Source is_primary:true. CORROBORATION: EUR-Lex/OEIL procedure page 2026_173 (https://eur-lex.europa.eu/procedure/EN/2026_173) IS now live (HTTP 200), shows '2026/0173/COD' and the verbatim 'amending Regulation (EU) 2018/1725 ...' title; the CELEX HTML page 52026PC0314 still returns HTTP 404. COM number verified from the cover-page PDF I read; title corroborated on EUR-Lex."
+        }
+      },
+      {
+        "id": "c7",
+        "text": "Under the proposal, Europol will establish a secure, scalable and sovereign cloud infrastructure and a Police Shared Data Space, so investigators can work jointly and virtually on common cases.",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": "Europol will establish a secure, scalable and sovereign cloud infrastructure, and a Police Shared Data Space, so investigators can work jointly – virtually – on common cases.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the IP/26/1420 print PDF (bullet 1, 'More efficient and secure information exchange'): 'Europol will establish a secure, scalable and sovereign cloud infrastructure, and a Police Shared Data Space, so investigators can work jointly - virtually - on common cases.' (en-dashes around 'virtually' are presentation only). Source is_primary:true. The registry note that PSDS sits at Arts 42-45 and EU Police Digital Identity at Art 51 of com-2026-580 is supplementary and not asserted in the claim text."
+        }
+      },
+      {
+        "id": "c8",
+        "text": "Europol Support Offices will be set up in Member States, staffed by police officers who have previously worked at Europol.",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": "Europol Support Offices will be set up in Member States and staffed by police officers who have previously worked at Europol.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the IP/26/1420 print PDF (bullet 2): 'Europol Support Offices will be set up in Member States and staffed by police officers who have previously worked at Europol.' The claim correctly uses 'Europol Support Offices' (the IP term); the QANDA/26/1422 uses 'Europol Support Officers' for the same mechanism, but the claim cites IP/26/1420 so 'Offices' is the right term per source. Source is_primary:true."
+        }
+      },
+      {
+        "id": "c9",
+        "text": "The proposal creates a technology and innovation hub that, for the first time, provides an EU-wide picture of capability needs for law enforcement and supports Member States' investment in joint research and development.",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": "A technology and innovation hub, providing for the first time an EU-wide picture of capability needs for law enforcement. It will also support Member States' investment in joint research and development.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the IP/26/1420 print PDF (bullet 3): 'A technology and innovation hub, providing for the first time an EU-wide picture of capability needs for law enforcement. It will also support Member States' investment in joint research and development.' Source is_primary:true. Claim text ('creates a technology and innovation hub that ... provides ... and supports') is supported."
+        }
+      },
+      {
+        "id": "c10",
+        "text": "The Commission proposed to double Europol's budget to EUR 3 billion under the next Multiannual Financial Framework (2028–2034), subject to interinstitutional negotiations, allowing Europol to double its staff.",
+        "source_id": "qanda-26-1422",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_1422",
+        "source_title": "Questions and answers on strengthening Europol and Eurojust",
+        "source_date": "2026-06-24",
+        "quote": "The Commission proposed to double Europol's budget to €3 billion under the next Multiannual Financial Framework (2028–2034), subject to interinstitutional negotiations. This would allow Europol to double its staff",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the QANDA/26/1422 print PDF: 'The Commission proposed to double Europol's budget to EUR 3 billion under the next Multiannual Financial Framework (2028-2034), subject to interinstitutional negotiations. This would allow Europol to double its staff and develop advanced technological capabilities...' (claim renders the figure as '€3 billion'; same value). Source is_primary:true. Footer ref 'QANDA/26/1422' present."
+        }
+      },
+      {
+        "id": "c11",
+        "text": "Eurojust's mandate will be expanded to strengthen its involvement in emerging areas of crime such as cybercrime, the violations of EU restrictive measures, and gender-based violence.",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": "Eurojust's mandate will also be expanded to strengthen its involvement in emerging areas of crime, such as cybercrime, the violations of EU restrictive measures, or gender-based violence.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the IP/26/1420 print PDF (Eurojust bullet 2): 'Eurojust's mandate will also be expanded to strengthen its involvement in emerging areas of crime, such as cybercrime, the violations of EU restrictive measures, or gender-based violence.' Source is_primary:true. 'Violations of EU restrictive measures' = sanctions, as noted."
+        }
+      },
+      {
+        "id": "c12",
+        "text": "The revised European Investigation Order introduces a new European Remote Participation Order to allow suspects, accused persons and victims to participate remotely in criminal court hearings from a different Member State.",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": "It also introduces a new European Remote Participation Order to allow suspects, accused persons and victims to participate remotely in criminal court hearings from a different Member State.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the IP/26/1420 print PDF: 'It also introduces a new European Remote Participation Order to allow suspects, accused persons and victims to participate remotely in criminal court hearings from a different Member State.' Source is_primary:true. The ERPO acronym and that it is carried by the recast EIO Directive (com-2026-313, 2026/0172/COD) are confirmed via QANDA/26/1422 and the EIO cover page."
+        }
+      },
+      {
+        "id": "c13",
+        "text": "The Police Shared Data Space is a secure collaborative environment built on the Europol Cloud Infrastructure and accessible through a trusted EU Police Digital Identity.",
+        "source_id": "qanda-26-1422",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_1422",
+        "source_title": "Questions and answers on strengthening Europol and Eurojust",
+        "source_date": "2026-06-24",
+        "quote": "a secure collaborative environment built on the Europol Cloud Infrastructure and accessible through a trusted EU Police Digital Identity",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the QANDA/26/1422 print PDF: 'The proposal establishes a Police Shared Data Space, a secure collaborative environment built on the Europol Cloud Infrastructure and accessible through a trusted EU Police Digital Identity.' Source is_primary:true. Same Q&A confirms collaboration is organised through 'Joint Operational Analysis Cases' and operates 'in full compliance with the EU cloud sovereignty framework'."
+        }
+      },
+      {
+        "id": "c14",
+        "text": "The Eurojust revision follows the Commission's 2025 evaluation report and is the first comprehensive revision of the Eurojust Regulation since its entry into force in 2018.",
+        "source_id": "qanda-26-1422",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_1422",
+        "source_title": "Questions and answers on strengthening Europol and Eurojust",
+        "source_date": "2026-06-24",
+        "quote": "This revision follows the Commission's 2025 evaluation report and is the first comprehensive revision of the Eurojust Regulation since its entry into force in 2018.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the QANDA/26/1422 print PDF: 'This revision follows the Commission's 2025 evaluation report and is the first comprehensive revision of the Eurojust Regulation since its entry into force in 2018.' Source is_primary:true."
+        }
+      },
+      {
+        "id": "c15",
+        "text": "The amendment to the EUDPR will allow more effective cooperation across the EU criminal justice institutions and bodies, including by extending it to the European Public Prosecutor's Office (EPPO).",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": "The revised Regulation will allow for more effective cooperation across the EU criminal justice institutions and bodies, including by extending it to the EPPO.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-2",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in the IP/26/1420 print PDF: 'The revised Regulation will allow for more effective cooperation across the EU criminal justice institutions and bodies, including by extending it to the EPPO.' (claim text spells out 'European Public Prosecutor's Office (EPPO)'; QANDA/26/1422 confirms EPPO = European Public Prosecutor's Office). Source is_primary:true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "technology-roadmap-encryption",
+    "name": "Technology Roadmap on encryption",
+    "short_name": "Encryption Technology Roadmap",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": 2026,
+    "status": "announced",
+    "theme": "data-encryption",
+    "summary": "Under ProtectEU, the Commission has announced a Technology Roadmap on encryption to identify and assess technological solutions for lawful access to encrypted data while safeguarding cybersecurity and fundamental rights. It is to be delivered in 2026 (Q2-2026 per the lawful-access roadmap); as of mid-2026 no standalone document had been published.",
+    "related": [
+      "lawful-access-roadmap",
+      "protecteu-strategy",
+      "data-retention-impact-assessment"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Under ProtectEU, the Commission announced it will prepare a Technology Roadmap on encryption to identify and assess technological solutions enabling lawful access to encrypted data while safeguarding cybersecurity and fundamental rights.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "the preparation of a Technology Roadmap on encryption, to identify and assess technological solutions that would enable law enforcement authorities to access encrypted data in a lawful manner, safeguarding cybersecurity and fundamental rights",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in CELEX 52025DC0148 (ProtectEU strategy): '...the preparation of a Technology Roadmap on encryption, to identify and assess technological solutions that would enable law enforcement authorities to access encrypted data in a lawful manner, safeguarding cybersecurity and fundamental rights.' Quote is an exact substring (trimmed to the encryption limb of a sentence that also mentions data-retention rules). The strategy's 'Key actions' list separately states 'present a Technology Roadmap on encryption ... in 2026', corroborating the target year. Announcement supported."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The lawful-access roadmap commits the Commission to deliver the Technology Roadmap on encryption in the second quarter of 2026.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": "deliver a technology roadmap on encryption (in Q2-2026)",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Quote 'deliver a technology roadmap on encryption (in Q2-2026)' confirmed verbatim in CELEX 52025DC0349 chapter IV key-action list (same passage as lawful-access c6). 'Second quarter of 2026' = Q2-2026. Commits the Commission to deliver the roadmap in Q2 2026. Forward-looking; consistent with 'announced/not yet published' status."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "An expert group supporting the Technology Roadmap on encryption — comprising experts in law enforcement, cybersecurity, encryption, communication technologies, standardisation and fundamental rights — is to deliver its conclusions by 2026.",
+        "source_id": "dghome-encryption-page",
+        "source_url": "https://home-affairs.ec.europa.eu/policies/internal-security/lawful-access-data/encryption_en",
+        "source_title": "Encryption",
+        "source_date": "2025-06-24",
+        "quote": "The expert group tasked to support the Commission in this endeavour will include experts in law enforcement, cybersecurity, encryption, communication technologies, standardisation and fundamental rights to deliver its conclusions by 2026.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim on DG Home encryption policy page: 'The expert group tasked to support the Commission in this endeavour will include experts in law enforcement, cybersecurity, encryption, communication technologies, standardisation and fundamental rights to deliver its conclusions by 2026.' The page also frames the roadmap in future tense ('the Commission will prepare a Technology Roadmap on encryption...') and nowhere states it has been published, supporting the initiative's 'announced' status as of mid-2026. Page is undated (server-rendered, not a JS shell); content confirmed present."
+        }
+      }
+    ]
+  },
+  {
+    "id": "data-retention-impact-assessment",
+    "name": "Impact assessment on retention of data by service providers for criminal proceedings",
+    "short_name": "Data retention impact assessment",
+    "ref_type": "none",
+    "ref_number": "14680",
+    "ref_status": "confirmed",
+    "date": null,
+    "target_year": 2026,
+    "status": "in-preparation",
+    "theme": "data-encryption",
+    "summary": "In May 2025 the Commission launched an impact assessment (Have-your-say initiative 14680) on retention of data by service providers for criminal proceedings, with a view to updating EU data-retention rules. Public consultations ran in 2025; per the Commission's Better Regulation system the impact assessment is planned for Q1 2026. No dated legislative proposal is committed in any primary EU source.",
+    "related": [
+      "lawful-access-roadmap",
+      "protecteu-strategy",
+      "technology-roadmap-encryption"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In May 2025 the Commission launched the process to prepare an impact assessment on retention of data by service providers for criminal proceedings.",
+        "source_id": "dghome-data-retention-page",
+        "source_url": "https://home-affairs.ec.europa.eu/policies/internal-security/lawful-access-data/data-retention_en",
+        "source_title": "Data retention",
+        "source_date": "2025-05-01",
+        "quote": "In May 2025, the Commission launched the process to prepare an Impact Assessment on Retention of data by service providers for criminal proceedings.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim on DG Home data-retention policy page: 'In May 2025, the Commission launched the process to prepare an Impact Assessment on Retention of data by service providers for criminal proceedings.' Page is server-rendered (content present, not a JS shell) and undated; source_date set to May 2025 per the sentence. Corroborated by the Better Regulation initiative 14680 (created/published May 2025)."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The data-retention impact assessment is registered as Commission initiative 14680, led by DG HOME, and per the Commission's Better Regulation system is planned for adoption (as a Staff Working Document) in the first quarter of 2026.",
+        "source_id": "hys-14680",
+        "source_url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14680-Impact-assessment-on-retention-of-data-by-service-providers-for-criminal-proceedings-_en",
+        "source_title": "Impact assessment on retention of data by service providers for criminal proceedings",
+        "source_date": "2025-05-21",
+        "quote": null,
+        "locator": "Commission Better Regulation API, brpapi/groupInitiatives/14680: leadDG HOME, type SWD, stage PLANNING_WORKFLOW/ACTIVE, Commission adoption planned Q1 2026 (2026-01-01 to 2026-03-31)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed against the Commission Better Regulation API (brpapi/groupInitiatives/14680?language=EN), treated as the issuing institution's own primary status feed (the have-your-say HTML is a JS app). API returns: id/groupId 14680, dg 'HOME', foreseenActType 'SWD', initiativeStatus 'ACTIVE', stage 'PLANNING_WORKFLOW'. The SWD publication object carries plannedStartDate 2026/01/01, plannedEndDate 2026/03/31, plannedPeriod 'Q-2026-1' = Commission adoption planned Q1 2026. All elements of the locator match. Re-queried at verification time (planned quarter may still shift). Caveat noted in claim: Q1-2026 is the impact-assessment SWD, not a legislative proposal."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "The Commission ran two public consultations on the initiative in 2025: a call for evidence / impact-assessment consultation (21 May to 18 June 2025) and an open public consultation (20 June to 12 September 2025).",
+        "source_id": "hys-14680",
+        "source_url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14680-Impact-assessment-on-retention-of-data-by-service-providers-for-criminal-proceedings-_en",
+        "source_title": "Impact assessment on retention of data by service providers for criminal proceedings",
+        "source_date": "2025-05-21",
+        "quote": null,
+        "locator": "Commission Better Regulation API, brpapi/groupInitiatives/14680: CFE/IA consultation 2025-05-21 to 2025-06-18 (5024 feedback); open public consultation 2025-06-20 to 2025-09-12 (5226 feedback)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed against Better Regulation API 14680. CFE_IMPACT_ASSESS publication: published (opened) 2025/05/21, endDate 2025/06/18, totalFeedback 5024 -> matches 'call for evidence / impact-assessment consultation (21 May to 18 June 2025)'. OPC_LAUNCHED publication: published (opened) 2025/06/20, endDate 2025/09/12, totalFeedback 5226 -> matches 'open public consultation (20 June to 12 September 2025)'. Both windows and feedback counts match the locator exactly (start = publishedDate of each publication; API's separate startDate field is null)."
+        }
+      },
+      {
+        "id": "c4",
+        "text": "The lawful-access roadmap commits the Commission to prepare, in 2025, an impact assessment with a view to updating EU rules on data retention.",
+        "source_id": "com-2025-349",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+        "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+        "source_date": "2025-06-24",
+        "quote": "In 2025, the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-3",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in CELEX 52025DC0349 (chapter I key action): 'In 2025, the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate.' Exact match including the leading 'In 2025'. Same passage as lawful-access c4. Commits the Commission, in 2025, to prepare the data-retention impact assessment. Announcement supported."
+        }
+      }
+    ]
+  },
+  {
+    "id": "organised-crime-modernised-rules",
+    "name": "Modernised rules on organised crime (revision of the 2008 Framework Decision)",
+    "short_name": "Organised crime rules",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": 2026,
+    "status": "in-preparation",
+    "theme": "organised-crime-drugs-firearms",
+    "summary": "ProtectEU announced a new legal framework on organised crime (revising Council Framework Decision 2008/841/JHA), targeted for 2026. As of June 2026 it is in preparation: a public consultation ran 22 Jan – 10 Apr 2026; no legislative proposal has been tabled.",
+    "related": [
+      "protecteu-strategy",
+      "firearms-trafficking-directive",
+      "children-against-crime-action-plan"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The ProtectEU strategy announced a new legal framework on organised crime, with stronger rules on investigations.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "A new legal framework on organised crime, with stronger rules on investigations,",
+        "locator": "IP/25/920 print PDF, section 'Fighting serious and organised crime', bullet list",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-6",
+          "checked_date": "2026-06-25",
+          "note": "Verified verbatim in IP/25/920 print/API PDF (extracted via pdftotext). Under the section heading 'Fighting serious and organised crime', the bullet list contains exactly: 'A new legal framework on organised crime, with stronger rules on investigations,'. ANNOUNCEMENT claim, accurately framed. Underlying Communication is COM(2025) 148 final."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "In January 2026 the Commission opened a public consultation to prepare new EU rules to fight organised crime, gathering views on the implementation of the Framework Decision on organised crime, open for feedback until 10 April 2026.",
+        "source_id": "dghome-news-oc-consultation-2026-01-22",
+        "source_url": "https://home-affairs.ec.europa.eu/news/public-consultation-new-eu-rules-fight-organised-crime-2026-01-22_en",
+        "source_title": "Public consultation on new EU rules to fight organised crime",
+        "source_date": "2026-01-22",
+        "quote": null,
+        "locator": "DG Home news 2026-01-22; consultation on implementation of the Framework Decision (2008/841/JHA), deadline 10 April 2026",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-6",
+          "checked_date": "2026-06-25",
+          "note": "Gist confirmed but one specific identifier not verifiable on the cited primary source. The DG Home news page (2026-01-22) verbatim confirms: opened a public consultation 'to help prepare new EU rules to counter organised crime'; the consultation 'aims to gather views on: the implementation of the Framework Decision; the scale of the threat from organised crime; ...'; and 'open for feedback until 10 April 2026 (midnight Brussels time)'. However, the cited page names only 'the Framework Decision' generically and does NOT state the number '2008/841/JHA' verbatim. The earlier call-for-evidence page (2025-06-19) also does not contain '2008/841' or 'Framework Decision'. The Have-your-say initiative 14639 portal page is a JavaScript app and could not be decoded (alternatives attempted: the public-consultation sub-page, Wayback — fetch unavailable). The number 2008/841/JHA is factually the EU organised-crime Framework Decision, but per the cut/adversarial rule the cited primary source does not support the specific reference verbatim. EXACT VERIFYING REWRITE: 'In January 2026 the Commission opened a public consultation to prepare new EU rules to fight organised crime, gathering views on the implementation of the Framework Decision on organised crime, open for feedback until 10 April 2026.' (drop the '2008/841/JHA' identifier, or re-source it to a primary page that states the number, to reach verified).  Editorial (per FC-6): dropped the '2008/841/JHA' identifier, which is not stated verbatim on the cited consultation page."
+        }
+      }
+    ]
+  },
+  {
+    "id": "explosives-precursors-revision",
+    "name": "Revision of the Regulation on the marketing and use of explosives precursors",
+    "short_name": "Explosives precursors revision",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": 2026,
+    "status": "in-preparation",
+    "theme": "counter-terrorism",
+    "summary": "The Commission announced in the counter-terrorism Agenda that it is reviewing the EU Regulation on the marketing and use of explosives precursors (Regulation (EU) 2019/1148); as of June 2026 no revision proposal has been tabled.",
+    "related": [
+      "counter-terrorism-agenda-2026"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The Commission announced that it is reviewing the EU Regulation on the marketing and use of explosives precursors (Regulation (EU) 2019/1148).",
+        "source_id": "com-2026-101",
+        "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+        "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+        "source_date": "2026-02-26",
+        "quote": "the Commission is reviewing the EU Regulation on explosives precursors",
+        "locator": "COM(2026) 101 final, s.2.4.2 (footnote 43: Regulation (EU) 2019/1148)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-4",
+          "checked_date": "2026-06-25",
+          "note": "Quote verbatim in COM(2026) 101 final s.2.4.2: 'the Commission is reviewing the EU Regulation on explosives precursors' (footnote 43: Regulation (EU) 2019/1148 of 20 June 2019). Status checked carefully: this is a REVIEW announcement only — the document's key-actions box reads 'Review the Regulation on explosives precursors', and no revision COM proposal / amendment text appears in the document. Claim text ('is reviewing') and initiative status ('in-preparation', ref_status 'unverified') correctly reflect that no revision has been tabled as of 2026-06-24. Source is_primary:true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "frontex-reinforcement-2026",
+    "name": "Legislative proposal to reinforce Frontex's role and tasks",
+    "short_name": "Reinforce Frontex",
+    "ref_type": "com",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": 2026,
+    "status": "announced",
+    "theme": "eu-security-agencies",
+    "summary": "ProtectEU (COM(2025) 148) announced a legislative proposal to reinforce Frontex's role and tasks in 2026. As of 24 June 2026 no proposal had been tabled; the Legislative Train lists it as 'Announced' with an indicative Q3-2026 timing.",
+    "related": [
+      "protecteu-strategy",
+      "europol-eurojust-package-2026"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The ProtectEU strategy announced a legislative proposal to reinforce Frontex's role and tasks in 2026.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "a legislative proposal to reinforce Frontex's role and tasks in 2026",
+        "locator": "COM(2025) 148 final, Section 3 'Key actions' list",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-7",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim confirmed against the COM(2025) 148 full-text HTML (EUR-Lex CELEX 52025DC0148). The 'Key actions' list in Section 3 contains the bullet '·a legislative proposal to reinforce Frontex's role and tasks in 2026' exactly as quoted. is_primary=true. Announcement claim (future-tense 'Key actions'), correctly framed as 'announced'."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "As of 24 June 2026 the Frontex-reinforcement proposal had not yet been tabled; the European Parliament's Legislative Train listed it as 'Announced' with an indicative Q3-2026 Commission Work Programme date.",
+        "source_id": "legtrain-frontex-mandate",
+        "source_url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-era-for-european-defence-and-security/file-strengthening-frontex",
+        "source_title": "Reinforcing the mandate of the European Border and Coast Guard Agency",
+        "source_date": "2026-05-22",
+        "quote": null,
+        "locator": "Legislative Train file 'Reinforcing the mandate of the European Border and Coast Guard Agency', status field ('Announced') and metadata (CWP indicative date Q3 2026), latest update 22/05/2026",
+        "verification": {
+          "status": "partially-verified",
+          "checked_by": "FC-7",
+          "checked_date": "2026-06-25",
+          "note": "The sole cited source is the EP Legislative Train file 'Reinforcing the mandate of the European Border and Coast Guard Agency' (is_primary=false, official secondary) — per protocol §7.1 and the schema, a claim cannot reach 'verified' on a non-primary source alone. The Legislative Train indeed lists the file under 'A new era for European defence and security' with the Commission intending to present a proposal in Q3 2026 per CWP 2026, consistent with the claim. The 'not yet tabled as of 24 June 2026' element rests on absence from EUR-Lex, which by protocol cannot itself confer 'verified'. CANNOT reach verified. Verifying rewrite: 'The European Parliament's Legislative Train lists the proposal to reinforce the mandate of the European Border and Coast Guard Agency (Frontex) as forthcoming, with the Commission intending to present it in 2026 (indicative Q3 2026 under the 2026 Commission Work Programme).' Even rewritten, it stays partially-verified because the source is official-secondary."
+        }
+      }
+    ]
+  },
+  {
+    "id": "euccs-2026",
+    "name": "Legislative proposal to establish a European Critical Communications System",
+    "short_name": "EU Critical Communications (EUCCS)",
+    "ref_type": "com",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": 2026,
+    "status": "announced",
+    "theme": "eu-security-agencies",
+    "summary": "ProtectEU (COM(2025) 148) announced a legislative proposal to establish a European Critical Communications System (EUCCS) in 2026 to link Member States' next-generation critical communication systems. As of 24 June 2026 no proposal had been tabled; DG Home (Jan 2026) described it as forthcoming 'this summer'.",
+    "related": [
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The ProtectEU strategy announced a legislative proposal to establish a European Critical Communications System in 2026.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "a legislative proposal to establish a European Critical Communications System in 2026",
+        "locator": "COM(2025) 148 final, Section 3 'Key actions' list",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-7",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim confirmed against COM(2025) 148 full-text HTML (CELEX 52025DC0148). Section 3 'Key actions' list contains '·a legislative proposal to establish a European Critical Communications System in 2026' exactly as quoted, including the plural 'Communications'. is_primary=true. Announcement claim."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The strategy states the Commission will propose legislation to create a European Critical Communication System (EUCCS) to link Member States' next-generation critical communication systems in the EU.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "the Commission will propose legislation to create a European Critical Communication System (EUCCS) to link Member States' next generation critical communication systems in the EU",
+        "locator": "COM(2025) 148 final, Section 3 body text on critical communication",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-7",
+          "checked_date": "2026-06-25",
+          "note": "Body-text sentence confirmed against COM(2025) 148 full-text HTML (CELEX 52025DC0148): 'To improve the EU's capacity to react to crises, the Commission will propose legislation to create a European Critical Communication System (EUCCS) to link Member States' next generation critical communication systems in the EU.' The claim's quote reproduces the operative clause verbatim. Note the singular 'Communication' here vs plural 'Communications' in the Key-actions bullet (c1) — both forms occur in the strategy and are reproduced faithfully. Minor: claim text hyphenates 'next-generation' while source reads 'next generation'; the load-bearing quote field matches the source unhyphenated. is_primary=true."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "In January 2026 DG Home stated the Commission planned to propose the legislation to establish the EUCCS 'this summer'.",
+        "source_id": "dg-home-2026-01-30-euccs",
+        "source_url": "https://home-affairs.ec.europa.eu/news/enhancing-europes-capacity-react-preparing-european-critical-communication-system-2026-01-30_en",
+        "source_title": "Enhancing Europe's capacity to react – preparing the European Critical Communication System",
+        "source_date": "2026-01-30",
+        "quote": "This summer, the Commission plans to propose legislation to establish EUCCS",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-7",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed against the DG Home news page (home-affairs.ec.europa.eu, is_primary=true), dated 30 January 2026. Full sentence reads: 'This summer, the Commission plans to propose legislation to establish EUCCS as announced in the work programme.' The claim's quote is a verbatim leading excerpt of that sentence (≤40 words). The claim text asserts only what DG Home stated in January 2026 (a forthcoming proposal) — it does not assert tabling status as of 24 June — so it is fully supported by this primary source. is_primary=true."
+        }
+      },
+      {
+        "id": "c4",
+        "text": "The Digital Networks Act proposal (COM(2026) 16) records that the Commission will adopt in 2026 a proposal to establish the EUCCS, to be operational by 2030.",
+        "source_id": "com-2026-16-dna",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0016",
+        "source_title": "Proposal for a Regulation of the European Parliament and of the Council on digital networks (Digital Networks Act)",
+        "source_date": "2026-01-21",
+        "quote": "The Commission will adopt in 2026 a proposal to establish the European Union Critical Communication System (EUCCS), to be operational by 2030",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-7",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed against COM(2026) 16 (Digital Networks Act) full text on EUR-Lex (CELEX 52026PC0016), Explanatory Memorandum. Verbatim: 'The Commission will adopt in 2026 a proposal to establish the European Union Critical Communication System (EUCCS), to be operational by 2030, that will provide broadband-based secure communication services for public authorities across the EU and the Schengen area.' The claim's quote reproduces the leading clause verbatim. The claim text correctly treats COM(2026) 16 as the DNA that RECORDS/mentions the forthcoming EUCCS proposal — it does NOT conflate COM(2026) 16 with the EUCCS proposal itself. is_primary=true. (Note the source spells 'European Union Critical Communication System'; the claim abbreviates to EUCCS, which is consistent.)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jrc-security-campus-2026",
+    "name": "Security Research & Innovation Campus at the Joint Research Centre",
+    "short_name": "JRC Security Research Campus",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": 2026,
+    "status": "announced",
+    "theme": "eu-security-agencies",
+    "summary": "ProtectEU (COM(2025) 148) announced that the Commission will establish a Security Research & Innovation Campus at its Joint Research Centre in 2026. The JRC's own news page (April 2025) describes the campus as 'to be established'. No formal establishment act was found as of 24 June 2026.",
+    "related": [
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The ProtectEU strategy announced that the Commission will establish a Security Research & Innovation Campus at its Joint Research Centre in 2026.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "create a Security Research & Innovation Campus at its Joint Research Centre in 2026",
+        "locator": "COM(2025) 148 final, Section 3 'Key actions' list",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-7",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim confirmed against COM(2025) 148 full-text HTML (CELEX 52025DC0148). Section 3 'Key actions' list contains '·create a Security Research & Innovation Campus at its Joint Research Centre in 2026' exactly as quoted (ampersand and word order preserved). is_primary=true. Announcement claim; administrative measure (no COM/IP reference expected)."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The Joint Research Centre states it will play a key role in implementing the ProtectEU strategy by establishing a Research and Innovation Security Campus.",
+        "source_id": "jrc-news-2025-04-01-security-campus",
+        "source_url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/science-behind-new-european-internal-security-strategy-2025-04-01_en",
+        "source_title": "The science behind the new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "The Joint Research Centre (JRC) is set to play a key role in implementing this strategy by establishing a Research and Innovation Security Campus.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-7",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim confirmed against the JRC EU Science Hub news page (joint-research-centre.ec.europa.eu, is_primary=true), dated 1 April 2025: 'The Joint Research Centre (JRC) is set to play a key role in implementing this strategy by establishing a Research and Innovation Security Campus.' Quote matches exactly. Label note: the JRC page uses 'Research and Innovation Security Campus' while the strategy's canonical label (c1) is 'Security Research & Innovation Campus'; the claim text reproduces the JRC page's own wording, so it is internally accurate. Future tense ('is set to ... by establishing') = to-be-established, not yet created. is_primary=true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "cloud-cybersecure-measures",
+    "name": "Measures for the cybersecure use of cloud services",
+    "short_name": "Cybersecure cloud measures",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": null,
+    "status": "announced",
+    "theme": "resilience-hybrid-cyber",
+    "summary": "ProtectEU announced that the Commission would develop measures to ensure the cybersecure use of cloud services. No discrete named measure has been delivered; the area is being addressed indirectly via the revised Cybersecurity Act and the Cloud and AI Development Act.",
+    "related": [
+      "protecteu-strategy",
+      "cybersecurity-act-revision"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In ProtectEU (April 2025) the Commission announced it would develop measures to ensure the cybersecure use of cloud services.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "develop measures to ensure cybersecure use of Cloud services",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Quote 'develop measures to ensure cybersecure use of Cloud services' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. is_primary=true. Announcement claim; no discrete delivery asserted."
+        }
+      }
+    ]
+  },
+  {
+    "id": "defence-security-procurement-revision",
+    "name": "Revision of EU procurement rules for defence and security",
+    "short_name": "Defence/security procurement revision",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "pending",
+    "date": null,
+    "target_year": 2026,
+    "status": "in-preparation",
+    "theme": "resilience-hybrid-cyber",
+    "summary": "ProtectEU announced a revision of EU procurement rules for defence and security in 2026. The Commission launched a call for evidence and public consultation on 24 November 2025 (open until 16 February 2026) to feed the impact assessment for revising Directive 2009/81/EC.",
+    "related": [
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In ProtectEU (April 2025) the Commission announced it would revise EU procurement rules for defence and security in 2026.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "revise EU procurement rules for defence and security in 2026",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Quote 'revise EU procurement rules for defence and security in 2026' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. is_primary=true. Announcement claim (2026 target)."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "On 24 November 2025 the Commission launched a call for evidence and public consultation (open until 16 February 2026) on revising the Defence and Sensitive Security Procurement Directive (Directive 2009/81/EC).",
+        "source_id": "dg-defis-defence-procurement-simplification-2025",
+        "source_url": "https://defence-industry-space.ec.europa.eu/simplifying-eu-rules-defence-and-sensitive-security-procurement-2025-11-25_en",
+        "source_title": "Simplifying EU rules for defence and sensitive security procurement",
+        "source_date": "2025-11-25",
+        "quote": null,
+        "locator": "DG DEFIS news page (published 25 Nov 2025); consultation launch 24 Nov 2025, open until 16 Feb 2026; targets Directive 2009/81/EC",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "DG DEFIS news page (defence-industry-space.ec.europa.eu, 25 Nov 2025) CONFIRMS verbatim: 'a call for evidence and public consultation have been launched on the Have your Say portal on 24th of November 2025', closing '16th of February 2026', and names 'The Defence and Sensitive Security Procurement Directive (Directive 2009/81/EC)'. UNCONFIRMABLE DETAIL: the phrase 'impact assessment' does NOT appear anywhere on the cited page (it speaks of assessing 'further potential to strengthen ... the EU defence procurement framework'), so 'to feed the impact assessment' is not supported by this primary source. Verifying rewrite (drop 'impact assessment'): 'On 24 November 2025 the Commission launched a call for evidence and public consultation (open until 16 February 2026) on revising the Defence and Sensitive Security Procurement Directive (Directive 2009/81/EC).' No COM proposal number exists yet; in-preparation. is_primary=true.  Editorial (per FC-8): dropped 'to feed the impact assessment' — the phrase 'impact assessment' does not appear on the cited DG DEFIS page."
+        }
+      }
+    ]
+  },
+  {
+    "id": "cbrn-preparedness-response-action-plan",
+    "name": "New CBRN Preparedness and Response Action Plan",
+    "short_name": "CBRN Action Plan",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": 2026,
+    "status": "announced",
+    "theme": "resilience-hybrid-cyber",
+    "summary": "ProtectEU announced that the Commission would present a new CBRN Preparedness and Response Action Plan in 2026. No standalone CBRN Action Plan document has been found as of June 2026; richer CBRN framing now appears embedded in the Counter-terrorism Agenda (COM(2026) 101).",
+    "related": [
+      "protecteu-strategy",
+      "counter-terrorism-agenda-2026"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In ProtectEU (April 2025) the Commission announced it would present a new CBRN Preparedness and Response Action Plan in 2026.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "present a new CBRN Preparedness and Response Action Plan in 2026",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Quote 'present a new CBRN Preparedness and Response Action Plan in 2026' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. is_primary=true. Announcement claim (2026 target). No standalone CBRN Action Plan document located as of 2026-06-25; this claim asserts only the announcement, which holds."
+        }
+      }
+    ]
+  },
+  {
+    "id": "online-fraud-action-plan",
+    "name": "Action Plan on Online Fraud",
+    "short_name": "Online Fraud Action Plan",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "pending",
+    "date": null,
+    "target_year": 2026,
+    "status": "in-preparation",
+    "theme": "resilience-hybrid-cyber",
+    "summary": "ProtectEU announced that anti-online-fraud efforts would be formalised in an Action Plan on Online Fraud. A Have-Your-Say initiative (16313) is open, and in March 2026 the Commission announced it would present an EU action plan against digital fraud before summer 2026.",
+    "related": [
+      "protecteu-strategy"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "In ProtectEU (April 2025) the Commission announced that its anti-online-fraud efforts would be formalised in an Action Plan on Online Fraud.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "These efforts will be formalised in an Action Plan on Online Fraud.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Sentence 'These efforts will be formalised in an Action Plan on Online Fraud.' confirmed VERBATIM in COM(2025) 148 final (Section on serious/organised crime, online-fraud subsection), via EUR-Lex CELEX 52025DC0148 full-text HTML. Full surrounding sentence corroborated. is_primary=true. Announcement claim."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "On 16 March 2026 the Commission announced it would present an EU action plan against digital fraud before summer.",
+        "source_id": "dg-home-brunner-fraud-summit-2026",
+        "source_url": "https://home-affairs.ec.europa.eu/news/commissioner-brunner-2nd-global-fraud-summit-vienna-2026-03-16_en",
+        "source_title": "Commissioner Brunner at the 2nd Global Fraud Summit in Vienna",
+        "source_date": "2026-03-16",
+        "quote": "Commissioner Brunner announced that the Commission will present an EU action plan against digital fraud before summer.",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-8",
+          "checked_date": "2026-06-25",
+          "note": "Quote 'Commissioner Brunner announced that the Commission will present an EU action plan against digital fraud before summer.' confirmed VERBATIM on the DG HOME news page (home-affairs.ec.europa.eu, 16 Mar 2026, 2nd Global Fraud Summit Vienna). The page uses 'digital fraud' (claim text reflects this accurately). Web search (June 2026) found no published COM document for the action plan, consistent with in-preparation status; HYS initiative 16313 corroborates but its page is a JS app and did not render (does not affect this verdict, since the claim's source_id is the Brunner page, not HYS). is_primary=true."
+        }
+      }
+    ]
+  },
+  {
+    "id": "children-against-crime-action-plan",
+    "name": "EU Action Plan on the Protection of Children against Crime",
+    "short_name": "Children against Crime Action Plan",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": 2027,
+    "status": "announced",
+    "theme": "organised-crime-drugs-firearms",
+    "summary": "ProtectEU announced an EU Action Plan on the Protection of Children against Crime, covering online and offline dimensions, targeted by 2027. As of June 2026 no standalone document has been published.",
+    "related": [
+      "protecteu-strategy",
+      "organised-crime-modernised-rules"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The ProtectEU strategy announced an Action Plan on the Protection of Children against Crime.",
+        "source_id": "ip-25-920",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+        "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "An Action Plan on the Protection of Children against Crime,",
+        "locator": "IP/25/920 print PDF, section 'Fighting serious and organised crime', bullet list",
+        "verification": {
+          "status": "verified",
+          "checked_by": "FC-6",
+          "checked_date": "2026-06-25",
+          "note": "Verified verbatim in IP/25/920 print/API PDF. Under the section heading 'Fighting serious and organised crime', the bullet list contains exactly: 'An Action Plan on the Protection of Children against Crime,'. ANNOUNCEMENT claim, accurately framed. Target year 2027 and the 'no standalone document published' status are not asserted in this claim's text (they sit in the initiative summary), so this claim's text is fully supported by the quote. Distinct from the separate child-sexual-abuse legislative file, as the source note flags."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The ProtectEU strategy commits the Commission to present an EU Action Plan on the Protection of Children against Crime by 2027.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "present an EU Action Plan on the Protection of Children against Crime by 2027",
+        "locator": "COM(2025) 148 final, 'Key actions' under serious and organised crime",
+        "verification": {
+          "status": "verified",
+          "checked_by": "datecheck-D5",
+          "checked_date": "2026-06-25",
+          "note": "Confirmed verbatim against EUR-Lex CELEX 52025DC0148: the strategy's Key actions commit the Commission to 'present an EU Action Plan on the Protection of Children against Crime by 2027'."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eppo-olaf-vat-access-2025",
+    "name": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+    "short_name": "EPPO/OLAF VAT data access",
+    "ref_type": "com",
+    "ref_number": "COM(2025) 685 final",
+    "ref_status": "confirmed",
+    "date": "2025-11-14",
+    "target_year": null,
+    "status": "tabled",
+    "theme": "eu-security-agencies",
+    "summary": "On 14 November 2025 the Commission tabled a proposal (COM(2025) 685 final, 2025/0348(CNS)) to amend Regulation (EU) No 904/2010 giving the EPPO and OLAF direct, centralised access for targeted searches to VAT data exchanged at Union level — through VIES, the SURVEILLANCE system and CESOP — to fight cross-border VAT fraud. It is stated to be consistent with ProtectEU.",
+    "related": [
+      "protecteu-strategy",
+      "lawful-access-roadmap",
+      "europol-eurojust-package-2026"
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 14 November 2025 the Commission tabled a Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the EPPO and OLAF to value added tax information at Union level (COM(2025) 685 final, 2025/0348(CNS)).",
+        "source_id": "com-2025-685",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+        "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+        "source_date": "2025-11-14",
+        "quote": "Brussels, 14.11.2025 COM(2025) 685 final 2025/0348 (CNS) Proposal for a COUNCIL REGULATION amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "R-EPPO",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim from the EUR-Lex CELEX 52025PC0685 PDF cover page. Reference, procedure number and date all confirmed."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The proposal grants the EPPO and OLAF centralised access, for targeted searches, to VAT information through the VAT Information Exchange System (VIES), the SURVEILLANCE system and the CESOP system.",
+        "source_id": "com-2025-685",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+        "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+        "source_date": "2025-11-14",
+        "quote": "The legal provisions in Article 49a and 49b cover the EPPO's and OLAF's access: (a) Through the VAT Information Exchange System (VIES) ... (b) Through the SURVEILLANCE system ... (c) Through the CESOP system to payment information (Article 24b(3)).",
+        "locator": "COM(2025) 685 final, Explanatory Memorandum, Article-by-article section (Articles 49a/49b)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "R-EPPO",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim from the Explanatory Memorandum. VIES = Art. 17(1)(a)-(c); SURVEILLANCE = Art. 17(1)(e)-(f); CESOP = Art. 24b(3). VAT One-Stop-Shop and SME-scheme data are NOT granted direct access (obtained via Eurofisc under amended Art. 36)."
+        }
+      },
+      {
+        "id": "c3",
+        "text": "Access is granted as a single-entry-point access for targeted searches only (not random or bulk searches), under the oversight of Eurofisc Liaison officials, with technical details to be set by Commission implementing acts.",
+        "source_id": "com-2025-685",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+        "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+        "source_date": "2025-11-14",
+        "quote": "That centralised access shall be an access through a single-entry point, to all the information concerning an investigation, even if that information concerns several Member States.",
+        "locator": "COM(2025) 685 final, new Article 49a(3) (EPPO) and Article 49b(3) (OLAF); targeted-search limitation in 49a(1)/49b(1)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "R-EPPO",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim from new Articles 49a(3)/49b(3). 'Targeted searches' and 'not for random searches' confirmed in the Explanatory Memorandum article-by-article text; oversight by Eurofisc Liaison officials in 49a(2)(c)/49b(2)(c)."
+        }
+      },
+      {
+        "id": "c4",
+        "text": "The proposal is stated to be consistent with ProtectEU, the European Internal Security Strategy (COM(2025) 148 final).",
+        "source_id": "com-2025-685",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+        "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+        "source_date": "2025-11-14",
+        "quote": "This proposal is also consistent with ProtectEU, a European Internal Security Strategy, in so far as it allows better use of both criminal and administrative means, interoperability of IT systems and improved cooperation in the fight against fraud and organised crime.",
+        "locator": "COM(2025) 685 final, Explanatory Memorandum §1 (Consistency with existing policy); footnote 15 cites COM/2025/148 final",
+        "verification": {
+          "status": "verified",
+          "checked_by": "R-EPPO",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim. Footnote 15 explicitly references COM/2025/148 final (ProtectEU strategy). Also references the overhaul of Europol's mandate 'as envisaged under ProtectEU'."
+        }
+      },
+      {
+        "id": "c5",
+        "text": "Under the proposal, the EPPO's and OLAF's centralised access to legacy VIES (intra-Community transactions and VAT identification numbers), the SURVEILLANCE system and CESOP would apply from 1 September 2026.",
+        "source_id": "com-2025-685",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+        "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+        "source_date": "2025-11-14",
+        "quote": "(a) From 1 September 2026 until 30 June 2032, the information referred to in Article 17(1), points (a), (b) and (c) ... (b) From 1 September 2026, the information referred to in Article 17(1), points (e) and (f) ... (c) From 1 September 2026, the information referred to in Article 24b(3)",
+        "locator": "COM(2025) 685 final, new Article 49a(1)(a)-(c) (EPPO) and Article 49b(1)(a)-(c) (OLAF); Article 2 'Article 1, points (1), (2), (4) and (5) shall apply from 1 September 2026'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "R-EPPO",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim from Articles 49a(1)/49b(1) and Article 2. This is the Commission's PROPOSED application date in a not-yet-adopted CNS file; not enacted law. Legacy-VIES access window runs 1 Sep 2026 until 30 Jun 2032; SURVEILLANCE and CESOP from 1 Sep 2026 with no stated end."
+        }
+      },
+      {
+        "id": "c6",
+        "text": "Under the proposal, the EPPO's and OLAF's access to the central VIES (which replaces the legacy VIES) would apply from 1 July 2030, when the central VIES is planned to start full-scale operations.",
+        "source_id": "com-2025-685",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+        "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+        "source_date": "2025-11-14",
+        "quote": "Legal provisions are adapted as of 1 July 2030 to accommodate for the central VIES, which will start operations at that moment and will replace the legacy VIES.",
+        "locator": "COM(2025) 685 final, Explanatory Memorandum; new Article 49a(1)(d)/49b(1)(d) 'From 1 July 2030, the information referred to in Article 24g(2)'; Article 2 'Article 1, point (3), shall apply from 1 July 2030'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "R-EPPO",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim. PROPOSED date (CNS file, not adopted). The financial statement adds: 'The full-scale operations are planned after July 2030, when the central VIES system will become available.' This is access to central VIES, NOT publication of 'specs'."
+        }
+      },
+      {
+        "id": "c7",
+        "text": "Under the proposal, the EPPO's and OLAF's access to legacy-VIES information (Article 17(1)(a)-(c)) would end on 30 June 2032.",
+        "source_id": "com-2025-685",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+        "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+        "source_date": "2025-11-14",
+        "quote": "From 1 September 2026 until 30 June 2032, the information referred to in Article 17(1), points (a), (b) and (c), of this Regulation",
+        "locator": "COM(2025) 685 final, new Article 49a(1)(a) (EPPO) and Article 49b(1)(a) (OLAF)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "R-EPPO",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim. 30 June 2032 is the PROPOSED END of the legacy-VIES access window (legacy VIES replaced by central VIES from 1 Jul 2030). It is NOT a 'full VIES/CESOP access' go-live; CESOP access is proposed from 1 Sep 2026."
+        }
+      },
+      {
+        "id": "c8",
+        "text": "On 5 May 2026 the ECOFIN Council agreed its position on the reform, largely maintaining the objectives and approach of the Commission proposal with some precisions.",
+        "source_id": "dgtaxud-council-position-2026-05-05",
+        "source_url": "https://taxation-customs.ec.europa.eu/news/member-states-move-ahead-commission-proposal-reinforce-data-sharing-fight-against-cross-border-tax-2026-05-05_en",
+        "source_title": "Member States move ahead with Commission proposal to reinforce data sharing in fight against cross-border tax fraud",
+        "source_date": "2026-05-05",
+        "quote": "Member States meeting at the ECOFIN Council agreed their position on the reform, largely maintaining the objectives and approach of the Commission proposal with some precisions.",
+        "locator": "DG TAXUD news, 5 May 2026",
+        "verification": {
+          "status": "verified",
+          "checked_by": "datecheck-D1",
+          "checked_date": "2026-06-25",
+          "note": "Verified against the DG TAXUD news page dated 5 May 2026 ('Today, Member States meeting at the ECOFIN Council agreed their position...'). Corrected from an earlier '30 April 2026', which conflated a Presidency compromise document with the date the Council agreed its position (5 May 2026, ECOFIN). CNS file — proposed application dates may still change."
+        }
+      },
+      {
+        "id": "c9",
+        "text": "The Commission announced the proposal in its Daily News of 14 November 2025, describing it as providing a legal basis for the exchange of information and access to VAT data to combat fraud against the Union's financial interests.",
+        "source_id": "mex-25-2691",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2691",
+        "source_title": "Daily News 14 / 11 / 2025 — Commission proposes strengthened cooperation to combat tax fraud",
+        "source_date": "2025-11-14",
+        "quote": "Today, the European Commission proposed an amendment to strengthen cooperation between the European Public Prosecutor's Office ('EPPO'), the European Anti-Fraud Office ('OLAF'), and Member States. The proposal provides a legal basis for the exchange of information and access to VAT data, enhancing the EU's ability to combat fraud against the financial interests of the Union.",
+        "locator": "MEX/25/2691 print PDF, section 'Commission proposes strengthened cooperation to combat tax fraud'",
+        "verification": {
+          "status": "verified",
+          "checked_by": "R-EPPO",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim from the presscorner print/API PDF (detail page is a JS app). Confirms the official Commission announcement and dating of the proposal."
+        }
+      },
+      {
+        "id": "c10",
+        "text": "The proposal does not grant Europol or Eurojust access to VIES or CESOP; it concerns only the EPPO and OLAF, and mentions Europol only as a possible future enhancement of cooperation with Eurofisc under ProtectEU.",
+        "source_id": "com-2025-685",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+        "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+        "source_date": "2025-11-14",
+        "quote": "It is coherent with the possibility of a future enhancement of cooperation between Europol and Eurofisc in the framework of the comprehensive assessment of Council Regulation (EU) No 904/2010 and in the framework of the overhaul of Europol's mandate, as envisaged under ProtectEU.",
+        "locator": "COM(2025) 685 final, Explanatory Memorandum §1 (Consistency with ProtectEU)",
+        "verification": {
+          "status": "verified",
+          "checked_by": "R-EPPO",
+          "checked_date": "2026-06-25",
+          "note": "Verbatim. Confirms the file's scope is EPPO + OLAF only; Europol involvement is forward-looking and not part of this proposal. No tabled file gives Europol/Eurojust VIES/CESOP access."
+        }
+      }
+    ]
+  }
+]

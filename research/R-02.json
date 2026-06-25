@@ -1,0 +1,195 @@
+{
+  "sources": [
+    {
+      "id": "com-2025-349",
+      "title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 349 final",
+      "date": "2025-06-24",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+      "archive_url": "http://web.archive.org/web/20260228093946/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025DC0349",
+      "is_primary": true,
+      "note": "CELEX 52025DC0349. Use the HTML full text (https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349) for verbatim quotes. Six numbered chapters: data retention, lawful interception, digital forensics, decryption, standardisation, AI."
+    },
+    {
+      "id": "dghome-news-lawful-access-2025-06-24",
+      "title": "Commission presents Roadmap for effective and lawful access to data for law enforcement",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-06-24",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-presents-roadmap-effective-and-lawful-access-data-law-enforcement-2025-06-24_en",
+      "archive_url": "http://web.archive.org/web/20260521071231/https://home-affairs.ec.europa.eu/news/commission-presents-roadmap-effective-and-lawful-access-data-law-enforcement-2025-06-24_en",
+      "is_primary": true,
+      "note": "DG Home announcement mirror of COM(2025) 349. Lists the six focus areas with key actions and target years."
+    },
+    {
+      "id": "dghome-encryption-policy-page",
+      "title": "Encryption",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-06-24",
+      "date_precision": "month",
+      "url": "https://home-affairs.ec.europa.eu/policies/internal-security/lawful-access-data/encryption_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG Home policy page on encryption / lawful access. States Europol to be 'well equipped after 2030' and ties roadmap to the HLG ('Going Dark') work. No Wayback capture available at compile time; date_precision month (page is undated, grouped under the 24 Jun 2025 roadmap)."
+    },
+    {
+      "id": "dghome-hlg-going-dark-network",
+      "title": "High-Level Group (HLG) on access to data for effective law enforcement",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2023-06-01",
+      "date_precision": "month",
+      "url": "https://home-affairs.ec.europa.eu/networks/high-level-group-hlg-access-data-effective-law-enforcement_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Primary source confirming the HLG is informally the 'Going Dark' group (contact EC-HLG-GOING-DARK[at]ec.europa.eu). Group set up June 2023; 42 recommendations 2024. Date is the group's establishment, not page publication."
+    },
+    {
+      "id": "eprs-ata-775880",
+      "title": "Roadmap for access to data for law enforcement (At a Glance)",
+      "issuer": "European Parliamentary Research Service",
+      "type": "eprs-briefing",
+      "ref_number": "PE 775.880",
+      "date": "2025-07-01",
+      "date_precision": "month",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2025/775880/EPRS_ATA(2025)775880_EN.pdf",
+      "archive_url": null,
+      "is_primary": false,
+      "note": "Official secondary (EPRS At a Glance, PE 775.880, July 2025). Corroborates the six focus areas and milestone years; cannot be sole basis of a verified claim."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "lawful-access-roadmap",
+      "name": "Roadmap for lawful and effective access to data for law enforcement",
+      "short_name": "Lawful-access Roadmap",
+      "ref_type": "com",
+      "ref_number": "COM(2025) 349 final",
+      "ref_status": "confirmed",
+      "date": "2025-06-24",
+      "target_year": null,
+      "status": "published",
+      "theme": "data-encryption",
+      "summary": "On 24 June 2025 the Commission presented the Roadmap for lawful and effective access to data for law enforcement (COM(2025) 349 final), a ProtectEU deliverable structured around six areas — data retention, lawful interception, digital forensics, decryption, standardisation and AI — building on the work of the High-Level Group ('Going Dark') on access to data.",
+      "related": ["protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 24 June 2025 the European Commission presented the Roadmap for lawful and effective access to data for law enforcement (COM(2025) 349 final).",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0349",
+          "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": null,
+          "locator": "COM(2025) 349 final, cover (Brussels, 24.6.2025); title: Roadmap for lawful and effective access to data for law enforcement",
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Confirm title verbatim and Brussels date 24.6.2025 from EUR-Lex CELEX 52025DC0349. Corroborated by DG Home news 2025-06-24 and EPRS PE 775.880."}
+        },
+        {
+          "id": "c2",
+          "text": "The roadmap is a deliverable of ProtectEU, the European Internal Security Strategy presented in April 2025.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349",
+          "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": "As set out in the European Internal Security Strategy ('ProtectEU'), security is the bedrock on which all our freedoms are built.",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Opening sentence of COM(2025) 349 ties it to ProtectEU. EPRS: 'one of the steps envisaged under ProtectEU'."}
+        },
+        {
+          "id": "c3",
+          "text": "The roadmap is structured around six focus areas: data retention, lawful interception, digital forensics, decryption (decrypting data), standardisation, and AI.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349",
+          "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": null,
+          "locator": "COM(2025) 349 final, chapter headings I–VI (data retention; lawful interception; digital forensics; decrypting data; standardisation; AI)",
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Six numbered chapter headings in the HTML full text. Corroborated verbatim by EPRS PE 775.880: 'six key areas, data retention, lawful interception, digital forensics, decryption, standardisation and AI solutions for law enforcement.'"}
+        },
+        {
+          "id": "c4",
+          "text": "Under data retention, in 2025 the Commission will prepare an impact assessment with a view to updating EU rules on data retention.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349",
+          "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": "the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Announcement claim (forward-looking). Year 2025 corroborated by DG Home news and EPRS ('conduct an impact assessment in 2025')."}
+        },
+        {
+          "id": "c5",
+          "text": "Under lawful interception, the Commission will assess the need to further strengthen the European Investigation Order by 2027.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349",
+          "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": "assessing the need to further strengthen the European Investigation Order (by 2027)",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Announcement claim. Year 2027 corroborated by EPRS ('evaluating the need to enhance the European Investigation Order by 2027')."}
+        },
+        {
+          "id": "c6",
+          "text": "Under decryption, the Commission will deliver a Technology Roadmap on encryption in Q2 2026 to identify and assess solutions enabling lawful access to encrypted data.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349",
+          "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": "deliver a technology roadmap on encryption (in Q2-2026)",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Announcement claim. EPRS says 'in 2026'; DG Home encryption page says expert group to 'deliver its conclusions by 2026'. COM wording is Q2-2026."}
+        },
+        {
+          "id": "c7",
+          "text": "Under decryption, the Commission will support research and development of new decryption capacities to equip Europol with next-generation decryption capabilities from 2030.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349",
+          "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": "support the research and development of new decryption capacities to equip Europol with next-generation decryption capabilities (from 2030)",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "This is the flagged '2030 next-generation decryption' milestone — CONFIRMED, not assumed. COM says 'from 2030'; DG Home encryption page says Europol 'well equipped after 2030 ... considering ... quantum computing'; EPRS says 'by 2030'. Year 2030 + Europol agree across three primary surfaces; prefer COM 'from 2030'."}
+        },
+        {
+          "id": "c8",
+          "text": "Under AI, the Commission will foster the creation and uptake of new AI solutions for filtering and analysing digital evidence, in line with the AI Act, from 2025 to 2028.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349",
+          "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": "Foster the creation and uptake of new AI solutions ... including through the full use of AI regulatory sandboxes ... in line with the AI Act (from 2025 to 2028)",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Announcement claim. Quote elided mid-sentence with ellipses; reconfirm continuous wording from HTML. EPRS confirms AI tools to process large volumes of seized data."}
+        },
+        {
+          "id": "c9",
+          "text": "Under digital forensics, the Commission intends Europol to evolve into a centre of excellence for digital forensics, with a gap-and-needs analysis from 2026.",
+          "source_id": "dghome-news-lawful-access-2025-06-24",
+          "source_url": "https://home-affairs.ec.europa.eu/news/commission-presents-roadmap-effective-and-lawful-access-data-law-enforcement-2025-06-24_en",
+          "source_title": "Commission presents Roadmap for effective and lawful access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": null,
+          "locator": "DG Home news 2025-06-24, 'Digital Forensics' section (Europol as centre of excellence, coordination from 2026)",
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Corroborated by EPRS: 'Starting in 2026 ... Europol evolve into a centre of excellence for operational expertise in digital forensics.' Reconfirm exact wording / from EUR-Lex chapter III before verifying."}
+        },
+        {
+          "id": "c10",
+          "text": "The roadmap builds on the work of the High-Level Group on access to data for effective law enforcement (informally the 'Going Dark' group), which delivered 42 recommendations in May and November 2024.",
+          "source_id": "com-2025-349",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0349",
+          "source_title": "Communication from the Commission – Roadmap for lawful and effective access to data for law enforcement",
+          "source_date": "2025-06-24",
+          "quote": "a High-Level Group on Access to Data for Law Enforcement (High-Level Group) was set up in 2023, delivering a set of 42 recommendations in May and November 2024",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "IMPORTANT: COM(2025) 349 names the HLG by its formal name and does NOT use the words 'Going Dark'. The informal 'Going Dark' label is verified separately from the primary DG Home HLG network page (contact EC-HLG-GOING-DARK[at]ec.europa.eu) — see source dghome-hlg-going-dark-network. Split the claim if a verifier wants 'Going Dark' tied only to the DG Home page, not the COM text."}
+        }
+      ]
+    }
+  ]
+}

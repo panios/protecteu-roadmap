@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProtectEU implementation roadmaps</title>
+  <meta name="description" content="Unofficial, source-traced implementation roadmaps of the EU's ProtectEU strategy — lawful access to data, counter-terrorism, and organised crime — by capability track.">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="index.html">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container-wide" data-site-nav></div>
+  </header>
+
+  <main id="main">
+    <div class="container-wide">
+
+      <section class="hero" aria-labelledby="hero-h">
+        <p class="hero-kicker">ProtectEU implementation roadmap, by capability track</p>
+        <h1 id="hero-h" data-roadmap-title>ProtectEU roadmap</h1>
+        <p class="lede" data-roadmap-lead></p>
+        <p class="hero-source">
+          Time runs left to right; lanes are capability tracks; pills are coloured by status and link
+          to a source-traced detail page. See <a href="methodology.html">how the site is built</a>.
+          For the full strategy (all initiatives), see the <a href="initiatives.html">Initiatives</a> page.
+        </p>
+      </section>
+
+      <section aria-labelledby="roadmap-tabs-h">
+        <h2 id="roadmap-tabs-h" class="visually-hidden">Choose a roadmap</h2>
+        <div class="roadmap-tabs" data-roadmap-tabs role="tablist" aria-label="ProtectEU roadmaps"></div>
+      </section>
+
+      <section class="filters" aria-labelledby="filters-h">
+        <h2 id="filters-h" class="visually-hidden">Filter the roadmap</h2>
+        <div class="filter-group">
+          <span class="filter-label" id="track-label">Track</span>
+          <div data-filter-track role="group" aria-labelledby="track-label"></div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label" id="status-label">Status</span>
+          <div data-filter-status role="group" aria-labelledby="status-label"></div>
+        </div>
+      </section>
+
+      <div class="legend" aria-label="Status colour key">
+        <span class="legend-item"><span class="legend-swatch status-announced"></span> Announced</span>
+        <span class="legend-item"><span class="legend-swatch status-in-preparation"></span> In preparation</span>
+        <span class="legend-item"><span class="legend-swatch status-tabled"></span> Tabled</span>
+        <span class="legend-item"><span class="legend-swatch status-published"></span> Published</span>
+        <span class="legend-item"><span class="legend-swatch status-adopted"></span> Adopted</span>
+        <span class="legend-item"><span class="legend-swatch status-withdrawn"></span> Withdrawn</span>
+      </div>
+
+      <p class="result-count" data-timeline-count aria-live="polite"></p>
+
+      <section aria-label="Implementation roadmap">
+        <div data-timeline></div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide">
+      <p><strong>Unofficial.</strong> This is an independent explainer, not a European Commission product.</p>
+      <p>Every published statement is traced to a primary source. <a href="about.html">About this site</a>.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/render-roadmap.js"></script>
+</body>
+</html>

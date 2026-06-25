@@ -1,0 +1,303 @@
+{
+  "sources": [
+    {
+      "id": "ip-25-920",
+      "title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "press-release",
+      "ref_number": "IP/25/920",
+      "date": "2025-04-01",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_920/IP_25_920_EN.pdf",
+      "is_primary": true,
+      "note": "ProtectEU strategy launch press release (Strasbourg, 1 Apr 2025). Detail page is a JS app; verbatim text taken from the print/API PDF. Lists all three R-06 items under 'Fighting serious and organised crime'."
+    },
+    {
+      "id": "com-2025-148",
+      "title": "Communication on ProtectEU: a European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 148 final",
+      "date": "2025-04-01",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Anchor strategy. EUR-Lex HTML render returned unstable body text via fetch; R-06 quotes the announcement language from the IP/25/920 print PDF instead. CELEX/ref are firm."
+    },
+    {
+      "id": "com-2026-102",
+      "title": "Proposal for a Directive of the European Parliament and of the Council on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 102 final",
+      "date": "2026-02-26",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0102",
+      "archive_url": "https://home-affairs.ec.europa.eu/document/download/a4bd99f2-6ac0-4092-96ab-eb9d59ffdf55_en?filename=Proposal+for+a+directive+to+combat+firearms+trafficking.pdf",
+      "is_primary": true,
+      "note": "Procedure 2026/0059 (COD); CELEX 52026PC0102; {SWD(2026) 102-103 final} - {SEC(2026) 102 final}. Cover page read verbatim from DG Home document-download PDF (archive_url). EUR-Lex procedure page shows registration date 27/02/2026; substantive presentation 26 Feb 2026."
+    },
+    {
+      "id": "ip-26-421",
+      "title": "Commission proposes EU-wide rules against the trafficking of illicit firearms",
+      "issuer": "European Commission",
+      "type": "press-release",
+      "ref_number": "IP/26/421",
+      "date": "2026-02-26",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_421",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_421/IP_26_421_EN.pdf",
+      "is_primary": true,
+      "note": "Press release for COM(2026) 102. Detail page is a JS app; verbatim text taken from the print/API PDF. Accompanying factsheet FS/26/422."
+    },
+    {
+      "id": "dghome-news-firearms-2026-02-26",
+      "title": "Commission proposes new rules to combat the trafficking of illicit firearms",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2026-02-26",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-proposes-new-rules-combat-trafficking-illicit-firearms-2026-02-26_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG Home news mirror of IP/26/421; hosts the COM(2026) 102 proposal PDF download."
+    },
+    {
+      "id": "eurlex-proc-2026-59",
+      "title": "Procedure 2026/0059(COD) – combating firearms trafficking and other firearms-related offences",
+      "issuer": "European Union (EUR-Lex / OEIL)",
+      "type": "oj-act",
+      "ref_number": "2026/0059(COD)",
+      "date": "2026-02-26",
+      "url": "https://eur-lex.europa.eu/procedure/EN/2026_59",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "EUR-Lex procedure page confirming COM(2026) 102, CELEX 52026PC0102, procedure 2026/0059(COD). Used to corroborate the COM number/procedure for the firearms proposal."
+    },
+    {
+      "id": "eprs-bri-782621",
+      "title": "Firearms Trafficking Directive (Briefing)",
+      "issuer": "European Parliamentary Research Service",
+      "type": "eprs-briefing",
+      "ref_number": "EPRS_BRI(2026)782621",
+      "date": "2026-02-01",
+      "date_precision": "month",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782621/EPRS_BRI(2026)782621_EN.pdf",
+      "is_primary": false,
+      "archive_url": null,
+      "note": "Official secondary. Corroborates the firearms directive; written as 'Commission initiative in preparation' (pre-adoption framing). Do not base a verified claim on this alone."
+    },
+    {
+      "id": "dghome-news-oc-consultation-2026-01-22",
+      "title": "Public consultation on new EU rules to fight organised crime",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2026-01-22",
+      "url": "https://home-affairs.ec.europa.eu/news/public-consultation-new-eu-rules-fight-organised-crime-2026-01-22_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG Home news on the public consultation preparing modernised organised-crime rules; addresses implementation of Council Framework Decision 2008/841/JHA; open until 10 April 2026."
+    },
+    {
+      "id": "hys-14639-oc",
+      "title": "Fighting organised crime – new EU rules (public consultation)",
+      "issuer": "European Commission",
+      "type": "have-your-say",
+      "ref_number": "14639",
+      "date": "2026-01-22",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14639-Fighting-organised-crime-new-EU-rules/public-consultation_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Better-Regulation initiative 14639. Preparatory step for the modernised organised-crime rules (target 2026). Preceded by a call for evidence (DG Home news 19 Jun 2025)."
+    },
+    {
+      "id": "fd-2008-841",
+      "title": "Council Framework Decision 2008/841/JHA of 24 October 2008 on the fight against organised crime",
+      "issuer": "Council of the European Union",
+      "type": "oj-act",
+      "ref_number": "2008/841/JHA",
+      "date": "2008-10-24",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32008F0841",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "The 2008 instrument the modernisation/evaluation targets. CELEX 32008F0841."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "organised-crime-modernised-rules",
+      "name": "Modernised rules on organised crime (revision of the 2008 Framework Decision)",
+      "short_name": "Organised crime rules",
+      "ref_type": "none",
+      "ref_number": null,
+      "ref_status": "unverified",
+      "date": null,
+      "target_year": 2026,
+      "status": "in-preparation",
+      "theme": "organised-crime-drugs-firearms",
+      "summary": "ProtectEU announced a new legal framework on organised crime (revising Council Framework Decision 2008/841/JHA), targeted for 2026. As of June 2026 it is in preparation: a public consultation ran 22 Jan – 10 Apr 2026; no legislative proposal has been tabled.",
+      "related": ["protecteu-strategy", "firearms-trafficking-directive", "children-against-crime-action-plan"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The ProtectEU strategy announced a new legal framework on organised crime, with stronger rules on investigations.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "A new legal framework on organised crime, with stronger rules on investigations,",
+          "locator": "IP/25/920 print PDF, section 'Fighting serious and organised crime', bullet list",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote taken verbatim from the IP/25/920 print/API PDF. The underlying Communication is COM(2025) 148 final."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "In January 2026 the Commission opened a public consultation to prepare new EU rules to fight organised crime, gathering views on the implementation of Council Framework Decision 2008/841/JHA, open until 10 April 2026.",
+          "source_id": "dghome-news-oc-consultation-2026-01-22",
+          "source_url": "https://home-affairs.ec.europa.eu/news/public-consultation-new-eu-rules-fight-organised-crime-2026-01-22_en",
+          "source_title": "Public consultation on new EU rules to fight organised crime",
+          "source_date": "2026-01-22",
+          "quote": null,
+          "locator": "DG Home news 2026-01-22; consultation on implementation of the Framework Decision (2008/841/JHA), deadline 10 April 2026",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Confirm the 10 April 2026 deadline and the Framework Decision reference from the DG Home page and Have-your-say initiative 14639. No legislative proposal tabled as of 2026-06-24."
+          }
+        }
+      ]
+    },
+    {
+      "id": "firearms-trafficking-directive",
+      "name": "Proposal for a Directive on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260",
+      "short_name": "Firearms Trafficking Directive",
+      "ref_type": "com",
+      "ref_number": "COM(2026) 102 final",
+      "ref_status": "confirmed",
+      "date": "2026-02-26",
+      "target_year": null,
+      "status": "tabled",
+      "theme": "organised-crime-drugs-firearms",
+      "summary": "On 26 February 2026 the Commission tabled COM(2026) 102 final, a proposed Directive on combating firearms trafficking and other firearms-related offences – the first legislative initiative adopted under ProtectEU – introducing EU-wide common definitions and minimum penalties.",
+      "related": ["protecteu-strategy", "organised-crime-modernised-rules", "counter-terrorism-agenda-2026"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 26 February 2026 the Commission presented a proposal for a Directive to combat firearms trafficking and other firearms-related offences in the EU.",
+          "source_id": "ip-26-421",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_421",
+          "source_title": "Commission proposes EU-wide rules against the trafficking of illicit firearms",
+          "source_date": "2026-02-26",
+          "quote": "The European Commission has presented a proposal for a directive to combat firearms trafficking and other firearms-related offences in the EU.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote from IP/26/421 print PDF (Brussels, 26 February 2026). Cover page of COM(2026) 102 confirms 26.2.2026."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The proposal is COM(2026) 102 final, procedure 2026/0059 (COD), and amends Directive (EU) 2024/1260.",
+          "source_id": "com-2026-102",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0102",
+          "source_title": "Proposal for a Directive of the European Parliament and of the Council on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260",
+          "source_date": "2026-02-26",
+          "quote": "COM(2026) 102 final 2026/0059 (COD)",
+          "locator": "COM(2026) 102 final, cover page (Brussels, 26.2.2026); CELEX 52026PC0102; corroborated by EUR-Lex procedure 2026_59",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Cover page read verbatim from DG Home proposal PDF. EUR-Lex procedure page 2026_59 shows registration date 27/02/2026 vs presentation 26 Feb – do not normalise."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "The Commission described the firearms proposal as the first legislative initiative to be adopted under the ProtectEU European Internal Security Strategy.",
+          "source_id": "ip-26-421",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_421",
+          "source_title": "Commission proposes EU-wide rules against the trafficking of illicit firearms",
+          "source_date": "2026-02-26",
+          "quote": "This is the first legislative initiative to be adopted under the European Internal Security Strategy, ProtectEU.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote from IP/26/421 print PDF, opening paragraph."
+          }
+        },
+        {
+          "id": "c4",
+          "text": "The proposal sets minimum upper-limit penalties of at least 2 years for 3D-printing blueprints, at least 5 years for possession of illicit firearms, and at least 8 years for trafficking and manufacturing of illicit firearms.",
+          "source_id": "ip-26-421",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_421",
+          "source_title": "Commission proposes EU-wide rules against the trafficking of illicit firearms",
+          "source_date": "2026-02-26",
+          "quote": "at least 2 years of imprisonment for the creation, acquisition, possession and dissemination of 3D blueprints, at least 5 years for the possession of illicit firearms ... and at least 8 years for the trafficking and manufacturing of illicit firearms.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote from IP/26/421 print PDF, 'EU-wide definitions and penalties' section. Ellipsis omits 'essential components and ammunition'. Re-check against the COM(2026) 102 articles before marking verified."
+          }
+        },
+        {
+          "id": "c5",
+          "text": "The proposal obliges each Member State to establish a National Firearms Focal Point for operational cross-border cooperation, and introduces a minimum dataset for registering seized firearms.",
+          "source_id": "ip-26-421",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_421",
+          "source_title": "Commission proposes EU-wide rules against the trafficking of illicit firearms",
+          "source_date": "2026-02-26",
+          "quote": "The proposal includes an obligation for Member States to establish a National Firearms Focal Point.",
+          "locator": "IP/26/421 print PDF, 'Stronger cross-border cooperation' and 'Improved data collection' sections",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Focal Point quote verbatim; the seized-firearms minimum dataset is in the adjacent 'Improved data collection and criminal analysis' section."
+          }
+        }
+      ]
+    },
+    {
+      "id": "children-against-crime-action-plan",
+      "name": "EU Action Plan on the Protection of Children against Crime",
+      "short_name": "Children against Crime Action Plan",
+      "ref_type": "none",
+      "ref_number": null,
+      "ref_status": "unverified",
+      "date": null,
+      "target_year": 2027,
+      "status": "announced",
+      "theme": "organised-crime-drugs-firearms",
+      "summary": "ProtectEU announced an EU Action Plan on the Protection of Children against Crime, covering online and offline dimensions, targeted by 2027. As of June 2026 no standalone document has been published.",
+      "related": ["protecteu-strategy", "organised-crime-modernised-rules"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The ProtectEU strategy announced an Action Plan on the Protection of Children against Crime.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "An Action Plan on the Protection of Children against Crime,",
+          "locator": "IP/25/920 print PDF, section 'Fighting serious and organised crime', bullet list",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote verbatim from the IP/25/920 print/API PDF. Strategy target year is 2027; no standalone document published as of 2026-06-24. Do not conflate with the separate child-sexual-abuse legislative file."
+          }
+        }
+      ]
+    }
+  ]
+}

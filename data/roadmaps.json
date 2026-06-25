@@ -1,0 +1,8 @@
+{
+  "default": "access",
+  "roadmaps": [
+    { "id": "access", "label": "Lawful access to data", "file": "data/access-roadmap.json" },
+    { "id": "counter-terrorism", "label": "Counter-terrorism", "file": "data/roadmap-counter-terrorism.json" },
+    { "id": "organised-crime", "label": "Organised crime, drugs & firearms", "file": "data/roadmap-organised-crime.json" }
+  ]
+}

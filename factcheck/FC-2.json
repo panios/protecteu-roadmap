@@ -1,0 +1,122 @@
+[
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c1",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Verified against the IP/26/1420 print/API PDF (archive_url; pdftotext clean). Title verbatim: 'Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism'. Dateline 'Brussels, 24 June 2026' and footer reference 'IP/26/1420' both present. Source is_primary:true. Claim text ('presented a package to strengthen Europol and Eurojust to step up the fight against cross-border crime and terrorism') supported."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c2",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the IP/26/1420 print PDF: 'The package includes two regulations to strengthen the mandates of Europol and Eurojust, a revision of the European Investigation Order, and amendments to the Data Protection Regulation for Union institutions and bodies.' Source is_primary:true. The four component COM numbers are confirmed separately under c3-c6."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c3",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "COM number read directly from the proposal cover page in the actual PDF (com-2026-580 archive_url, home-affairs document download; application/pdf, 1.45 MB). Cover reads verbatim: 'Brussels, 24.6.2026 / COM(2026) 580 final / 2026/0165 (COD)' and title 'on the European Union Agency for Law Enforcement Cooperation (Europol), amending Regulation (EU) 2018/1726 and Regulation (EU) 2024/982, and repealing Regulation (EU) 2016/794'. Service docs {SEC(2026) 580 final} - {SWD(2026) 580-582 final} also on cover. Source is_primary:true. NB: EUR-Lex CELEX 52026PC0580 (the claim source_url) still returns HTTP 404 'The requested document does not exist' on 2026-06-25 (same-day-tabled docs not yet indexed); OEIL procedure 2026_165 also still 404. COM number verified solely from the cover-page PDF I read, which per protocol supports 'verified' on this is_primary:true source. Recommend the CELEX URL be flipped to resolvable once EUR-Lex indexes it."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c4",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "COM number read directly from the proposal cover page in the actual PDF (com-2026-570 archive_url, commission.europa.eu document download; 127-page PDF). Cover reads verbatim: 'Brussels, 24.6.2026 / COM(2026) 570 final / 2026/0164 (COD)' and title 'on the European Union Agency for Criminal Justice Cooperation (Eurojust) and repealing Regulation (EU) 2018/1727'. Service docs {SEC(2026) 570 final} - {SWD(2026) 570-573 final} on cover. Source is_primary:true. NB: EUR-Lex CELEX 52026PC0570 (claim source_url) still HTTP 404 on 2026-06-25; OEIL procedure 2026_164 still 404. COM number verified from the cover-page PDF I read."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c5",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "COM number read directly from the proposal cover page in the actual PDF (com-2026-313 archive_url, commission.europa.eu document download). Cover reads verbatim: 'Brussels, 23.6.2026 / COM(2026) 313 final / 2026/0172 (COD)' and title 'DIRECTIVE ... regarding the European Investigation Order in criminal matters and the European Remote Participation Order (recast)'. Single recast Directive carrying both the revised EIO and the new ERPO, confirmed. Cover date 23.6.2026 (one day before the 24 June presentation) is genuine, not normalised. Source is_primary:true. CORROBORATION: the EUR-Lex/OEIL procedure page 2026_172 (https://eur-lex.europa.eu/procedure/EN/2026_172) IS now live (HTTP 200) and shows '2026/0172/COD' with the verbatim title; the CELEX HTML page 52026PC0313 itself still returns HTTP 404. COM number verified from the cover-page PDF I read; title independently corroborated on EUR-Lex."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c6",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "COM number read directly from the proposal cover page in the actual PDF (com-2026-314 archive_url, commission.europa.eu document download). Cover reads verbatim: 'Brussels, 23.6.2026 / COM(2026) 314 final / 2026/0173 (COD)' and title 'REGULATION ... amending Regulation (EU) 2018/1725 ... on the protection of natural persons with regard to the processing of personal data by the Union institutions, bodies, offices and agencies and on the free movement of such data' (the EUDPR). Source is_primary:true. CORROBORATION: EUR-Lex/OEIL procedure page 2026_173 (https://eur-lex.europa.eu/procedure/EN/2026_173) IS now live (HTTP 200), shows '2026/0173/COD' and the verbatim 'amending Regulation (EU) 2018/1725 ...' title; the CELEX HTML page 52026PC0314 still returns HTTP 404. COM number verified from the cover-page PDF I read; title corroborated on EUR-Lex."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c7",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the IP/26/1420 print PDF (bullet 1, 'More efficient and secure information exchange'): 'Europol will establish a secure, scalable and sovereign cloud infrastructure, and a Police Shared Data Space, so investigators can work jointly - virtually - on common cases.' (en-dashes around 'virtually' are presentation only). Source is_primary:true. The registry note that PSDS sits at Arts 42-45 and EU Police Digital Identity at Art 51 of com-2026-580 is supplementary and not asserted in the claim text."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c8",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the IP/26/1420 print PDF (bullet 2): 'Europol Support Offices will be set up in Member States and staffed by police officers who have previously worked at Europol.' The claim correctly uses 'Europol Support Offices' (the IP term); the QANDA/26/1422 uses 'Europol Support Officers' for the same mechanism, but the claim cites IP/26/1420 so 'Offices' is the right term per source. Source is_primary:true."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c9",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the IP/26/1420 print PDF (bullet 3): 'A technology and innovation hub, providing for the first time an EU-wide picture of capability needs for law enforcement. It will also support Member States' investment in joint research and development.' Source is_primary:true. Claim text ('creates a technology and innovation hub that ... provides ... and supports') is supported."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c10",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the QANDA/26/1422 print PDF: 'The Commission proposed to double Europol's budget to EUR 3 billion under the next Multiannual Financial Framework (2028-2034), subject to interinstitutional negotiations. This would allow Europol to double its staff and develop advanced technological capabilities...' (claim renders the figure as '€3 billion'; same value). Source is_primary:true. Footer ref 'QANDA/26/1422' present."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c11",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the IP/26/1420 print PDF (Eurojust bullet 2): 'Eurojust's mandate will also be expanded to strengthen its involvement in emerging areas of crime, such as cybercrime, the violations of EU restrictive measures, or gender-based violence.' Source is_primary:true. 'Violations of EU restrictive measures' = sanctions, as noted."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c12",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the IP/26/1420 print PDF: 'It also introduces a new European Remote Participation Order to allow suspects, accused persons and victims to participate remotely in criminal court hearings from a different Member State.' Source is_primary:true. The ERPO acronym and that it is carried by the recast EIO Directive (com-2026-313, 2026/0172/COD) are confirmed via QANDA/26/1422 and the EIO cover page."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c13",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the QANDA/26/1422 print PDF: 'The proposal establishes a Police Shared Data Space, a secure collaborative environment built on the Europol Cloud Infrastructure and accessible through a trusted EU Police Digital Identity.' Source is_primary:true. Same Q&A confirms collaboration is organised through 'Joint Operational Analysis Cases' and operates 'in full compliance with the EU cloud sovereignty framework'."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c14",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the QANDA/26/1422 print PDF: 'This revision follows the Commission's 2025 evaluation report and is the first comprehensive revision of the Eurojust Regulation since its entry into force in 2018.' Source is_primary:true."
+  },
+  {
+    "initiative_id": "europol-eurojust-package-2026",
+    "claim_id": "c15",
+    "status": "verified",
+    "checked_by": "FC-2",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in the IP/26/1420 print PDF: 'The revised Regulation will allow for more effective cooperation across the EU criminal justice institutions and bodies, including by extending it to the EPPO.' (claim text spells out 'European Public Prosecutor's Office (EPPO)'; QANDA/26/1422 confirms EPPO = European Public Prosecutor's Office). Source is_primary:true."
+  }
+]

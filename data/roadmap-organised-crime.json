@@ -1,0 +1,142 @@
+{
+  "id": "organised-crime-roadmap",
+  "title": "Organised crime, drugs & firearms — implementation roadmap",
+  "lead": "On 4 December 2025 the Commission presented the EU Action Plan against drug trafficking (COM(2025) 744 final), complementing the EU Drugs Strategy and outlining the key actions necessary at EU level from 2026 to 2030. The tracks below project ProtectEU's organised-crime, drugs and firearms strand onto capability lanes, with every milestone traceable to a verified primary source.",
+  "lead_ref": {
+    "initiative": "eu-action-plan-drug-trafficking-2025",
+    "claim": "c3"
+  },
+  "anchor_initiative": "eu-action-plan-drug-trafficking-2025",
+  "note": "Each milestone references an already-verified claim in roadmap.json by {initiative, claim}; it renders only if that claim is verified. Placement year/status are taken from the cited claim's stated date (or the initiative's announced target year for purely announced items). No milestone introduces a fact that is not in a verified, primary-sourced claim.",
+  "tracks": [
+    {
+      "id": "drugs-strategy-trafficking",
+      "label": "Drugs strategy & trafficking",
+      "milestones": [
+        {
+          "id": "ds-strategy",
+          "label": "EU Drugs Strategy presented",
+          "year": 2025,
+          "month": 12,
+          "status": "published",
+          "ref": {
+            "initiative": "eu-drugs-strategy-2025",
+            "claim": "c1"
+          }
+        },
+        {
+          "id": "ds-action-plan",
+          "label": "Action Plan vs drug trafficking presented",
+          "year": 2025,
+          "month": 12,
+          "status": "published",
+          "ref": {
+            "initiative": "eu-action-plan-drug-trafficking-2025",
+            "claim": "c1"
+          }
+        },
+        {
+          "id": "ds-action-period",
+          "label": "Action Plan covers 2026–2030",
+          "year": 2026,
+          "month": 1,
+          "status": "published",
+          "ref": {
+            "initiative": "eu-action-plan-drug-trafficking-2025",
+            "claim": "c3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "drug-precursors",
+      "label": "Drug precursors",
+      "milestones": [
+        {
+          "id": "dp-regulation",
+          "label": "Drug precursors Regulation tabled",
+          "year": 2025,
+          "month": 12,
+          "status": "tabled",
+          "ref": {
+            "initiative": "drug-precursors-regulation-2025",
+            "claim": "c1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "firearms-trafficking",
+      "label": "Firearms trafficking",
+      "milestones": [
+        {
+          "id": "ft-proposal",
+          "label": "Firearms Trafficking Directive presented",
+          "year": 2026,
+          "month": 2,
+          "status": "tabled",
+          "ref": {
+            "initiative": "firearms-trafficking-directive",
+            "claim": "c1"
+          }
+        },
+        {
+          "id": "ft-com",
+          "label": "First ProtectEU legislative file (COM(2026) 102)",
+          "year": 2026,
+          "month": 2,
+          "status": "tabled",
+          "ref": {
+            "initiative": "firearms-trafficking-directive",
+            "claim": "c2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "organised-crime-framework",
+      "label": "Organised-crime legal framework",
+      "milestones": [
+        {
+          "id": "oc-announced",
+          "label": "New organised-crime framework announced",
+          "year": 2025,
+          "month": 4,
+          "status": "announced",
+          "ref": {
+            "initiative": "organised-crime-modernised-rules",
+            "claim": "c1"
+          }
+        },
+        {
+          "id": "oc-consultation",
+          "label": "Public consultation (deadline 10 Apr 2026)",
+          "year": 2026,
+          "month": 4,
+          "status": "in-preparation",
+          "ref": {
+            "initiative": "organised-crime-modernised-rules",
+            "claim": "c2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "child-protection",
+      "label": "Child protection",
+      "milestones": [
+        {
+          "id": "cp-action-plan",
+          "label": "Children-against-Crime Action Plan announced (by 2027)",
+          "year": 2027,
+          "month": 6,
+          "status": "announced",
+          "ref": {
+            "initiative": "children-against-crime-action-plan",
+            "claim": "c2"
+          }
+        }
+      ]
+    }
+  ]
+}

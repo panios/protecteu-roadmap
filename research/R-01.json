@@ -1,0 +1,291 @@
+{
+  "sources": [
+    {
+      "id": "ip-26-1420",
+      "title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+      "issuer": "European Commission",
+      "type": "press-release",
+      "ref_number": "IP/26/1420",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1420/IP_26_1420_EN.pdf",
+      "is_primary": true,
+      "note": "Detail page is a JS app. Verbatim text taken from the print/API PDF (archive_url); pdftotext extraction clean. Dateline 'Brussels, 24 June 2026'; ref 'IP/26/1420' at foot. Lists the four package instruments and three College quotes. DG Home mirror: https://home-affairs.ec.europa.eu/news/commission-strengthens-europol-step-fight-against-cross-border-crime-and-terrorism-2026-06-24_en"
+    },
+    {
+      "id": "qanda-26-1422",
+      "title": "Questions and answers on strengthening Europol and Eurojust",
+      "issuer": "European Commission",
+      "type": "qanda",
+      "ref_number": "QANDA/26/1422",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_1422",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_26_1422/QANDA_26_1422_EN.pdf",
+      "is_primary": true,
+      "note": "Detail page is a JS app. Verbatim text from the print/API PDF (archive_url); pdftotext clean. Source of the EUR 3 billion budget figure (MFF 2028-2034), the '40+ countries' Europol figure, the Eurojust '16 countries' list, the Police Shared Data Space / EU Police Digital Identity / Joint Operational Analysis Cases detail, and the ERPO/EUDPR explanations."
+    },
+    {
+      "id": "fs-26-1423",
+      "title": "Factsheet – Europol",
+      "issuer": "European Commission",
+      "type": "factsheet",
+      "ref_number": "FS/26/1423",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_1423",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Reference confirmed: embedded hyperlink in the IP/26/1420 and QANDA/26/1422 print PDFs; presscorner detail page resolves (HTTP 200). The print/API endpoint .../print/en/fs_26_1423/FS_26_1423_EN.pdf returned HTTP 404 on 2026-06-24; factsheet body NOT yet retrieved. Do not base a verified claim on this factsheet until a clean PDF text is captured."
+    },
+    {
+      "id": "fs-26-1437",
+      "title": "Factsheet – Eurojust",
+      "issuer": "European Commission",
+      "type": "factsheet",
+      "ref_number": "FS/26/1437",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_1437",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Separate Eurojust factsheet (distinct from the Europol FS/26/1423). Reference confirmed via embedded hyperlink in the IP/26/1420 and QANDA/26/1422 print PDFs; presscorner detail page resolves (HTTP 200). Print/API endpoint .../print/en/fs_26_1437/FS_26_1437_EN.pdf returned HTTP 404 on 2026-06-24; factsheet body NOT yet retrieved."
+    },
+    {
+      "id": "com-2026-580",
+      "title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Law Enforcement Cooperation (Europol), amending Regulation (EU) 2018/1726 and Regulation (EU) 2024/982, and repealing Regulation (EU) 2016/794",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 580 final",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0580",
+      "archive_url": "https://home-affairs.ec.europa.eu/document/download/70698b35-392c-451a-adef-3d863386c8a8_en?filename=Europol%20Proposal.pdf",
+      "is_primary": true,
+      "note": "COM number read directly from proposal cover page: 'Brussels, 24.6.2026 / COM(2026) 580 final / 2026/0165 (COD)'. Service docs on cover: {SEC(2026) 580 final}, {SWD(2026) 580-582 final}. EUR-Lex CELEX 52026PC0580 NOT yet live (HTTP 404 on 2026-06-24; same-day tabling not indexed) — url is predicted permanent home; archive_url is the working DG Home document download. DG Home landing: https://home-affairs.ec.europa.eu/proposal-regulation-european-parliament-and-council-european-union-agency-law-enforcement_en"
+    },
+    {
+      "id": "com-2026-570",
+      "title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Criminal Justice Cooperation (Eurojust) and repealing Regulation (EU) 2018/1727",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 570 final",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0570",
+      "archive_url": "https://commission.europa.eu/document/download/c661c625-201e-442b-9a7b-df7370bc9c95_en?filename=Proposal%20for%20a%20Regulation%20of%20the%20European%20Parliament%20and%20of%20the%20Council%20on%20the%20Establishment%20of%20the%20European%20Union%20Agency%20for%20Criminal%20Justice%20Cooperation.pdf",
+      "is_primary": true,
+      "note": "COM number read directly from proposal cover page: 'Brussels, 24.6.2026 / COM(2026) 570 final / 2026/0164 (COD)'. Service docs on cover: {SEC(2026) 570 final}, {SWD(2026) 570-573 final}. EUR-Lex CELEX 52026PC0570 NOT yet live (HTTP 404 on 2026-06-24) — url predicted; archive_url is the working commission.europa.eu document download."
+    },
+    {
+      "id": "com-2026-313",
+      "title": "Proposal for a Directive of the European Parliament and of the Council regarding the European Investigation Order in criminal matters and the European Remote Participation Order (recast)",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 313 final",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0313",
+      "archive_url": "https://commission.europa.eu/document/download/f8bf258c-7fa2-4d0a-9921-1ba146a87242_en?filename=Proposal%20for%20a%20Directive%20regarding%20the%20European%20Investigation%20Order%20in%20criminal%20matters%20and%20the%20European%20Remote%20Participation%20Order%20%28recast%29.pdf",
+      "is_primary": true,
+      "note": "COM number read directly from proposal cover page: 'Brussels, 23.6.2026 / COM(2026) 313 final / 2026/0172 (COD)'. Cover date is 23.6.2026 (one day before the 24 June package presentation) — genuine, do not 'correct'. This single recast Directive carries BOTH the revised EIO and the new ERPO. An Annexes document accompanies it (commission.europa.eu doc 6c5955a8-1a0a-4565-a1a6-ab8b5316822e). EUR-Lex CELEX 52026PC0313 NOT yet live (HTTP 404 on 2026-06-24) — url predicted; archive_url is the working download."
+    },
+    {
+      "id": "com-2026-314",
+      "title": "Proposal for a Regulation of the European Parliament and of the Council amending Regulation (EU) 2018/1725 of the European Parliament and of the Council on the protection of natural persons with regard to the processing of personal data by the Union institutions, bodies, offices and agencies and on the free movement of such data",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 314 final",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0314",
+      "archive_url": "https://commission.europa.eu/document/download/bc4e879d-36bf-4831-98a6-ac4fa2378752_en?filename=Proposal%20for%20a%20Regulation%20amending%20the%20Regulation%20on%20the%20protection%20of%20natural%20persons%20with%20regard%20to%20the%20processing%20of%20personal%20data%20by%20the%20Union%20institutions%2C%20bodies%2C%20offices.pdf",
+      "is_primary": true,
+      "note": "COM number read directly from proposal cover page: 'Brussels, 23.6.2026 / COM(2026) 314 final / 2026/0173 (COD)'. Amends the EUDPR, Regulation (EU) 2018/1725. Cover date 23.6.2026 (one day before package presentation) — genuine. EUR-Lex CELEX 52026PC0314 NOT yet live (HTTP 404 on 2026-06-24) — url predicted; archive_url is the working download."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "europol-eurojust-package-2026",
+      "name": "Commission package strengthening Europol and Eurojust",
+      "short_name": "Europol/Eurojust package",
+      "ref_type": "ip",
+      "ref_number": "IP/26/1420",
+      "ref_status": "confirmed",
+      "date": "2026-06-24",
+      "target_year": null,
+      "status": "tabled",
+      "theme": "eu-security-agencies",
+      "summary": "On 24 June 2026 the Commission tabled a package to strengthen Europol and Eurojust as part of ProtectEU, comprising two regulations strengthening the two agencies' mandates, a recast Directive revising the European Investigation Order and introducing a new European Remote Participation Order, and a regulation amending the Data Protection Regulation for Union institutions and bodies (EUDPR).",
+      "related": ["protecteu-strategy", "lawful-access-roadmap", "counter-terrorism-agenda-2026"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 24 June 2026 the European Commission presented a package to strengthen Europol and Eurojust to step up the fight against cross-border crime and terrorism.",
+          "source_id": "ip-26-1420",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+          "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+          "source_date": "2026-06-24",
+          "quote": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+          "locator": "IP/26/1420 print PDF, title and dateline 'Brussels, 24 June 2026'",
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": null}
+        },
+        {
+          "id": "c2",
+          "text": "The package includes two regulations to strengthen the mandates of Europol and Eurojust, a revision of the European Investigation Order, and amendments to the Data Protection Regulation for Union institutions and bodies.",
+          "source_id": "ip-26-1420",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+          "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+          "source_date": "2026-06-24",
+          "quote": "The package includes two regulations to strengthen the mandates of Europol and Eurojust, a revision of the European Investigation Order, and amendments to the Data Protection Regulation for Union institutions and bodies.",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Four COM numbers resolved from proposal cover pages: Europol COM(2026) 580, Eurojust COM(2026) 570, EIO/ERPO Directive COM(2026) 313, EUDPR COM(2026) 314."}
+        },
+        {
+          "id": "c3",
+          "text": "The proposal to strengthen Europol is Regulation COM(2026) 580 final (2026/0165 (COD)), which amends Regulations (EU) 2018/1726 and (EU) 2024/982 and repeals Regulation (EU) 2016/794.",
+          "source_id": "com-2026-580",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0580",
+          "source_title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Law Enforcement Cooperation (Europol), amending Regulation (EU) 2018/1726 and Regulation (EU) 2024/982, and repealing Regulation (EU) 2016/794",
+          "source_date": "2026-06-24",
+          "quote": "COM(2026) 580 final",
+          "locator": "Proposal cover page: 'Brussels, 24.6.2026 / COM(2026) 580 final / 2026/0165 (COD)'",
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "COM number from cover page of the proposal PDF (archive_url). EUR-Lex CELEX 52026PC0580 not yet live on 2026-06-24."}
+        },
+        {
+          "id": "c4",
+          "text": "The proposal to strengthen Eurojust is Regulation COM(2026) 570 final (2026/0164 (COD)), which repeals Regulation (EU) 2018/1727.",
+          "source_id": "com-2026-570",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0570",
+          "source_title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Criminal Justice Cooperation (Eurojust) and repealing Regulation (EU) 2018/1727",
+          "source_date": "2026-06-24",
+          "quote": "COM(2026) 570 final",
+          "locator": "Proposal cover page: 'Brussels, 24.6.2026 / COM(2026) 570 final / 2026/0164 (COD)'",
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "COM number from cover page of the proposal PDF (archive_url). EUR-Lex CELEX 52026PC0570 not yet live on 2026-06-24."}
+        },
+        {
+          "id": "c5",
+          "text": "The revision of the European Investigation Order takes the form of a recast Directive, COM(2026) 313 final (2026/0172 (COD)), which also introduces a new European Remote Participation Order.",
+          "source_id": "com-2026-313",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0313",
+          "source_title": "Proposal for a Directive of the European Parliament and of the Council regarding the European Investigation Order in criminal matters and the European Remote Participation Order (recast)",
+          "source_date": "2026-06-23",
+          "quote": "COM(2026) 313 final",
+          "locator": "Proposal cover page: 'Brussels, 23.6.2026 / COM(2026) 313 final / 2026/0172 (COD)'; title 'regarding the European Investigation Order in criminal matters and the European Remote Participation Order (recast)'",
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "COM number from cover page of the proposal PDF (archive_url). Cover date 23.6.2026 (one day before the 24 June presentation) — do not normalise. EUR-Lex CELEX 52026PC0313 not yet live on 2026-06-24."}
+        },
+        {
+          "id": "c6",
+          "text": "The amendment to the Data Protection Regulation for Union institutions and bodies (Regulation (EU) 2018/1725) is Regulation COM(2026) 314 final (2026/0173 (COD)).",
+          "source_id": "com-2026-314",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0314",
+          "source_title": "Proposal for a Regulation of the European Parliament and of the Council amending Regulation (EU) 2018/1725 of the European Parliament and of the Council on the protection of natural persons with regard to the processing of personal data by the Union institutions, bodies, offices and agencies and on the free movement of such data",
+          "source_date": "2026-06-23",
+          "quote": "COM(2026) 314 final",
+          "locator": "Proposal cover page: 'Brussels, 23.6.2026 / COM(2026) 314 final / 2026/0173 (COD)'; title 'amending Regulation (EU) 2018/1725'",
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "COM number from cover page of the proposal PDF (archive_url). Cover date 23.6.2026. EUR-Lex CELEX 52026PC0314 not yet live on 2026-06-24."}
+        },
+        {
+          "id": "c7",
+          "text": "Under the proposal, Europol will establish a secure, scalable and sovereign cloud infrastructure and a Police Shared Data Space, so investigators can work jointly and virtually on common cases.",
+          "source_id": "ip-26-1420",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+          "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+          "source_date": "2026-06-24",
+          "quote": "Europol will establish a secure, scalable and sovereign cloud infrastructure, and a Police Shared Data Space, so investigators can work jointly – virtually – on common cases.",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Police Shared Data Space located at Articles 42-45 and EU Police Digital Identity at Article 51 of the Europol proposal body (com-2026-580)."}
+        },
+        {
+          "id": "c8",
+          "text": "Europol Support Offices will be set up in Member States, staffed by police officers who have previously worked at Europol.",
+          "source_id": "ip-26-1420",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+          "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+          "source_date": "2026-06-24",
+          "quote": "Europol Support Offices will be set up in Member States and staffed by police officers who have previously worked at Europol.",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "IP/26/1420 uses 'Europol Support Offices'; the Q&A (qanda-26-1422) refers to 'Europol Support Officers' — quote the exact term per source."}
+        },
+        {
+          "id": "c9",
+          "text": "The proposal creates a technology and innovation hub that, for the first time, provides an EU-wide picture of capability needs for law enforcement and supports Member States' investment in joint research and development.",
+          "source_id": "ip-26-1420",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+          "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+          "source_date": "2026-06-24",
+          "quote": "A technology and innovation hub, providing for the first time an EU-wide picture of capability needs for law enforcement. It will also support Member States' investment in joint research and development.",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": null}
+        },
+        {
+          "id": "c10",
+          "text": "The Commission proposed to double Europol's budget to EUR 3 billion under the next Multiannual Financial Framework (2028–2034), subject to interinstitutional negotiations, allowing Europol to double its staff.",
+          "source_id": "qanda-26-1422",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_1422",
+          "source_title": "Questions and answers on strengthening Europol and Eurojust",
+          "source_date": "2026-06-24",
+          "quote": "The Commission proposed to double Europol's budget to €3 billion under the next Multiannual Financial Framework (2028–2034), subject to interinstitutional negotiations. This would allow Europol to double its staff",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Key figure. From QANDA/26/1422 print PDF."}
+        },
+        {
+          "id": "c11",
+          "text": "Eurojust's mandate will be expanded to strengthen its involvement in emerging areas of crime such as cybercrime, the violations of EU restrictive measures, and gender-based violence.",
+          "source_id": "ip-26-1420",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+          "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+          "source_date": "2026-06-24",
+          "quote": "Eurojust's mandate will also be expanded to strengthen its involvement in emerging areas of crime, such as cybercrime, the violations of EU restrictive measures, or gender-based violence.",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "'Violations of EU restrictive measures' = sanctions."}
+        },
+        {
+          "id": "c12",
+          "text": "The revised European Investigation Order introduces a new European Remote Participation Order to allow suspects, accused persons and victims to participate remotely in criminal court hearings from a different Member State.",
+          "source_id": "ip-26-1420",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+          "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+          "source_date": "2026-06-24",
+          "quote": "It also introduces a new European Remote Participation Order to allow suspects, accused persons and victims to participate remotely in criminal court hearings from a different Member State.",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "ERPO acronym confirmed in QANDA/26/1422; carried by the recast EIO Directive com-2026-313."}
+        },
+        {
+          "id": "c13",
+          "text": "The Police Shared Data Space is a secure collaborative environment built on the Europol Cloud Infrastructure and accessible through a trusted EU Police Digital Identity, operating in full compliance with the EU cloud sovereignty framework.",
+          "source_id": "qanda-26-1422",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_1422",
+          "source_title": "Questions and answers on strengthening Europol and Eurojust",
+          "source_date": "2026-06-24",
+          "quote": "a secure collaborative environment built on the Europol Cloud Infrastructure and accessible through a trusted EU Police Digital Identity",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": "Collaboration organised through 'Joint Operational Analysis Cases' per same Q&A."}
+        },
+        {
+          "id": "c14",
+          "text": "The Eurojust revision follows the Commission's 2025 evaluation report and is the first comprehensive revision of the Eurojust Regulation since its entry into force in 2018.",
+          "source_id": "qanda-26-1422",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_1422",
+          "source_title": "Questions and answers on strengthening Europol and Eurojust",
+          "source_date": "2026-06-24",
+          "quote": "This revision follows the Commission's 2025 evaluation report and is the first comprehensive revision of the Eurojust Regulation since its entry into force in 2018.",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": null}
+        },
+        {
+          "id": "c15",
+          "text": "The amendment to the EUDPR will allow more effective cooperation across the EU criminal justice institutions and bodies, including by extending it to the European Public Prosecutor's Office (EPPO).",
+          "source_id": "ip-26-1420",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+          "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+          "source_date": "2026-06-24",
+          "quote": "The revised Regulation will allow for more effective cooperation across the EU criminal justice institutions and bodies, including by extending it to the EPPO.",
+          "locator": null,
+          "verification": {"status": "unchecked", "checked_by": null, "checked_date": null, "note": null}
+        }
+      ]
+    }
+  ]
+}

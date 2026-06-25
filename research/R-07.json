@@ -1,0 +1,256 @@
+{
+  "sources": [
+    {
+      "id": "com-2025-148",
+      "title": "Communication on ProtectEU: a European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 148 final",
+      "date": "2025-04-01",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Anchor strategy. Frontex/EUCCS/JRC-Campus items appear in the body of Section 3 and in the 'Key actions' list as forward-looking 'the Commission will...' announcements with a 2026 target. Treat as announcement claims, not deliveries."
+    },
+    {
+      "id": "jrc-news-2025-04-01-security-campus",
+      "title": "The science behind the new European Internal Security Strategy",
+      "issuer": "Joint Research Centre (European Commission)",
+      "type": "agency-page",
+      "ref_number": null,
+      "date": "2025-04-01",
+      "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/science-behind-new-european-internal-security-strategy-2025-04-01_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "JRC EU Science Hub news. Describes the campus as 'to be established' (future tense). Uses the label 'Research and Innovation Security Campus'; the strategy's canonical label is 'Security Research & Innovation Campus'."
+    },
+    {
+      "id": "dg-home-2026-01-30-euccs",
+      "title": "Enhancing Europe's capacity to react – preparing the European Critical Communication System",
+      "issuer": "European Commission (DG HOME)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2026-01-30",
+      "url": "https://home-affairs.ec.europa.eu/news/enhancing-europes-capacity-react-preparing-european-critical-communication-system-2026-01-30_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG Home news page. Announces a FUTURE EUCCS proposal ('This summer, the Commission plans to propose legislation to establish EUCCS'). Supports an announcement claim, not a delivery claim."
+    },
+    {
+      "id": "com-2026-16-dna",
+      "title": "Proposal for a Regulation of the European Parliament and of the Council on digital networks (Digital Networks Act)",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 16 final",
+      "date": "2026-01-21",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0016",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "This is the Digital Networks Act, NOT the EUCCS proposal. It only MENTIONS the forthcoming EUCCS proposal ('to be operational by 2030'). Use solely to corroborate the EUCCS timeline; do not cite it as the EUCCS proposal."
+    },
+    {
+      "id": "legtrain-frontex-mandate",
+      "title": "Reinforcing the mandate of the European Border and Coast Guard Agency",
+      "issuer": "European Parliament",
+      "type": "parliament-doc",
+      "ref_number": null,
+      "date": "2026-05-22",
+      "date_precision": "day",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-era-for-european-defence-and-security/file-strengthening-frontex",
+      "archive_url": null,
+      "is_primary": false,
+      "note": "Legislative Train Schedule = official secondary. Status 'Announced'; CWP 2026 indicative date Q3 2026; latest-update label 22/05/2026. Corroborates status/timing only; cannot be sole basis of a verified claim."
+    },
+    {
+      "id": "legtrain-euccs",
+      "title": "European critical communication system",
+      "issuer": "European Parliament",
+      "type": "parliament-doc",
+      "ref_number": null,
+      "date": "2026-05-22",
+      "date_precision": "day",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-era-for-european-defence-and-security/file-creation-of-a-european-critical-communication-system",
+      "archive_url": null,
+      "is_primary": false,
+      "note": "Legislative Train Schedule = official secondary. Status 'Announced'; indicative timing Q3 2026; latest-update label 22/05/2026. Corroborates status/timing only."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "frontex-reinforcement-2026",
+      "name": "Legislative proposal to reinforce Frontex's role and tasks",
+      "short_name": "Reinforce Frontex",
+      "ref_type": "com",
+      "ref_number": null,
+      "ref_status": "unverified",
+      "date": null,
+      "target_year": 2026,
+      "status": "announced",
+      "theme": "eu-security-agencies",
+      "summary": "ProtectEU (COM(2025) 148) announced a legislative proposal to reinforce Frontex's role and tasks in 2026. As of 24 June 2026 no proposal had been tabled; the Legislative Train lists it as 'Announced' with an indicative Q3-2026 timing.",
+      "related": ["protecteu-strategy", "europol-eurojust-package-2026"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The ProtectEU strategy announced a legislative proposal to reinforce Frontex's role and tasks in 2026.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "a legislative proposal to reinforce Frontex's role and tasks in 2026",
+          "locator": "COM(2025) 148 final, Section 3 'Key actions' list",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Confirm verbatim from the 'Key actions' list in COM(2025) 148. EUR-Lex page is JS-rendered; verify against the official PDF. Announcement claim only."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "As of 24 June 2026 the Frontex-reinforcement proposal had not yet been tabled; the European Parliament's Legislative Train listed it as 'Announced' with an indicative Q3-2026 Commission Work Programme date.",
+          "source_id": "legtrain-frontex-mandate",
+          "source_url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-era-for-european-defence-and-security/file-strengthening-frontex",
+          "source_title": "Reinforcing the mandate of the European Border and Coast Guard Agency",
+          "source_date": "2026-05-22",
+          "quote": null,
+          "locator": "Legislative Train file 'Reinforcing the mandate of the European Border and Coast Guard Agency', status field ('Announced') and metadata (CWP indicative date Q3 2026), latest update 22/05/2026",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Legislative Train is OFFICIAL SECONDARY (is_primary:false) -> this status claim cannot reach 'verified' on this source alone. Either keep as context or corroborate the 'not yet tabled' fact via absence on EUR-Lex (recorded in dossier cross-checks)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "euccs-2026",
+      "name": "Legislative proposal to establish a European Critical Communications System",
+      "short_name": "EU Critical Communications (EUCCS)",
+      "ref_type": "com",
+      "ref_number": null,
+      "ref_status": "unverified",
+      "date": null,
+      "target_year": 2026,
+      "status": "announced",
+      "theme": "eu-security-agencies",
+      "summary": "ProtectEU (COM(2025) 148) announced a legislative proposal to establish a European Critical Communications System (EUCCS) in 2026 to link Member States' next-generation critical communication systems. As of 24 June 2026 no proposal had been tabled; DG Home (Jan 2026) described it as forthcoming 'this summer'.",
+      "related": ["protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The ProtectEU strategy announced a legislative proposal to establish a European Critical Communications System in 2026.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "a legislative proposal to establish a European Critical Communications System in 2026",
+          "locator": "COM(2025) 148 final, Section 3 'Key actions' list",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Confirm verbatim from the 'Key actions' list in COM(2025) 148 against the official PDF. Announcement claim only."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The strategy states the Commission will propose legislation to create a European Critical Communication System (EUCCS) to link Member States' next-generation critical communication systems in the EU.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "the Commission will propose legislation to create a European Critical Communication System (EUCCS) to link Member States' next generation critical communication systems in the EU",
+          "locator": "COM(2025) 148 final, Section 3 body text on critical communication",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verify body sentence verbatim from the official PDF (truncate quote to <=40 words if needed)."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "As of 24 June 2026 the EUCCS proposal had not been tabled; in January 2026 DG Home stated the Commission planned to propose the legislation 'this summer'.",
+          "source_id": "dg-home-2026-01-30-euccs",
+          "source_url": "https://home-affairs.ec.europa.eu/news/enhancing-europes-capacity-react-preparing-european-critical-communication-system-2026-01-30_en",
+          "source_title": "Enhancing Europe's capacity to react – preparing the European Critical Communication System",
+          "source_date": "2026-01-30",
+          "quote": "This summer, the Commission plans to propose legislation to establish EUCCS",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "DG Home news (is_primary:true) but announces a FUTURE proposal. Supports 'forthcoming / not yet tabled' as of Jan 2026. The '24 June 2026 not yet tabled' part rests on absence from EUR-Lex (see dossier cross-checks) -- consider splitting if checker wants a stricter claim."
+          }
+        },
+        {
+          "id": "c4",
+          "text": "The Digital Networks Act proposal (COM(2026) 16) records that the Commission will adopt in 2026 a proposal to establish the EUCCS, to be operational by 2030.",
+          "source_id": "com-2026-16-dna",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0016",
+          "source_title": "Proposal for a Regulation of the European Parliament and of the Council on digital networks (Digital Networks Act)",
+          "source_date": "2026-01-21",
+          "quote": "The Commission will adopt in 2026 a proposal to establish the European Union Critical Communication System (EUCCS), to be operational by 2030",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Corroborating-timeline source ONLY. COM(2026) 16 is the Digital Networks Act, not the EUCCS proposal. Confirm the EUCCS sentence exists verbatim in the COM(2026) 16 text on EUR-Lex before using."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jrc-security-campus-2026",
+      "name": "Security Research & Innovation Campus at the Joint Research Centre",
+      "short_name": "JRC Security Research Campus",
+      "ref_type": "none",
+      "ref_number": null,
+      "ref_status": "unverified",
+      "date": null,
+      "target_year": 2026,
+      "status": "announced",
+      "theme": "eu-security-agencies",
+      "summary": "ProtectEU (COM(2025) 148) announced that the Commission will establish a Security Research & Innovation Campus at its Joint Research Centre in 2026. The JRC's own news page (April 2025) describes the campus as 'to be established'. No formal establishment act was found as of 24 June 2026.",
+      "related": ["protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The ProtectEU strategy announced that the Commission will establish a Security Research & Innovation Campus at its Joint Research Centre in 2026.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "create a Security Research & Innovation Campus at its Joint Research Centre in 2026",
+          "locator": "COM(2025) 148 final, Section 3 'Key actions' list",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Confirm verbatim from the 'Key actions' list in COM(2025) 148 against the official PDF. Announcement claim only; administrative measure (no COM/IP reference expected)."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The Joint Research Centre states it will play a key role in implementing the ProtectEU strategy by establishing a Research and Innovation Security Campus.",
+          "source_id": "jrc-news-2025-04-01-security-campus",
+          "source_url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/science-behind-new-european-internal-security-strategy-2025-04-01_en",
+          "source_title": "The science behind the new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "The Joint Research Centre (JRC) is set to play a key role in implementing this strategy by establishing a Research and Innovation Security Campus.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "JRC EU Science Hub (is_primary:true). Note the label difference: JRC says 'Research and Innovation Security Campus'; strategy says 'Security Research & Innovation Campus' (canonical). Future tense -> 'to be established', not yet created."
+          }
+        }
+      ]
+    }
+  ]
+}

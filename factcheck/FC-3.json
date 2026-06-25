@@ -1,0 +1,182 @@
+[
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c1",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed against EUR-Lex CELEX 52025DC0349 (full-text HTML). Document is a 'COMMUNICATION FROM THE COMMISSION'; cover bears 'Brussels, 24.6.2025', 'COM(2025) 349 final', and the title 'Roadmap for lawful and effective access to data for law enforcement' verbatim. Locator accurate. DG Home news 2025-06-24 corroborates: 'On 24 June, the European Commission presented a Roadmap...'. Note: shares calendar day 24 June with the 2026 Europol package (coincidence, not normalised)."
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c2",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Quote verbatim in CELEX 52025DC0349 opening sentence: 'As set out in the European Internal Security Strategy ('ProtectEU')[footnote 1], security is the bedrock on which all our freedoms are built.' (footnote marker between 'ProtectEU' and comma). Ties the roadmap to ProtectEU. ProtectEU (COM(2025) 148) was presented in April 2025 (1.4.2025) per CELEX 52025DC0148; 'April 2025' is accurate."
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c3",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Six numbered chapter headings I-VI confirmed verbatim in CELEX 52025DC0349 HTML: 'I. Ensuring the availability of digital evidence: data retention'; 'II. Obtaining evidence across systems and jurisdictions: lawful interception'; 'III. Retrieving evidence from devices seized in investigations: digital forensics'; 'IV. Ensuring that evidence can be read: decrypting data'; 'V. Reconciling technology and lawful access: standardisation'; 'VI. Analysing evidence effectively and lawfully: AI'. The six focus areas (data retention, lawful interception, digital forensics, decryption, standardisation, AI) match exactly. Locator accurate."
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c4",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Key-action bullet under chapter I confirmed verbatim in CELEX 52025DC0349: 'In 2025, the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate.' Quote ('the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate') is an exact substring; the year 2025 is stated in the same sentence ('In 2025'). Forward-looking announcement claim supported."
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c5",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Quote verbatim in CELEX 52025DC0349 (chapter II key actions): '...including assessing the need to further strengthen the European Investigation Order (by 2027);'. Quote 'assessing the need to further strengthen the European Investigation Order (by 2027)' is an exact substring. Forward-looking announcement claim supported. (NB the EIO recast was nonetheless tabled June 2026 as COM(2026) 313 per the Europol package — out of scope here.)"
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c6",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Key-action bullet under chapter IV confirmed in CELEX 52025DC0349: 'deliver a technology roadmap on encryption (in Q2-2026);'. (HTML applies cosmetic letter-spacing inside words; rendered text is continuous.) Quote 'deliver a technology roadmap on encryption (in Q2-2026)' is verbatim. Forward-looking announcement claim supported. Tracked separately as technology-roadmap-encryption."
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c7",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Key-action bullet under chapter IV confirmed verbatim in CELEX 52025DC0349: 'support the research and development of new decryption capacities to equip Europol with next-generation decryption capabilities (from 2030)'. Quote is an exact substring. The '2030' milestone independently corroborated on the DG Home encryption page ('well equipped after 2030'). Announcement claim supported."
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c8",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Full continuous bullet under chapter VI in CELEX 52025DC0349 reads: 'Foster the creation and uptake of new AI solutions and improve existing ones for filtering and analysing digital evidence, including through the full use of AI regulatory sandboxes for their development, testing and evaluation, in line with the AI Act (from 2025 to 2028);'. The elided quote's fragments ('Foster the creation and uptake of new AI solutions', 'including through the full use of AI regulatory sandboxes', 'in line with the AI Act (from 2025 to 2028)') are each verbatim and in source order. Claim text faithful. Announcement claim supported."
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c9",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "DG Home news page 2025-06-24 (primary mirror), Digital forensics section, states verbatim: 'The Commission, together with Europol, will coordinate a gap and needs analysis for technical solutions in digital forensics... Europol is invited to develop into a centre of excellence for operational expertise in the field of digital forensics and step up coordination with national authorities and private parties (from 2026).' Supports gap-and-needs analysis, centre-of-excellence-for-digital-forensics, and 'from 2026'. Claim's 'intends Europol to evolve into' is a faithful rendering of 'Europol is invited to develop into'. Corroborated by EPRS PE 775.880. Locator accurate."
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c10",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Quote verbatim in CELEX 52025DC0349: 'a High-Level Group on Access to Data for Law Enforcement (High-Level Group) was set up in 2023, delivering a set of 42 recommendations in May and November 2024.' The formal name, the figure 42, and the months May and November 2024 all match. Confirmed the COM text does NOT contain the words 'Going Dark' (correctly split from c11). Claim's slightly different long name ('on access to data for effective law enforcement') matches the group's full title used on the DG Home network page; gist preserved."
+    }
+  },
+  {
+    "initiative_id": "lawful-access-roadmap",
+    "claim_id": "c11",
+    "verification": {
+      "status": "partially-verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "DG Home HLG network page confirms the page title 'High-Level Group (HLG) on access to data for effective law enforcement', that it was 'launched by the Commission in June 2023', and gives the contact mailbox 'EC-HLG-GOING-DARK[at]ec.europa.eu' (verbatim, including the body line 'EC-HLG-GOING-DARK'). The mailbox is solid primary evidence that the Commission internally associates this HLG with 'Going Dark', BUT the page nowhere states the group 'is known informally as the Going Dark group' — that wording is an inference not literally supported by the cited text. Verifying rewrite: 'The Commission's contact mailbox for the High-Level Group on access to data for effective law enforcement is EC-HLG-GOING-DARK@ec.europa.eu, reflecting the group's association with the \"going dark\" problem.' Re-check at that wording to reach verified."
+    }
+  },
+  {
+    "initiative_id": "technology-roadmap-encryption",
+    "claim_id": "c1",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Quote verbatim in CELEX 52025DC0148 (ProtectEU strategy): '...the preparation of a Technology Roadmap on encryption, to identify and assess technological solutions that would enable law enforcement authorities to access encrypted data in a lawful manner, safeguarding cybersecurity and fundamental rights.' Quote is an exact substring (trimmed to the encryption limb of a sentence that also mentions data-retention rules). The strategy's 'Key actions' list separately states 'present a Technology Roadmap on encryption ... in 2026', corroborating the target year. Announcement supported."
+    }
+  },
+  {
+    "initiative_id": "technology-roadmap-encryption",
+    "claim_id": "c2",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Quote 'deliver a technology roadmap on encryption (in Q2-2026)' confirmed verbatim in CELEX 52025DC0349 chapter IV key-action list (same passage as lawful-access c6). 'Second quarter of 2026' = Q2-2026. Commits the Commission to deliver the roadmap in Q2 2026. Forward-looking; consistent with 'announced/not yet published' status."
+    }
+  },
+  {
+    "initiative_id": "technology-roadmap-encryption",
+    "claim_id": "c3",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Quote verbatim on DG Home encryption policy page: 'The expert group tasked to support the Commission in this endeavour will include experts in law enforcement, cybersecurity, encryption, communication technologies, standardisation and fundamental rights to deliver its conclusions by 2026.' The page also frames the roadmap in future tense ('the Commission will prepare a Technology Roadmap on encryption...') and nowhere states it has been published, supporting the initiative's 'announced' status as of mid-2026. Page is undated (server-rendered, not a JS shell); content confirmed present."
+    }
+  },
+  {
+    "initiative_id": "data-retention-impact-assessment",
+    "claim_id": "c1",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Quote verbatim on DG Home data-retention policy page: 'In May 2025, the Commission launched the process to prepare an Impact Assessment on Retention of data by service providers for criminal proceedings.' Page is server-rendered (content present, not a JS shell) and undated; source_date set to May 2025 per the sentence. Corroborated by the Better Regulation initiative 14680 (created/published May 2025)."
+    }
+  },
+  {
+    "initiative_id": "data-retention-impact-assessment",
+    "claim_id": "c2",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed against the Commission Better Regulation API (brpapi/groupInitiatives/14680?language=EN), treated as the issuing institution's own primary status feed (the have-your-say HTML is a JS app). API returns: id/groupId 14680, dg 'HOME', foreseenActType 'SWD', initiativeStatus 'ACTIVE', stage 'PLANNING_WORKFLOW'. The SWD publication object carries plannedStartDate 2026/01/01, plannedEndDate 2026/03/31, plannedPeriod 'Q-2026-1' = Commission adoption planned Q1 2026. All elements of the locator match. Re-queried at verification time (planned quarter may still shift). Caveat noted in claim: Q1-2026 is the impact-assessment SWD, not a legislative proposal."
+    }
+  },
+  {
+    "initiative_id": "data-retention-impact-assessment",
+    "claim_id": "c3",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed against Better Regulation API 14680. CFE_IMPACT_ASSESS publication: published (opened) 2025/05/21, endDate 2025/06/18, totalFeedback 5024 -> matches 'call for evidence / impact-assessment consultation (21 May to 18 June 2025)'. OPC_LAUNCHED publication: published (opened) 2025/06/20, endDate 2025/09/12, totalFeedback 5226 -> matches 'open public consultation (20 June to 12 September 2025)'. Both windows and feedback counts match the locator exactly (start = publishedDate of each publication; API's separate startDate field is null)."
+    }
+  },
+  {
+    "initiative_id": "data-retention-impact-assessment",
+    "claim_id": "c4",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-3",
+      "checked_date": "2026-06-25",
+      "note": "Quote verbatim in CELEX 52025DC0349 (chapter I key action): 'In 2025, the Commission will prepare an impact assessment with a view to updating EU rules on data retention as appropriate.' Exact match including the leading 'In 2025'. Same passage as lawful-access c4. Commits the Commission, in 2025, to prepare the data-retention impact assessment. Announcement supported."
+    }
+  }
+]

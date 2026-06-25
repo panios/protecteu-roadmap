@@ -1,0 +1,106 @@
+[
+  {
+    "initiative_id": "frontex-reinforcement-2026",
+    "claim_id": "c1",
+    "text": "The ProtectEU strategy announced a legislative proposal to reinforce Frontex's role and tasks in 2026.",
+    "source_id": "com-2025-148",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-7",
+      "checked_date": "2026-06-25",
+      "note": "Verbatim confirmed against the COM(2025) 148 full-text HTML (EUR-Lex CELEX 52025DC0148). The 'Key actions' list in Section 3 contains the bullet '·a legislative proposal to reinforce Frontex's role and tasks in 2026' exactly as quoted. is_primary=true. Announcement claim (future-tense 'Key actions'), correctly framed as 'announced'."
+    }
+  },
+  {
+    "initiative_id": "frontex-reinforcement-2026",
+    "claim_id": "c2",
+    "text": "As of 24 June 2026 the Frontex-reinforcement proposal had not yet been tabled; the European Parliament's Legislative Train listed it as 'Announced' with an indicative Q3-2026 Commission Work Programme date.",
+    "source_id": "legtrain-frontex-mandate",
+    "is_primary": false,
+    "verification": {
+      "status": "partially-verified",
+      "checked_by": "FC-7",
+      "checked_date": "2026-06-25",
+      "note": "The sole cited source is the EP Legislative Train file 'Reinforcing the mandate of the European Border and Coast Guard Agency' (is_primary=false, official secondary) — per protocol §7.1 and the schema, a claim cannot reach 'verified' on a non-primary source alone. The Legislative Train indeed lists the file under 'A new era for European defence and security' with the Commission intending to present a proposal in Q3 2026 per CWP 2026, consistent with the claim. The 'not yet tabled as of 24 June 2026' element rests on absence from EUR-Lex, which by protocol cannot itself confer 'verified'. CANNOT reach verified. Verifying rewrite: 'The European Parliament's Legislative Train lists the proposal to reinforce the mandate of the European Border and Coast Guard Agency (Frontex) as forthcoming, with the Commission intending to present it in 2026 (indicative Q3 2026 under the 2026 Commission Work Programme).' Even rewritten, it stays partially-verified because the source is official-secondary."
+    }
+  },
+  {
+    "initiative_id": "euccs-2026",
+    "claim_id": "c1",
+    "text": "The ProtectEU strategy announced a legislative proposal to establish a European Critical Communications System in 2026.",
+    "source_id": "com-2025-148",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-7",
+      "checked_date": "2026-06-25",
+      "note": "Verbatim confirmed against COM(2025) 148 full-text HTML (CELEX 52025DC0148). Section 3 'Key actions' list contains '·a legislative proposal to establish a European Critical Communications System in 2026' exactly as quoted, including the plural 'Communications'. is_primary=true. Announcement claim."
+    }
+  },
+  {
+    "initiative_id": "euccs-2026",
+    "claim_id": "c2",
+    "text": "The strategy states the Commission will propose legislation to create a European Critical Communication System (EUCCS) to link Member States' next-generation critical communication systems in the EU.",
+    "source_id": "com-2025-148",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-7",
+      "checked_date": "2026-06-25",
+      "note": "Body-text sentence confirmed against COM(2025) 148 full-text HTML (CELEX 52025DC0148): 'To improve the EU's capacity to react to crises, the Commission will propose legislation to create a European Critical Communication System (EUCCS) to link Member States' next generation critical communication systems in the EU.' The claim's quote reproduces the operative clause verbatim. Note the singular 'Communication' here vs plural 'Communications' in the Key-actions bullet (c1) — both forms occur in the strategy and are reproduced faithfully. Minor: claim text hyphenates 'next-generation' while source reads 'next generation'; the load-bearing quote field matches the source unhyphenated. is_primary=true."
+    }
+  },
+  {
+    "initiative_id": "euccs-2026",
+    "claim_id": "c3",
+    "text": "In January 2026 DG Home stated the Commission planned to propose the legislation to establish the EUCCS 'this summer'.",
+    "source_id": "dg-home-2026-01-30-euccs",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-7",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed against the DG Home news page (home-affairs.ec.europa.eu, is_primary=true), dated 30 January 2026. Full sentence reads: 'This summer, the Commission plans to propose legislation to establish EUCCS as announced in the work programme.' The claim's quote is a verbatim leading excerpt of that sentence (≤40 words). The claim text asserts only what DG Home stated in January 2026 (a forthcoming proposal) — it does not assert tabling status as of 24 June — so it is fully supported by this primary source. is_primary=true."
+    }
+  },
+  {
+    "initiative_id": "euccs-2026",
+    "claim_id": "c4",
+    "text": "The Digital Networks Act proposal (COM(2026) 16) records that the Commission will adopt in 2026 a proposal to establish the EUCCS, to be operational by 2030.",
+    "source_id": "com-2026-16-dna",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-7",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed against COM(2026) 16 (Digital Networks Act) full text on EUR-Lex (CELEX 52026PC0016), Explanatory Memorandum. Verbatim: 'The Commission will adopt in 2026 a proposal to establish the European Union Critical Communication System (EUCCS), to be operational by 2030, that will provide broadband-based secure communication services for public authorities across the EU and the Schengen area.' The claim's quote reproduces the leading clause verbatim. The claim text correctly treats COM(2026) 16 as the DNA that RECORDS/mentions the forthcoming EUCCS proposal — it does NOT conflate COM(2026) 16 with the EUCCS proposal itself. is_primary=true. (Note the source spells 'European Union Critical Communication System'; the claim abbreviates to EUCCS, which is consistent.)"
+    }
+  },
+  {
+    "initiative_id": "jrc-security-campus-2026",
+    "claim_id": "c1",
+    "text": "The ProtectEU strategy announced that the Commission will establish a Security Research & Innovation Campus at its Joint Research Centre in 2026.",
+    "source_id": "com-2025-148",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-7",
+      "checked_date": "2026-06-25",
+      "note": "Verbatim confirmed against COM(2025) 148 full-text HTML (CELEX 52025DC0148). Section 3 'Key actions' list contains '·create a Security Research & Innovation Campus at its Joint Research Centre in 2026' exactly as quoted (ampersand and word order preserved). is_primary=true. Announcement claim; administrative measure (no COM/IP reference expected)."
+    }
+  },
+  {
+    "initiative_id": "jrc-security-campus-2026",
+    "claim_id": "c2",
+    "text": "The Joint Research Centre states it will play a key role in implementing the ProtectEU strategy by establishing a Research and Innovation Security Campus.",
+    "source_id": "jrc-news-2025-04-01-security-campus",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-7",
+      "checked_date": "2026-06-25",
+      "note": "Verbatim confirmed against the JRC EU Science Hub news page (joint-research-centre.ec.europa.eu, is_primary=true), dated 1 April 2025: 'The Joint Research Centre (JRC) is set to play a key role in implementing this strategy by establishing a Research and Innovation Security Campus.' Quote matches exactly. Label note: the JRC page uses 'Research and Innovation Security Campus' while the strategy's canonical label (c1) is 'Security Research & Innovation Campus'; the claim text reproduces the JRC page's own wording, so it is internally accurate. Future tense ('is set to ... by establishing') = to-be-established, not yet created. is_primary=true."
+    }
+  }
+]

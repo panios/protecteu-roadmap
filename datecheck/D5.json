@@ -1,0 +1,101 @@
+[
+  {
+    "roadmap_file": "data/roadmap-organised-crime.json",
+    "track": "drugs-strategy-trafficking",
+    "milestone_id": "ds-strategy",
+    "label": "EU Drugs Strategy presented",
+    "claimed": "2025-12",
+    "source_id": "com-2025-743",
+    "verdict": "correct",
+    "correct_date": "2025-12",
+    "note": "Claim eu-drugs-strategy-2025/c1 cites COM(2025) 743 final, EUR-Lex CELEX 52025DC0743. Verified cover page reads verbatim 'Brussels, 4.12.2025 / COM(2025) 743 final / ... on the EU Drugs Strategy'. Presented 4 December 2025 = 2025-12. Milestone date matches the primary source cover date."
+  },
+  {
+    "roadmap_file": "data/roadmap-organised-crime.json",
+    "track": "drugs-strategy-trafficking",
+    "milestone_id": "ds-action-plan",
+    "label": "Action Plan vs drug trafficking presented",
+    "claimed": "2025-12",
+    "source_id": "com-2025-744",
+    "verdict": "correct",
+    "correct_date": "2025-12",
+    "note": "Claim eu-action-plan-drug-trafficking-2025/c1 cites COM(2025) 744 final, EUR-Lex CELEX 52025DC0744. Verified cover page verbatim 'Brussels, 4.12.2025 / COM(2025) 744 final / ... on the EU Action Plan against drug trafficking'. Presented 4 December 2025 = 2025-12. Matches."
+  },
+  {
+    "roadmap_file": "data/roadmap-organised-crime.json",
+    "track": "drugs-strategy-trafficking",
+    "milestone_id": "ds-action-period",
+    "label": "Action Plan covers 2026–2030",
+    "claimed": "2026-01",
+    "source_id": "com-2025-744",
+    "verdict": "correct",
+    "correct_date": "2026-01",
+    "note": "Claim eu-action-plan-drug-trafficking-2025/c3 quotes COM(2025) 744 final verbatim: 'This document outlines the key actions necessary at the EU level from 2026 to 2030...'. The '2026 to 2030' range is in the Action Plan's own primary text (CELEX 52025DC0744). The milestone marks the START of the coverage period; year 2026 is primary-sourced. Month=1 is a placement convention (the source states 'from 2026' without a month). Year correct and supported."
+  },
+  {
+    "roadmap_file": "data/roadmap-organised-crime.json",
+    "track": "drug-precursors",
+    "milestone_id": "dp-regulation",
+    "label": "Drug precursors Regulation tabled",
+    "claimed": "2025-12",
+    "source_id": "com-2025-747",
+    "verdict": "correct",
+    "correct_date": "2025-12",
+    "note": "Claim drug-precursors-regulation-2025/c1 cites COM(2025) 747 final, EUR-Lex CELEX 52025PC0747. Verified cover header 'Brussels, 3.12.2025' and 'COM(2025) 747 final'. Cover date is 3 December 2025 (one day before the 4 Dec package presentation, a known and deliberate quirk) = 2025-12. Milestone month matches."
+  },
+  {
+    "roadmap_file": "data/roadmap-organised-crime.json",
+    "track": "firearms-trafficking",
+    "milestone_id": "ft-proposal",
+    "label": "Firearms Trafficking Directive presented",
+    "claimed": "2026-02",
+    "source_id": "ip-26-421",
+    "verdict": "correct",
+    "correct_date": "2026-02",
+    "note": "Claim firearms-trafficking-directive/c1 cites IP/26/421 (print/API PDF, not the JS detail page). Verified dateline 'Brussels, 26 February 2026'; opening paragraph confirms the Commission presented the directive proposal. 26 February 2026 = 2026-02. Matches."
+  },
+  {
+    "roadmap_file": "data/roadmap-organised-crime.json",
+    "track": "firearms-trafficking",
+    "milestone_id": "ft-com",
+    "label": "First ProtectEU legislative file (COM(2026) 102)",
+    "claimed": "2026-02",
+    "source_id": "com-2026-102",
+    "verdict": "correct",
+    "correct_date": "2026-02",
+    "note": "Claim firearms-trafficking-directive/c2 cites COM(2026) 102 final, EUR-Lex CELEX 52026PC0102. Verified cover page 'Brussels, 26.2.2026', procedure 2026/0059 (COD). 26 February 2026 = 2026-02. The EUR-Lex registration date (27/02/2026) differs from the presentation date (26 Feb) and is correctly not normalised; milestone uses the presentation/cover date. Matches."
+  },
+  {
+    "roadmap_file": "data/roadmap-organised-crime.json",
+    "track": "organised-crime-framework",
+    "milestone_id": "oc-announced",
+    "label": "New organised-crime framework announced",
+    "claimed": "2025-04",
+    "source_id": "ip-25-920",
+    "verdict": "correct",
+    "correct_date": "2025-04",
+    "note": "Claim organised-crime-modernised-rules/c1 cites IP/25/920 (ProtectEU launch print PDF, dateline Strasbourg 1 April 2025), quote verbatim 'A new legal framework on organised crime, with stronger rules on investigations,'. Announcement made at the ProtectEU launch 1 April 2025 = 2025-04. Matches the cited primary source."
+  },
+  {
+    "roadmap_file": "data/roadmap-organised-crime.json",
+    "track": "organised-crime-framework",
+    "milestone_id": "oc-consultation",
+    "label": "Public consultation (deadline 10 Apr 2026)",
+    "claimed": "2026-04",
+    "source_id": "dghome-news-oc-consultation-2026-01-22",
+    "verdict": "correct",
+    "correct_date": "2026-04",
+    "note": "Claim organised-crime-modernised-rules/c2 cites DG Home news 2026-01-22, which verbatim states the consultation is 'open for feedback until 10 April 2026 (midnight Brussels time)'. The milestone is anchored to the deadline (10 April 2026 = 2026-04), which is the date the label describes and which is primary-sourced. (The consultation OPENED in January 2026; placing the milestone at the April deadline is consistent with the label.)"
+  },
+  {
+    "roadmap_file": "data/roadmap-organised-crime.json",
+    "track": "child-protection",
+    "milestone_id": "cp-action-plan",
+    "label": "Children-against-Crime Action Plan announced (by 2027)",
+    "claimed": "2027-01",
+    "source_id": "ip-25-920",
+    "verdict": "weak",
+    "correct_date": "2025-04",
+    "note": "WEAK: the year 2027 is NOT stated in any primary source for this action plan. The cited claim children-against-crime-action-plan/c1 quotes only 'An Action Plan on the Protection of Children against Crime,' from IP/25/920 (ProtectEU launch, 1 April 2025) — an ANNOUNCEMENT with no date/year. The claim's own verification note explicitly concedes: 'Target year 2027 ... are not asserted in this claim's text (they sit in the initiative summary).' Grep confirms '2027' appears ONLY in the initiative summary (target_year:2027 / 'targeted by 2027') and the milestone label/year, never in any primary source or any verified claim text. What the cited source actually supports: only the announcement of the Action Plan at the ProtectEU launch on 1 April 2025 (= 2025-04). The 2027 placement is editorial, not primary-sourced."
+  }
+]

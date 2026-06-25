@@ -1,0 +1,80 @@
+[
+  {
+    "initiative_id": "preparedness-union-strategy",
+    "claim_id": "c1",
+    "source_id": "join-2025-130",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025JC0130",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-9",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed against EUR-Lex CELEX 52025JC0130 (full-text HTML). Cover header verbatim: 'JOINT COMMUNICATION TO THE EUROPEAN PARLIAMENT, THE EUROPEAN COUNCIL, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS on the European Preparedness Union Strategy'. Document is a Joint Communication of the European Commission and the High Representative; ref JOIN(2025) 130 final; cover place/date 'Brussels, 26.3.2025'. All four asserted facts (Joint Communication, Commission + High Representative authorship, ref JOIN(2025) 130 final, date 26 March 2025) match the primary source."
+    }
+  },
+  {
+    "initiative_id": "preparedness-union-strategy",
+    "claim_id": "c2",
+    "source_id": "com-2025-148",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-9",
+      "checked_date": "2026-06-25",
+      "note": "Quote located verbatim in the ProtectEU strategy (EUR-Lex CELEX 52025DC0148, full-text HTML): 'This Strategy complements the Preparedness Union Strategy, which sets out an integrated all-hazards approach to preparedness for conflicts, human-induced and natural disasters, and crises.' This directly supports the claim that ProtectEU states it complements the Preparedness Union Strategy (companion / not a ProtectEU deliverable). is_primary=true."
+    }
+  },
+  {
+    "initiative_id": "white-paper-defence-readiness-2030",
+    "claim_id": "c1",
+    "source_id": "join-2025-120",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025JC0120",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-9",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed against EUR-Lex CELEX 52025JC0120. Cover header verbatim: 'JOINT WHITE PAPER for European Defence Readiness 2030'; ref JOIN(2025) 120 final; cover place/date 'Brussels, 19.3.2025'. Joint Commission + High Representative authorship: the 'JC' CELEX designation denotes a joint document, and the EUR-Lex bibliographic record plus official EU/EEAS sources confirm the Commission and the High Representative jointly presented it on 19 March 2025. All asserted facts (Commission and High Representative document, ref JOIN(2025) 120 final, date 19 March 2025) match the primary source."
+    }
+  },
+  {
+    "initiative_id": "white-paper-defence-readiness-2030",
+    "claim_id": "c2",
+    "source_id": "com-2025-148",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-9",
+      "checked_date": "2026-06-25",
+      "note": "Quote located verbatim in the ProtectEU strategy (EUR-Lex CELEX 52025DC0148, full-text HTML): 'the White Paper for European Defence Readiness 2030, which supports the development and acquisition of defence capabilities across the EU to deter foreign adversaries.' This supports the claim that ProtectEU cites the White Paper as supporting the development and acquisition of defence capabilities across the EU (companion / not a ProtectEU deliverable). is_primary=true."
+    }
+  },
+  {
+    "initiative_id": "european-democracy-shield",
+    "claim_id": "c1",
+    "source_id": "join-2025-791",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025JC0791",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-9",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed against EUR-Lex CELEX 52025JC0791. Title with subtitle confirmed: 'European Democracy Shield: Empowering Strong and Resilient Democracies'; ref JOIN(2025) 791 final; cover place/date 'Brussels, 12.11.2025'. Document is a Joint Communication of the European Commission and the High Representative (JC CELEX designation). All asserted facts (Commission and High Representative Joint Communication, ref JOIN(2025) 791 final, date 12 November 2025, full title incl. subtitle) match the primary source. This is the DELIVERY document (Nov 2025), distinct from the ProtectEU announcement verified in c2."
+    }
+  },
+  {
+    "initiative_id": "european-democracy-shield",
+    "claim_id": "c2",
+    "source_id": "com-2025-148",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+    "is_primary": true,
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-9",
+      "checked_date": "2026-06-25",
+      "note": "Quote located verbatim in the ProtectEU strategy (EUR-Lex CELEX 52025DC0148, full-text HTML, April 2025): 'The Commission will also propose a European Democracy Shield to strengthen democratic resilience in the EU.' This is a future-tense ANNOUNCEMENT in ProtectEU (April 2025) and is verified as such; it is distinct from the delivery document JOIN(2025) 791 (12 Nov 2025) verified separately in c1. is_primary=true."
+    }
+  }
+]

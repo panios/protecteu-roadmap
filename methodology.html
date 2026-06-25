@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methodology — ProtectEU Roadmap</title>
+  <meta name="description" content="How statements on this site are sourced, fact-checked, and cut if unverifiable.">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="methodology.html">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container-wide" data-site-nav></div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <article class="prose">
+        <h1>Methodology</h1>
+        <p class="lede">
+          This site has one rule above all others: every statement must be traceable to a
+          primary source. A statement that cannot be tied to one is removed, not softened.
+        </p>
+
+        <h2>The core rule</h2>
+        <p>
+          Every statement on the site is grounded in, and citable to, a primary source.
+          A statement with no primary source is <strong>cut</strong>, not reworded into a
+          vaguer version. This single constraint shapes the data model, the page design, and
+          the research workflow behind the site.
+        </p>
+
+        <h2>What counts as a primary source</h2>
+        <p>
+          A source is <strong>primary</strong> when it is the issuing institution's own
+          publication of the act, decision, or statement. In priority order:
+        </p>
+        <ol>
+          <li><strong>EUR-Lex</strong> — COM documents and Official Journal legal acts.</li>
+          <li>
+            <strong>Commission press material</strong> — press releases, Q&amp;A, and factsheets.
+            Because the press detail pages are a JavaScript application, any verbatim quote is
+            taken from the official print/PDF version, not the live page.
+          </li>
+          <li><strong>DG Home and EU policy pages</strong> on official <code>europa.eu</code> domains.</li>
+          <li><strong>Council and Parliament</strong> official documents.</li>
+          <li><strong>EU agency sites</strong> (Europol, Eurojust, EUDA, Frontex) for agency-specific facts.</li>
+        </ol>
+        <p>
+          Parliamentary research briefings (EPRS) and the Legislative Train Schedule are
+          treated as <strong>official secondary</strong>: they help confirm dates and locate the
+          primary document, but a published statement must ultimately point at the issuing
+          institution's own text.
+        </p>
+        <div class="callout warn">
+          <strong>Not primary.</strong> Law-firm notes, advocacy and NGO posts, trade press, and
+          general news are never the basis of a published statement. They are useful only as
+          leads to find primary documents. Where the site describes criticism or debate, it must
+          quote the critic's own primary statement and label it as a position, not present it as fact.
+        </div>
+
+        <h2>The unit of verification is the claim</h2>
+        <p>
+          We do not verify a whole initiative at once. Each initiative is broken into discrete
+          <strong>claims</strong> — one assertion each — and every claim is checked independently
+          and carries its own citation and verdict.
+        </p>
+
+        <h2>The verdicts</h2>
+        <ul>
+          <li>
+            <strong>Verified</strong> — the cited primary source, at the given URL, directly
+            supports the claim, and the supporting quote or in-document locator actually exists
+            in the source. <strong>Only verified claims appear on the site.</strong>
+          </li>
+          <li>
+            <strong>Partially verified</strong> — the source supports the gist but one specific
+            detail could not be confirmed. The claim is rewritten to drop the unconfirmable
+            detail and re-checked. It does not appear until it reaches "verified".
+          </li>
+          <li>
+            <strong>Unverified</strong> — no primary source supports the claim. The claim is cut.
+            It may be kept in the underlying data for transparency, but it is never displayed.
+          </li>
+          <li>
+            <strong>Contradicted</strong> — a primary source contradicts the claim. The claim is
+            cut and the contradicting source is recorded.
+          </li>
+        </ul>
+
+        <div class="callout">
+          <strong>The cut rule (non-negotiable).</strong> Unverifiable statements are removed,
+          not hedged. You will not see "reportedly", "it is believed", or "according to some
+          sources" anywhere on this site. If a statement cannot be tied to a primary source, it
+          does not appear. An initiative with no verified statement yet is shown only by its name
+          and status — never with descriptive text it cannot support.
+        </div>
+
+        <h2>How the page enforces it</h2>
+        <p>
+          The rule is enforced in code, not by editorial discretion. The page rendering a claim
+          checks its verdict and displays it only when the status is exactly
+          <em>verified</em>. There is no display path for any other status.
+          Each verified claim is shown with a visible, clickable citation, and its supporting
+          quote or locator can be expanded inline.
+        </p>
+
+        <p>
+          See the full <a href="sources.html">source registry</a>, or read about the
+          <a href="about.html">scope and limits</a> of the site.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Unofficial.</strong> This is an independent explainer, not a European Commission product.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/render-static.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "com-2025-148",
+    "title": "Communication on ProtectEU: a European Internal Security Strategy",
+    "issuer": "European Commission",
+    "type": "com-document",
+    "ref_number": "COM(2025) 148 final",
+    "date": "2025-04-01",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+    "archive_url": null,
+    "is_primary": true,
+    "note": "DEV FIXTURE — not real curated data. Anchor strategy."
+  },
+  {
+    "id": "ip-26-1420",
+    "title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+    "issuer": "European Commission",
+    "type": "press-release",
+    "ref_number": "IP/26/1420",
+    "date": "2026-06-24",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+    "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1420/IP_26_1420_EN.pdf",
+    "is_primary": true,
+    "note": "DEV FIXTURE — not real curated data. Detail page is a JS app; use print PDF for verbatim quotes."
+  },
+  {
+    "id": "com-2025-743",
+    "title": "EU Drugs Strategy 2026-2030",
+    "issuer": "European Commission",
+    "type": "com-document",
+    "ref_number": "COM(2025) 743 final",
+    "date": "2025-12-04",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0743",
+    "archive_url": null,
+    "is_primary": true,
+    "note": "DEV FIXTURE — not real curated data."
+  },
+  {
+    "id": "eprs-ata-775880",
+    "title": "Roadmap for access to data for law enforcement (At a Glance)",
+    "issuer": "European Parliamentary Research Service",
+    "type": "eprs-briefing",
+    "ref_number": "EPRS_ATA(2025)775880",
+    "date": "2025-07-01",
+    "date_precision": "month",
+    "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2025/775880/EPRS_ATA(2025)775880_EN.pdf",
+    "archive_url": null,
+    "is_primary": false,
+    "note": "DEV FIXTURE — official secondary. Cannot be the sole support for a verified claim."
+  }
+]

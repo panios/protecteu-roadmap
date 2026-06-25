@@ -1,0 +1,98 @@
+[
+  {
+    "initiative_id": "counter-terrorism-agenda-2026",
+    "claim_id": "c1",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Cover page of COM(2026) 101 final (DG Home document-download mirror, is_primary:true) read verbatim via pdftotext: 'Brussels, 26.2.2026' (p.1), 'COM(2026) 101 final' (p.1), title 'ProtectEU: Agenda to prevent and counter terrorism' (p.1). Claim quote condenses these three fragments with an ellipsis; accurate. Date 26 Feb 2026 and ref match. Corroborated by Council cover note ST 6763/2026 ('No. Cion doc.: COM(2026) 101 final')."
+  },
+  {
+    "initiative_id": "counter-terrorism-agenda-2026",
+    "claim_id": "c2",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Six pillar headings confirmed verbatim from COM(2026) 101 final section 2: '2.1 Anticipating threats', '2.2 Preventing radicalisation', '2.3 Protecting people online', '2.4 Protecting people in the physical environment', '2.5 Responding to threats and attacks', '2.6 Cooperating with international partners'. Each appears as a numbered section heading exactly as written in the claim. Locator 's.2.1-2.6' correct."
+  },
+  {
+    "initiative_id": "counter-terrorism-agenda-2026",
+    "claim_id": "c3",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in COM(2026) 101 final s.2.3.1: 'The Commission will conclude the evaluation of the TCO Regulation by the end of 2026. Based on the evaluation, the Commission will explore a further strengthening of the TCO Regulation'. Forward-looking announcement, not a delivery. Key-actions box also reads 'Explore the revision of the TCO Regulation, based on its evaluation'."
+  },
+  {
+    "initiative_id": "counter-terrorism-agenda-2026",
+    "claim_id": "c4",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in COM(2026) 101 final s.2.4.1: 'the Commission will propose a way forward on a ‘post-hit procedure’ to further share hits on terrorism-related alerts with volunteering Member States' (in the context of the overall SIS evaluation). Key-actions box repeats: 'Propose a way forward on a post-hit procedure in the SIS evaluation'. Announcement."
+  },
+  {
+    "initiative_id": "counter-terrorism-agenda-2026",
+    "claim_id": "c5",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in COM(2026) 101 final s.2.2.1 key-actions box: 'Develop a Prevention Toolbox for Minors, including a Parents’ Guide to Protecting Young Minds from Radicalisation in the online environment' (source continues '...and practical models for hotlines...'; quoted portion exact). Conclusion (s.3) lists 'a prevention toolbox to counter the radicalisation of minors' as a priority initiative. Announcement."
+  },
+  {
+    "initiative_id": "counter-terrorism-agenda-2026",
+    "claim_id": "c6",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in COM(2026) 101 final s.2.5.1: 'the Commission will launch a study in early 2026 to assess and identify the measures necessary to establish a future new EU-wide system to enable the retrieval of financial data ... This system should be established by 2030'. Ellipsis correctly elides 'for the purpose of tracking terrorist financing and organised crime proceeds.' Key-actions box names 'an EU Financial data Retrieval System'. Announcement only; no instrument tabled."
+  },
+  {
+    "initiative_id": "counter-terrorism-agenda-2026",
+    "claim_id": "c7",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in COM(2026) 101 final s.2.4.2: 'The Commission will present a legislative proposal to harmonise the criminalisation of firearms trafficking and other firearms-related offences in early 2026, including the illicit creation, possession and dissemination of blueprints to manufacture 3-D printed firearms'. Exact match. This proposal was delivered the same day as COM(2026) 102 (firearms-trafficking-directive)."
+  },
+  {
+    "initiative_id": "counter-terrorism-agenda-2026",
+    "claim_id": "c8",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in COM(2026) 101 final s.2.4.2: 'the Commission is reviewing the EU Regulation on explosives precursors' (footnote 43 identifies Regulation (EU) 2019/1148 of 20 June 2019). Status confirmed adversarially: the Agenda announces a REVIEW only ('is reviewing' / key-actions box 'Review the Regulation on explosives precursors'); no revision COM proposal tabled. No tabled-revision/amendment language found in the document."
+  },
+  {
+    "initiative_id": "counter-terrorism-agenda-2026",
+    "claim_id": "c9",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in COM(2026) 101 final s.2.5 key-actions box: 'Propose revisions of the mandates of Europol and Eurojust, strengthening their roles in law enforcement and judicial response to terrorism'. Exact match. Linked to the Europol/Eurojust package (IP/26/1420, 24 Jun 2026) tracked separately."
+  },
+  {
+    "initiative_id": "western-balkans-jap-ct-2025",
+    "claim_id": "c1",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "DG Home news page (is_primary:true, dated 2025-10-30) states verbatim: 'On 30 October, Commissioner for Internal Affairs and Migration, Magnus Brunner signed a new Joint Action Plan on Preventing and Countering Terrorism and Violent Extremism between the EU and its Western Balkan partners, in the margins of the EU-Western Balkans Ministerial Forum on Justice and Home Affairs in Sarajevo, Bosnia and Herzegovina.' Confirms date/place/signatory/forum in the locator. Note: news-page title omits 'of' ('Countering Terrorism'); the signed JAP PDF uses the authoritative form 'Countering of Terrorism', which the claim text follows. Claim has no quote field, so no verbatim mismatch."
+  },
+  {
+    "initiative_id": "western-balkans-jap-ct-2025",
+    "claim_id": "c2",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Signed JAP PDF (DG Home document-download, is_primary:true) verified verbatim: p.2 'All Western Balkan partners and the EU intend to work towards achieving these five objectives through the actions foreseen in this plan, whose validity will extend until December 2030.' (claim quote matches the December-2030 limb). Title page: 'Building on the achievements of the previous Joint Action Plan signed in 2018'. Document also states it 'does not, nor is it intended to, create any binding, legal or financial obligations' — supports non-binding framing (no COM/OJ ref). Locator 'p.2' correct."
+  },
+  {
+    "initiative_id": "explosives-precursors-revision",
+    "claim_id": "c1",
+    "status": "verified",
+    "checked_by": "FC-4",
+    "checked_date": "2026-06-25",
+    "note": "Quote verbatim in COM(2026) 101 final s.2.4.2: 'the Commission is reviewing the EU Regulation on explosives precursors' (footnote 43: Regulation (EU) 2019/1148 of 20 June 2019). Status checked carefully: this is a REVIEW announcement only — the document's key-actions box reads 'Review the Regulation on explosives precursors', and no revision COM proposal / amendment text appears in the document. Claim text ('is reviewing') and initiative status ('in-preparation', ref_status 'unverified') correctly reflect that no revision has been tabled as of 2026-06-24. Source is_primary:true."
+  }
+]

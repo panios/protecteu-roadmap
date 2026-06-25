@@ -1,0 +1,68 @@
+[
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "decryption-encryption",
+    "milestone_id": "de-roadmap",
+    "label": "Technology Roadmap on encryption (Q2 2026)",
+    "claimed": "2026-05",
+    "source_id": "com-2025-349",
+    "verdict": "correct",
+    "correct_date": "2026-Q2",
+    "note": "Milestone refs technology-roadmap-encryption c2; primary source COM(2025) 349 (CELEX 52025DC0349, chapter IV key actions) states verbatim 'deliver a technology roadmap on encryption (in Q2-2026)'. Source gives a QUARTER (Q2-2026 = Apr-Jun 2026), not a month. Claimed month 5 (May 2026) falls inside Q2 2026, so the placement is consistent with the cited source. Year 2026 confirmed. The specific month is a within-quarter rendering, not independently stated in the source, but it is faithful to 'Q2-2026'."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "decryption-encryption",
+    "milestone_id": "de-expert",
+    "label": "Encryption expert group conclusions (by 2026)",
+    "claimed": "2026-11",
+    "source_id": "dghome-encryption-page",
+    "verdict": "weak",
+    "correct_date": "2026 (by end of year; no month stated)",
+    "note": "Milestone refs technology-roadmap-encryption c3; primary source is the DG Home encryption policy page (dghome-encryption-page), which states verbatim 'to deliver its conclusions by 2026.' This is a YEAR-LEVEL deadline with NO month. The milestone assigns month 11 (November 2026), which is not supported by the cited source — 'by 2026' means by end of 2026, not specifically November. Year is correct; the November placement is an unsourced editorial choice. Verdict weak: month not stated in the cited claim's own source."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "decryption-encryption",
+    "milestone_id": "de-decrypt",
+    "label": "Europol next-generation decryption (from 2030)",
+    "claimed": "2030-01",
+    "source_id": "com-2025-349",
+    "verdict": "correct",
+    "correct_date": "from 2030 (year-level)",
+    "note": "Milestone refs lawful-access-roadmap c7; primary source COM(2025) 349 (CELEX 52025DC0349, chapter IV) states verbatim 'support the research and development of new decryption capacities to equip Europol with next-generation decryption capabilities (from 2030)'. Source states 'from 2030' (year-level, no month). Year 2030 matches exactly. Month 1 (January) is the conventional start-of-year rendering of an open-ended 'from 2030' start point — defensible and consistent with the source; the source does not state a month but month 1 represents the beginning of the stated 'from 2030' window."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "ai",
+    "milestone_id": "ai-tools",
+    "label": "AI tools for digital-evidence analysis (2025–2028)",
+    "claimed": "2025-06",
+    "source_id": "com-2025-349",
+    "verdict": "correct",
+    "correct_date": "from 2025 to 2028 (range; start year 2025)",
+    "note": "Milestone refs lawful-access-roadmap c8; primary source COM(2025) 349 (CELEX 52025DC0349, chapter VI) states verbatim 'Foster the creation and uptake of new AI solutions ... in line with the AI Act (from 2025 to 2028)'. Source gives a range 'from 2025 to 2028' (year-level start, no month). Milestone is placed at the range START (2025), which matches the source. Month 6 (June 2025) is anchored to the roadmap's own publication date (COM(2025) 349 was published 24.6.2025), so the start of the 'from 2025' window coincides with the document month. Year correct; the month is not independently stated as a milestone date in the source but is a faithful anchor to the cited document's publication. Verdict correct."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "data-sharing",
+    "milestone_id": "ds-psds",
+    "label": "Police Shared Data Space & sovereign Europol cloud",
+    "claimed": "2026-06",
+    "source_id": "ip-26-1420",
+    "verdict": "correct",
+    "correct_date": "2026-06",
+    "note": "Milestone refs europol-eurojust-package-2026 c7; primary source IP/26/1420 print PDF, dateline 'Brussels, 24 June 2026', states verbatim 'Europol will establish a secure, scalable and sovereign cloud infrastructure, and a Police Shared Data Space, so investigators can work jointly - virtually - on common cases.' The package was presented 24 June 2026. Claimed 2026-06 matches the source date exactly (year and month). The PSDS detail is also corroborated by COM(2026) 580 (Arts 42-45) and QANDA/26/1422."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "data-sharing",
+    "milestone_id": "ds-eudpr",
+    "label": "EUDPR amendment tabled (extends to EPPO)",
+    "claimed": "2026-06",
+    "source_id": "com-2026-314",
+    "verdict": "correct",
+    "correct_date": "2026-06",
+    "note": "Milestone refs europol-eurojust-package-2026 c6; primary source COM(2026) 314 final, cover page 'Brussels, 23.6.2026 / COM(2026) 314 final / 2026/0173 (COD)', amending Regulation (EU) 2018/1725 (EUDPR). Cover date is 23 June 2026 (genuine, one day before the 24 June package presentation); the package was presented 24 June 2026 (IP/26/1420). Both dates fall in June 2026. Claimed 2026-06 matches the source month/year. OEIL procedure 2026_173 corroborates the title and procedure."
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "protecteu-strategy",
+    "name": "ProtectEU: a European Internal Security Strategy",
+    "short_name": "ProtectEU Strategy",
+    "ref_type": "com",
+    "ref_number": "COM(2025) 148 final",
+    "ref_status": "confirmed",
+    "date": "2025-04-01",
+    "target_year": null,
+    "status": "adopted",
+    "theme": "operational-capabilities",
+    "summary": "DEV FIXTURE. On 1 April 2025 the Commission adopted ProtectEU, the European Internal Security Strategy.",
+    "related": ["europol-eurojust-package-2026", "drugs-strategy-2025"],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 1 April 2025 the Commission adopted ProtectEU, a European Internal Security Strategy.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": "ProtectEU: a European Internal Security Strategy",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "dev-fixture",
+          "checked_date": "2026-06-24",
+          "note": "DEV FIXTURE verified path."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The strategy announces a Technology Roadmap on encryption (this claim is intentionally UNCHECKED in the fixture and must NOT render).",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": null,
+        "locator": "COM(2025) 148 final, encryption section",
+        "verification": {
+          "status": "unchecked",
+          "checked_by": null,
+          "checked_date": null,
+          "note": "DEV FIXTURE — should be HIDDEN by the renderer."
+        }
+      }
+    ]
+  },
+  {
+    "id": "europol-eurojust-package-2026",
+    "name": "Commission package strengthening Europol and Eurojust",
+    "short_name": "Europol/Eurojust package",
+    "ref_type": "ip",
+    "ref_number": "IP/26/1420",
+    "ref_status": "confirmed",
+    "date": "2026-06-24",
+    "target_year": null,
+    "status": "tabled",
+    "theme": "eu-security-agencies",
+    "summary": "DEV FIXTURE. On 24 June 2026 the Commission tabled a package to strengthen Europol and Eurojust.",
+    "related": ["protecteu-strategy"],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "On 24 June 2026 the Commission presented a package to strengthen Europol and Eurojust to step up the fight against cross-border crime and terrorism.",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "locator": null,
+        "verification": {
+          "status": "verified",
+          "checked_by": "dev-fixture",
+          "checked_date": "2026-06-24",
+          "note": "DEV FIXTURE verified path with a quote."
+        }
+      },
+      {
+        "id": "c2",
+        "text": "The package includes two regulations, a revision of the European Investigation Order, and amendments to the Data Protection Regulation for Union institutions.",
+        "source_id": "ip-26-1420",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1420",
+        "source_title": "Commission strengthens Europol and Eurojust to step up the fight against cross-border crime and terrorism",
+        "source_date": "2026-06-24",
+        "quote": null,
+        "locator": "IP/26/1420 print PDF, section listing the package components",
+        "verification": {
+          "status": "verified",
+          "checked_by": "dev-fixture",
+          "checked_date": "2026-06-24",
+          "note": "DEV FIXTURE verified path with a locator instead of a quote."
+        }
+      }
+    ]
+  },
+  {
+    "id": "drugs-strategy-2025",
+    "name": "EU Drugs Strategy 2026-2030",
+    "short_name": "EU Drugs Strategy",
+    "ref_type": "com",
+    "ref_number": "COM(2025) 743 final",
+    "ref_status": "confirmed",
+    "date": "2025-12-04",
+    "target_year": null,
+    "status": "adopted",
+    "theme": "organised-crime-drugs-firearms",
+    "summary": "DEV FIXTURE. Initiative whose only claim is unchecked — should render as a STUB (name + status, no claims).",
+    "related": [],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The EU Drugs Strategy 2026-2030 was adopted on 4 December 2025 (UNCHECKED in fixture — initiative must render as a stub).",
+        "source_id": "com-2025-743",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0743",
+        "source_title": "EU Drugs Strategy 2026-2030",
+        "source_date": "2025-12-04",
+        "quote": null,
+        "locator": "COM(2025) 743 final, cover page",
+        "verification": {
+          "status": "unchecked",
+          "checked_by": null,
+          "checked_date": null,
+          "note": "DEV FIXTURE — zero verified claims, so this initiative is a STUB."
+        }
+      }
+    ]
+  },
+  {
+    "id": "encryption-roadmap-announced",
+    "name": "Technology Roadmap on encryption",
+    "short_name": "Encryption Roadmap",
+    "ref_type": "none",
+    "ref_number": null,
+    "ref_status": "unverified",
+    "date": null,
+    "target_year": 2026,
+    "status": "announced",
+    "theme": "data-encryption",
+    "summary": "DEV FIXTURE. Announced item: date null, placed on timeline by target_year, no ref link (ref_status unverified).",
+    "related": ["protecteu-strategy"],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "ProtectEU announces a Technology Roadmap on encryption to be delivered in 2026.",
+        "source_id": "com-2025-148",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+        "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+        "source_date": "2025-04-01",
+        "quote": null,
+        "locator": "COM(2025) 148 final, encryption section",
+        "verification": {
+          "status": "verified",
+          "checked_by": "dev-fixture",
+          "checked_date": "2026-06-24",
+          "note": "DEV FIXTURE — verified announcement claim; item has no date and no confirmed ref."
+        }
+      }
+    ]
+  }
+]

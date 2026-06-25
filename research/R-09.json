@@ -1,0 +1,215 @@
+{
+  "sources": [
+    {
+      "id": "join-2025-130",
+      "title": "Joint Communication to the European Parliament, the European Council, the Council, the European Economic and Social Committee and the Committee of the Regions on the European Preparedness Union Strategy",
+      "issuer": "European Commission and High Representative of the Union for Foreign Affairs and Security Policy",
+      "type": "com-document",
+      "ref_number": "JOIN(2025) 130 final",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025JC0130",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Companion-context item, NOT a ProtectEU deliverable. Joint Communication (Commission + High Representative). CELEX 52025JC0130. Cover date Brussels 26.3.2025 matches the IP/25/856 launch date. Do not confuse with COM(2025) 528 'EU stockpiling strategy' (9.7.2025)."
+    },
+    {
+      "id": "ip-25-856",
+      "title": "EU Preparedness Union Strategy to prevent and react to emerging threats and crises",
+      "issuer": "European Commission",
+      "type": "press-release",
+      "ref_number": "IP/25/856",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_856",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_856/IP_25_856_EN.pdf",
+      "is_primary": true,
+      "note": "Press hook for the Preparedness Union Strategy. Detail page is a JS app; verbatim text taken from the print/API PDF (archive_url). Companion-context, not a ProtectEU deliverable."
+    },
+    {
+      "id": "join-2025-120",
+      "title": "JOINT WHITE PAPER for European Defence Readiness 2030",
+      "issuer": "European Commission and High Representative of the Union for Foreign Affairs and Security Policy",
+      "type": "com-document",
+      "ref_number": "JOIN(2025) 120 final",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025JC0120",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Companion-context item, NOT a ProtectEU deliverable. Joint White Paper (Commission + High Representative). CELEX 52025JC0120. Cover date Brussels 19.3.2025. Part of the ReArm Europe Plan / Readiness 2030 framing. Press hook IP/25/793 (19.3.2025); Q&A QANDA/25/794."
+    },
+    {
+      "id": "join-2025-791",
+      "title": "European Democracy Shield: Empowering Strong and Resilient Democracies",
+      "issuer": "European Commission and High Representative of the Union for Foreign Affairs and Security Policy",
+      "type": "com-document",
+      "ref_number": "JOIN(2025) 791 final",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025JC0791",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Companion-context item, NOT a ProtectEU deliverable. Joint Communication (Commission + High Representative). CELEX 52025JC0791. Cover date Brussels 12.11.2025. ProtectEU (Apr 2025) announced this in future tense ('the Commission will also propose'); delivered Nov 2025. Press hook IP/25/2660 (12.11.2025)."
+    },
+    {
+      "id": "com-2025-148",
+      "title": "Communication on ProtectEU: a European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 148 final",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0148",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Anchor strategy, used here only to corroborate that the three companion items are cited inside ProtectEU as complementary initiatives (not deliverables). Full record owned by the anchor dossier."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "preparedness-union-strategy",
+      "name": "European Preparedness Union Strategy",
+      "short_name": "Preparedness Union Strategy",
+      "ref_type": "com",
+      "ref_number": "JOIN(2025) 130 final",
+      "ref_status": "confirmed",
+      "date": "2025-03-26",
+      "target_year": null,
+      "status": "published",
+      "theme": "companion-context",
+      "summary": "Companion context, not a ProtectEU deliverable. The European Preparedness Union Strategy (JOIN(2025) 130 final, 26 March 2025) is a separate Joint Communication of the Commission and the High Representative; ProtectEU cites it as a complementary all-hazards preparedness strategy.",
+      "related": ["protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The European Preparedness Union Strategy is a Joint Communication of the Commission and the High Representative, reference JOIN(2025) 130 final, dated Brussels 26 March 2025.",
+          "source_id": "join-2025-130",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025JC0130",
+          "source_title": "Joint Communication to the European Parliament, the European Council, the Council, the European Economic and Social Committee and the Committee of the Regions on the European Preparedness Union Strategy",
+          "source_date": "2025-03-26",
+          "quote": null,
+          "locator": "JOIN(2025) 130 final, cover page (Brussels, 26.3.2025); CELEX 52025JC0130",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Title/ref/date confirmed from EUR-Lex CELEX 52025JC0130 by R-09. Cover date 26.3.2025 matches IP/25/856 launch date."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The Preparedness Union Strategy is companion context to ProtectEU, not a ProtectEU deliverable: ProtectEU states it complements the Preparedness Union Strategy.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "This Strategy complements the Preparedness Union Strategy, which sets out an integrated all-hazards approach to preparedness for conflicts, human-induced and natural disasters, and crises.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote from COM(2025) 148 confirming companion relationship. Fact-check should locate exact section in CELEX 52025DC0148."
+          }
+        }
+      ]
+    },
+    {
+      "id": "white-paper-defence-readiness-2030",
+      "name": "Joint White Paper for European Defence Readiness 2030",
+      "short_name": "Defence White Paper (Readiness 2030)",
+      "ref_type": "com",
+      "ref_number": "JOIN(2025) 120 final",
+      "ref_status": "confirmed",
+      "date": "2025-03-19",
+      "target_year": null,
+      "status": "published",
+      "theme": "companion-context",
+      "summary": "Companion context, not a ProtectEU deliverable. The Joint White Paper for European Defence Readiness 2030 (JOIN(2025) 120 final, 19 March 2025) is a separate Commission/High Representative defence-readiness document; ProtectEU cites it as a complementary initiative supporting EU defence capabilities.",
+      "related": ["protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The Joint White Paper for European Defence Readiness 2030 is a Commission and High Representative document, reference JOIN(2025) 120 final, dated Brussels 19 March 2025.",
+          "source_id": "join-2025-120",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025JC0120",
+          "source_title": "JOINT WHITE PAPER for European Defence Readiness 2030",
+          "source_date": "2025-03-19",
+          "quote": null,
+          "locator": "JOIN(2025) 120 final, cover page (Brussels, 19.3.2025); CELEX 52025JC0120",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Title 'JOINT WHITE PAPER for European Defence Readiness 2030', ref and date confirmed from EUR-Lex CELEX 52025JC0120 by R-09."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The White Paper for European Defence Readiness 2030 is companion context to ProtectEU, not a ProtectEU deliverable: ProtectEU cites it as supporting the development and acquisition of defence capabilities.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "the White Paper for European Defence Readiness 2030, which supports the development and acquisition of defence capabilities across the EU to deter foreign adversaries.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote from COM(2025) 148 confirming companion relationship. Fact-check should locate exact section in CELEX 52025DC0148."
+          }
+        }
+      ]
+    },
+    {
+      "id": "european-democracy-shield",
+      "name": "European Democracy Shield",
+      "short_name": "European Democracy Shield",
+      "ref_type": "com",
+      "ref_number": "JOIN(2025) 791 final",
+      "ref_status": "confirmed",
+      "date": "2025-11-12",
+      "target_year": null,
+      "status": "published",
+      "theme": "companion-context",
+      "summary": "Companion context, not a ProtectEU deliverable. The European Democracy Shield (JOIN(2025) 791 final, 12 November 2025) is a separate Commission/High Representative initiative on democratic resilience; ProtectEU (April 2025) announced the Commission would propose it, and it was delivered in November 2025.",
+      "related": ["protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The European Democracy Shield: Empowering Strong and Resilient Democracies is a Commission and High Representative Joint Communication, reference JOIN(2025) 791 final, dated Brussels 12 November 2025.",
+          "source_id": "join-2025-791",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025JC0791",
+          "source_title": "European Democracy Shield: Empowering Strong and Resilient Democracies",
+          "source_date": "2025-11-12",
+          "quote": null,
+          "locator": "JOIN(2025) 791 final, cover page (Brussels, 12.11.2025); CELEX 52025JC0791",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Title/ref/date confirmed from EUR-Lex CELEX 52025JC0791 by R-09."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The European Democracy Shield is companion context to ProtectEU, not a ProtectEU deliverable: ProtectEU (April 2025) announced the Commission would propose a European Democracy Shield, which was subsequently published in November 2025.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "The Commission will also propose a European Democracy Shield to strengthen democratic resilience in the EU.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote from COM(2025) 148 (future tense announcement). Delivered as JOIN(2025) 791 on 12.11.2025. Fact-check should locate exact section in CELEX 52025DC0148."
+          }
+        }
+      ]
+    }
+  ]
+}

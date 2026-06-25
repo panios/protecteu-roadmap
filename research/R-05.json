@@ -1,0 +1,266 @@
+{
+  "sources": [
+    {
+      "id": "com-2025-743",
+      "title": "Communication from the Commission to the European Parliament and the Council on the EU Drugs Strategy",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 743 final",
+      "date": "2025-12-04",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0743",
+      "archive_url": "http://web.archive.org/web/20260217093600/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0743",
+      "is_primary": true,
+      "note": "EU Drugs Strategy. Cover page verbatim: 'Brussels, 4.12.2025 / COM(2025) 743 final / ... on the EU Drugs Strategy'. The formal CELEX title does NOT contain a '2026-2030' year range; that label appears only on EUDA's catalogue filename. Document text says it is 'based on five pillars'. EUDA-hosted PDF mirror (euda.europa.eu/system/files/.../...eu-drugs-strategy-2026-30.pdf) is Cloudflare-blocked; EUR-Lex is the canonical primary source."
+    },
+    {
+      "id": "com-2025-744",
+      "title": "Communication from the Commission to the European Parliament and the Council on the EU Action Plan against drug trafficking",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 744 final",
+      "date": "2025-12-04",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0744",
+      "archive_url": "http://web.archive.org/web/20260210145908/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52025DC0744",
+      "is_primary": true,
+      "note": "EU Action Plan against drug trafficking. Cover page verbatim: 'Brussels, 4.12.2025 / COM(2025) 744 final / ... on the EU Action Plan against drug trafficking'. Formal title has no year range; body states it covers actions 'from 2026 to 2030'. Body enumerates Action 1 through Action 19 and 'six priority areas'. EUDA filename labels it '2026-on'."
+    },
+    {
+      "id": "com-2025-747",
+      "title": "Proposal for a Regulation of the European Parliament and of the Council on monitoring and controlling drug precursors and repealing Regulations (EC) No 273/2004 and (EC) No 111/2005",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 747 final",
+      "date": "2025-12-03",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0747",
+      "archive_url": "http://web.archive.org/web/20260419174647/https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025PC0747",
+      "is_primary": true,
+      "note": "Drug precursors proposal. Title confirmed from EUR-Lex bibliographic notice (CELEX 52025PC0747). Cover date is 3.12.2025 (one day before the 4 Dec package presentation) per EUDA filename and presented as part of the 4 Dec package. Full-text EUR-Lex page exceeded fetch size limit (not extracted verbatim); title and existence confirmed. Repeals Reg (EC) 273/2004 and 111/2005."
+    },
+    {
+      "id": "ip-25-2923",
+      "title": "Commission presents new EU Drugs Strategy and Action Plan against drug trafficking to protect citizens and disrupt criminal networks",
+      "issuer": "European Commission",
+      "type": "press-release",
+      "ref_number": "IP/25/2923",
+      "date": "2025-12-04",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2923",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_2923/IP_25_2923_EN.pdf",
+      "is_primary": true,
+      "note": "Detail page is a JS app. All verbatim text taken from the print/API PDF (archive_url). States '19 key operational actions across six priority areas' (lead) and '19 priority actions' (Background); strategy '5 key areas'; precursors proposal points; Commissioner quotes (Virkkunen, Brunner, Sefcovic)."
+    },
+    {
+      "id": "qanda-25-2924",
+      "title": "Questions and answers on the EU Drugs Strategy and Action Plan",
+      "issuer": "European Commission",
+      "type": "qanda",
+      "ref_number": "QANDA/25/2924",
+      "date": "2025-12-04",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_25_2924",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_25_2924/QANDA_25_2924_EN.pdf",
+      "is_primary": true,
+      "note": "Detail page is a JS app; verbatim text from print/API PDF (archive_url). Corroborates '19 priority actions'. Contains context figures: 419 tonnes cocaine seized 2023; 500 drug labs broken up/year; 2.7 million young adults last-year cocaine use; 58 kg toxic waste per kg MDMA."
+    },
+    {
+      "id": "fs-25-2925",
+      "title": "Factsheet: EU Drugs Strategy and Action Plan Against Drug Trafficking",
+      "issuer": "European Commission",
+      "type": "factsheet",
+      "ref_number": "FS/25/2925",
+      "date": "2025-12-04",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_25_2925",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/attachment/881988/Factsheet%20-%20EU%20Drugs%20Strategy%20and%20%20Action%20Plan%20Against%20Drug%20Trafficking.pdf",
+      "is_primary": true,
+      "note": "Detail page is a JS app; verbatim text from the presscorner attachment PDF (archive_url). Banner '#ProtectEU / 4 December 2025'. Figures: '419 tonnes of cocaine seized in 2023', '500 synthetic drug labs dismantled every year', 'Over 50% of the most threatening criminal networks are involved in drug trafficking'. Title banner does NOT carry a 2026-2030 year range."
+    },
+    {
+      "id": "dghome-news-drugs-2025-12-04",
+      "title": "Commission presents new EU Drugs Strategy and Action Plan against drug trafficking",
+      "issuer": "European Commission",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-12-04",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-presents-new-eu-drugs-strategy-and-action-plan-against-drug-trafficking-2025-12-04_en",
+      "archive_url": "http://web.archive.org/web/20251231153748/https://home-affairs.ec.europa.eu/news/commission-presents-new-eu-drugs-strategy-and-action-plan-against-drug-trafficking-2025-12-04_en",
+      "is_primary": true,
+      "note": "DG Home news mirror of the 4 Dec 2025 package. Used for structural corroboration (5 focus areas, six priority areas, precursors proposal). Does not display COM numbers or the operational-action count; rely on EUR-Lex and the presscorner print PDFs for those."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "eu-drugs-strategy-2025",
+      "name": "Communication on the EU Drugs Strategy",
+      "short_name": "EU Drugs Strategy",
+      "ref_type": "com",
+      "ref_number": "COM(2025) 743 final",
+      "ref_status": "confirmed",
+      "date": "2025-12-04",
+      "target_year": null,
+      "status": "published",
+      "theme": "organised-crime-drugs-firearms",
+      "summary": "On 4 December 2025 the Commission presented a new EU Drugs Strategy (COM(2025) 743 final), a key ProtectEU deliverable, taking a whole-of-society approach built on five pillars.",
+      "related": ["eu-action-plan-drug-trafficking-2025", "drug-precursors-regulation-2025", "protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 4 December 2025 the Commission presented a new EU Drugs Strategy, set out in a Communication to the European Parliament and the Council (COM(2025) 743 final).",
+          "source_id": "com-2025-743",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0743",
+          "source_title": "Communication from the Commission to the European Parliament and the Council on the EU Drugs Strategy",
+          "source_date": "2025-12-04",
+          "quote": null,
+          "locator": "COM(2025) 743 final, cover page (Brussels, 4.12.2025; 'COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL on the EU Drugs Strategy')",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Cover page extracted verbatim from EUR-Lex PDF (CELEX 52025DC0743) with pdftotext."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The EU Drugs Strategy is announced as a key deliverable under the European Internal Security Strategy, ProtectEU.",
+          "source_id": "ip-25-2923",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2923",
+          "source_title": "Commission presents new EU Drugs Strategy and Action Plan against drug trafficking to protect citizens and disrupt criminal networks",
+          "source_date": "2025-12-04",
+          "quote": "Announced by President von der Leyen in the political guidelines and a key deliverable under the European Internal Security Strategy, ProtectEU",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim from IP/25/2923 print PDF (archive_url)."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "The EU Drugs Strategy is based on five pillars (a whole-of-society, multi-dimensional approach covering preparedness, public health, security, harm reduction and partnerships).",
+          "source_id": "com-2025-743",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0743",
+          "source_title": "Communication from the Commission to the European Parliament and the Council on the EU Drugs Strategy",
+          "source_date": "2025-12-04",
+          "quote": "It is based on five pillars aiming to:",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim from COM(2025) 743 body. NB: press release IP/25/2923 calls these '5 key areas'; same five, different noun. The five area labels can be sourced from IP/25/2923 if a per-pillar claim is needed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eu-action-plan-drug-trafficking-2025",
+      "name": "Communication on the EU Action Plan against drug trafficking",
+      "short_name": "Action Plan vs drug trafficking",
+      "ref_type": "com",
+      "ref_number": "COM(2025) 744 final",
+      "ref_status": "confirmed",
+      "date": "2025-12-04",
+      "target_year": null,
+      "status": "published",
+      "theme": "organised-crime-drugs-firearms",
+      "summary": "On 4 December 2025 the Commission presented the EU Action Plan against drug trafficking (COM(2025) 744 final), complementing the EU Drugs Strategy, with 19 operational actions across six priority areas covering the period 2026 to 2030.",
+      "related": ["eu-drugs-strategy-2025", "drug-precursors-regulation-2025", "protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 4 December 2025 the Commission presented the EU Action Plan against drug trafficking, set out in a Communication to the European Parliament and the Council (COM(2025) 744 final).",
+          "source_id": "com-2025-744",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0744",
+          "source_title": "Communication from the Commission to the European Parliament and the Council on the EU Action Plan against drug trafficking",
+          "source_date": "2025-12-04",
+          "quote": null,
+          "locator": "COM(2025) 744 final, cover page (Brussels, 4.12.2025; 'COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL on the EU Action Plan against drug trafficking')",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Cover page extracted verbatim from EUR-Lex PDF (CELEX 52025DC0744)."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The Action Plan complements the EU Drugs Strategy with 19 operational actions across six priority areas.",
+          "source_id": "ip-25-2923",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2923",
+          "source_title": "Commission presents new EU Drugs Strategy and Action Plan against drug trafficking to protect citizens and disrupt criminal networks",
+          "source_date": "2025-12-04",
+          "quote": "The EU Action Plan against drug trafficking complements the EU Drugs Strategy, with 19 key operational actions across six priority areas",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim from IP/25/2923 print PDF. Corroborated by QANDA/25/2924 ('19 priority actions') and by COM(2025) 744 body, which enumerates Action 1 through Action 19 and 'six priority areas'. Wording of '19' varies across docs (key operational / priority / targeted / operational) but the figure 19 and 'six priority areas' are stable."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "The Action Plan outlines the key actions necessary at EU level from 2026 to 2030.",
+          "source_id": "com-2025-744",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0744",
+          "source_title": "Communication from the Commission to the European Parliament and the Council on the EU Action Plan against drug trafficking",
+          "source_date": "2025-12-04",
+          "quote": "This document outlines the key actions necessary at the EU level from 2026 to 2030 to fight drug trafficking and the criminal networks involved.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim from COM(2025) 744 body. This 2026-2030 period statement is for the ACTION PLAN; do not transfer it to the Strategy without separate sourcing (the Strategy text does not state its own 2026-2030 end-year)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "drug-precursors-regulation-2025",
+      "name": "Proposal for a Regulation on monitoring and controlling drug precursors",
+      "short_name": "Drug precursors Regulation",
+      "ref_type": "com",
+      "ref_number": "COM(2025) 747 final",
+      "ref_status": "confirmed",
+      "date": "2025-12-03",
+      "target_year": null,
+      "status": "tabled",
+      "theme": "organised-crime-drugs-firearms",
+      "summary": "Alongside the Drugs Strategy and Action Plan, the Commission tabled a proposal for a Regulation on monitoring and controlling drug precursors (COM(2025) 747 final), repealing Regulations (EC) No 273/2004 and (EC) No 111/2005.",
+      "related": ["eu-drugs-strategy-2025", "eu-action-plan-drug-trafficking-2025"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The Commission proposed a Regulation on monitoring and controlling drug precursors, repealing Regulations (EC) No 273/2004 and (EC) No 111/2005 (COM(2025) 747 final).",
+          "source_id": "com-2025-747",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0747",
+          "source_title": "Proposal for a Regulation of the European Parliament and of the Council on monitoring and controlling drug precursors and repealing Regulations (EC) No 273/2004 and (EC) No 111/2005",
+          "source_date": "2025-12-03",
+          "quote": null,
+          "locator": "EUR-Lex bibliographic notice, CELEX 52025PC0747 (title)",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Title and COM number confirmed from EUR-Lex CELEX 52025PC0747. Cover date 3.12.2025 (per EUDA filename), presented as part of the 4 Dec package. Full text not extracted verbatim (EUR-Lex page exceeded fetch size limit); a checker should open the PDF to confirm the body before any per-measure claim renders."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The precursors proposal introduces new measures including real-time reporting of significant seizures, an urgency procedure for faster control of substances, and a ban on designer precursors.",
+          "source_id": "ip-25-2923",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2923",
+          "source_title": "Commission presents new EU Drugs Strategy and Action Plan against drug trafficking to protect citizens and disrupt criminal networks",
+          "source_date": "2025-12-04",
+          "quote": "real-time reporting of significant seizures of drug precursors, an urgency procedure for faster controlling of substances, as well as a ban on designer precursors",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim from IP/25/2923 print PDF. The further detail 'categories reduced from 4 to 3' is a LEAD from a non-primary mirror and is NOT encoded here; confirm against COM(2025) 747 before use."
+          }
+        }
+      ]
+    }
+  ]
+}

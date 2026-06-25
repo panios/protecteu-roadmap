@@ -1,0 +1,57 @@
+[
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "data-retention",
+    "milestone_id": "dr-launch",
+    "label": "Impact-assessment process launched",
+    "claimed": "2025-05",
+    "source_id": "dghome-data-retention-page",
+    "verdict": "correct",
+    "correct_date": "2025-05",
+    "note": "Cited claim data-retention-impact-assessment/c1. DG Home data-retention policy page (primary, server-rendered) states verbatim: 'In May 2025, the Commission launched the process to prepare an Impact Assessment on Retention of data by service providers for criminal proceedings.' Independently corroborated by the Commission Better Regulation API for initiative 14680 (CFE/IA consultation opened 2025-05-21). Milestone month 5 (May) matches the stated month. Date supported."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "data-retention",
+    "milestone_id": "dr-ia",
+    "label": "Impact assessment due (Q1 2026)",
+    "claimed": "2026-03",
+    "source_id": "hys-14680",
+    "verdict": "correct",
+    "correct_date": "2026-Q1",
+    "note": "Cited claim data-retention-impact-assessment/c2. Confirmed from the Commission's own Better Regulation API (brpapi/groupInitiatives/14680), NOT trade press: foreseenActType SWD, plannedPeriod 'Q-2026-1' (plannedStartDate 2026-01-01, plannedEndDate 2026-03-31) = Commission adoption planned Q1 2026. Milestone label 'Q1 2026' matches the source quarter exactly; placement month 3 (March) is the last month of Q1 2026, a defensible within-quarter placement. Source date precision is quarter-level (Q1 2026); the milestone honestly reflects that. Adversarial note: the source plans an impact-assessment SWD, not a legislative proposal, and the planned quarter may still shift — but as cited the Q1-2026 date is supported."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "lawful-interception",
+    "milestone_id": "li-eio-tabled",
+    "label": "EIO revision tabled (recast Directive)",
+    "claimed": "2026-06",
+    "source_id": "com-2026-313",
+    "verdict": "correct",
+    "correct_date": "2026-06",
+    "note": "Cited claim europol-eurojust-package-2026/c5. The EIO recast Directive is COM(2026) 313 final; its cover page reads 'Brussels, 23.6.2026 / COM(2026) 313 final / 2026/0172 (COD)' (verified from the proposal PDF; OEIL procedure 2026_172 live, HTTP 200). The Europol/Eurojust package containing it was presented 24 June 2026 (IP/26/1420, 'Brussels, 24 June 2026'). Both the document cover date and the presentation date fall in June 2026, matching milestone year 2026 / month 6. Date supported."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "lawful-interception",
+    "milestone_id": "li-eio-2027",
+    "label": "EIO strengthening foreseen (by 2027)",
+    "claimed": "2027-06",
+    "source_id": "com-2025-349",
+    "verdict": "correct",
+    "correct_date": "2027",
+    "note": "Cited claim lawful-access-roadmap/c5. CONFIRMED: the lawful-access roadmap COM(2025) 349 (CELEX 52025DC0349, chapter II key actions) states verbatim '...including assessing the need to further strengthen the European Investigation Order (by 2027);'. The roadmap DOES say the EIO is to be assessed for strengthening by 2027. Milestone year 2027 matches the source. Source precision is year-level ('by 2027', no month); milestone month 6 (June 2027) is an editorial mid-year placement not asserted by the source, but the year — the only date the source states — is correct and the label faithfully renders 'by 2027'. Date supported at the precision the source provides."
+  },
+  {
+    "roadmap_file": "data/access-roadmap.json",
+    "track": "digital-forensics",
+    "milestone_id": "df-coe",
+    "label": "Europol forensics centre of excellence — gap & needs analysis (from 2026)",
+    "claimed": "2026-06",
+    "source_id": "dghome-news-roadmap-2025-06-24",
+    "verdict": "correct",
+    "correct_date": "2026",
+    "note": "Cited claim lawful-access-roadmap/c9. Source is the DG Home news mirror of COM(2025) 349 (primary), Digital forensics section, verbatim: 'Europol is invited to develop into a centre of excellence for operational expertise in the field of digital forensics and step up coordination with national authorities and private parties (from 2026).' Milestone year 2026 matches the source 'from 2026'. Source precision is year-level (no month); milestone month 6 (June 2026) is an editorial placement not asserted by the source, but the year is correct and the label faithfully renders 'from 2026'. Date supported at the precision the source provides."
+  }
+]

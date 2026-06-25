@@ -1,0 +1,764 @@
+/* ProtectEU Roadmap Explainer — stylesheet.
+ *
+ * Design intent: clean, calm, policymaker-appropriate. Minimal palette, strong
+ * typographic hierarchy, generous whitespace. System fonts only (no remote fonts).
+ * Status colours are the only saturated hues; everything else is near-neutral.
+ * All status/theme/badge colours are checked for >= 4.5:1 text contrast (WCAG AA).
+ */
+
+/* ============================================================ Design tokens */
+:root {
+  /* Neutrals */
+  --ink: #1a1f2b;          /* body text on white: ~14:1 */
+  --ink-soft: #4a5160;     /* secondary text: ~7:1 */
+  --ink-faint: #6b7280;    /* muted captions: ~4.8:1 */
+  --line: #d9dde5;
+  --line-soft: #e9ecf1;
+  --bg: #ffffff;
+  --bg-tint: #f6f7f9;
+  --bg-tint-2: #eef1f5;
+
+  /* Brand accent — deep institutional blue */
+  --accent: #1b3a73;
+  --accent-ink: #14305f;
+  --focus: #1d6fe0;
+  --on-accent: #ffffff;   /* text on an --accent fill */
+
+  /* Status palette. Each pairs a light fill with a dark text/ink so badge text
+     stays >= 4.5:1 and the timeline dot reads clearly. */
+  --st-announced: #5b6472;        /* slate — forward-looking, not delivered */
+  --st-announced-bg: #eceef2;
+  --st-in-preparation: #8a5a00;   /* amber/brown */
+  --st-in-preparation-bg: #fbeccd;
+  --st-tabled: #1b4f9c;           /* blue */
+  --st-tabled-bg: #dce8fa;
+  --st-published: #0a6b6b;        /* teal */
+  --st-published-bg: #d2eeee;
+  --st-adopted: #1d6b3a;          /* green */
+  --st-adopted-bg: #d6efdf;
+  --st-withdrawn: #8a2230;        /* maroon */
+  --st-withdrawn-bg: #f6dcdf;
+
+  --radius: 8px;
+  --radius-sm: 5px;
+  --shadow: 0 1px 2px rgba(20, 30, 50, 0.06), 0 2px 8px rgba(20, 30, 50, 0.05);
+  --maxw: 60rem;
+  --maxw-wide: 72rem;
+
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, "Noto Sans", sans-serif;
+}
+
+/* ================================================================ Reset/base */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3 { line-height: 1.25; color: var(--ink); font-weight: 650; }
+h1 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.2rem); margin: 0 0 0.5rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+p { margin: 0 0 1rem; }
+
+a { color: var(--accent); }
+a:hover { color: var(--accent-ink); }
+
+/* Visible, high-contrast focus ring for keyboard users everywhere. */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.muted { color: var(--ink-faint); }
+
+/* Skip link for keyboard / screen-reader users. */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 0.6rem 1rem;
+  z-index: 100;
+  border-radius: 0 0 var(--radius) 0;
+}
+.skip-link:focus { left: 0; color: var(--on-accent); }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* ================================================================== Layout */
+.container { max-width: var(--maxw); margin: 0 auto; padding: 0 1.25rem; }
+.container-wide { max-width: var(--maxw-wide); margin: 0 auto; padding: 0 1.25rem; }
+
+main { padding: 1.5rem 0 4rem; }
+
+.page-intro { max-width: 46rem; }
+.page-intro p { color: var(--ink-soft); font-size: 1.05rem; }
+
+/* ============================================================ Site header/nav */
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.site-header > div {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+}
+.brand {
+  font-weight: 700;
+  color: var(--accent-ink);
+  text-decoration: none;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.brand:hover { color: var(--accent); }
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+.nav-list a {
+  display: block;
+  padding: 0.4rem 0.7rem;
+  text-decoration: none;
+  color: var(--ink-soft);
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+}
+.nav-list a:hover { background: var(--bg-tint); color: var(--ink); }
+.nav-list a.is-active {
+  color: var(--accent-ink);
+  background: var(--bg-tint-2);
+  font-weight: 650;
+}
+.dev-flag {
+  margin-left: auto;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #8a2230;
+  background: #f6dcdf;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+}
+
+/* ================================================================== Badges */
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.badge.status-announced       { color: var(--st-announced);       background: var(--st-announced-bg); }
+.badge.status-in-preparation  { color: var(--st-in-preparation);  background: var(--st-in-preparation-bg); }
+.badge.status-tabled          { color: var(--st-tabled);          background: var(--st-tabled-bg); }
+.badge.status-published       { color: var(--st-published);       background: var(--st-published-bg); }
+.badge.status-adopted         { color: var(--st-adopted);         background: var(--st-adopted-bg); }
+.badge.status-withdrawn       { color: var(--st-withdrawn);       background: var(--st-withdrawn-bg); }
+
+.badge.src-primary   { color: var(--st-adopted);  background: var(--st-adopted-bg); }
+.badge.src-secondary { color: var(--ink-soft);    background: var(--bg-tint-2); }
+
+.theme-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  background: var(--bg-tint);
+  border: 1px solid var(--line-soft);
+  padding: 0.12rem 0.5rem;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+/* External (primary-source) links. The label may wrap; keep the ↗ glyph attached. */
+.ext-link .ext { white-space: nowrap; }
+
+/* ============================================================== Home / hero */
+.hero { padding: 1rem 0 0.5rem; }
+.hero h1 { max-width: 22ch; margin-bottom: 0.2rem; }
+.hero-kicker {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.lede {
+  font-size: 1.12rem;
+  color: var(--ink-soft);
+  max-width: 50rem;
+}
+.hero-source {
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  max-width: 50rem;
+}
+
+/* Honest, data-driven note about how much of the roadmap is fact-checked yet.
+   Calm, informational — not an alarm. */
+.coverage-note {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  background: var(--bg-tint);
+  border: 1px solid var(--line-soft);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.9rem;
+  margin: 1rem 0 0;
+  max-width: 50rem;
+}
+.coverage-note[hidden] { display: none; }
+
+/* ============================================================ Filters/chips */
+.filters {
+  margin: 1.5rem 0 0.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+.filter-group { margin-bottom: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: baseline; }
+.filter-group:last-child { margin-bottom: 0; }
+.filter-label {
+  font-size: 0.78rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-faint);
+  margin-right: 0.4rem;
+  min-width: 4.5rem;
+}
+.chip {
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink-soft);
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+}
+.chip:hover { border-color: var(--ink-faint); color: var(--ink); }
+.chip.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.chip-status.is-active { background: var(--accent); border-color: var(--accent); }
+
+.result-count {
+  font-size: 0.85rem;
+  color: var(--ink-faint);
+  margin: 1rem 0;
+}
+
+.back-nav { font-size: 0.9rem; margin: 0.25rem 0 1.25rem; }
+.back-nav a { text-decoration: none; }
+.back-nav a:hover { text-decoration: underline; }
+
+/* ================================================================ Timeline */
+/* Horizontal swimlane timeline. Time runs left→right; one lane per theme with a
+ * sticky label column; pills placed by date and coloured by status; a "now" line. */
+.swim-hint {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  margin: 0.25rem 0 0.6rem;
+  max-width: 46rem;
+}
+.swim {
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  -webkit-overflow-scrolling: touch;
+}
+.swim:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.swim-track { position: relative; min-width: 100%; }
+
+/* Year axis header — sticks to the top while scrolling vertically within the box. */
+.swim-axis {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.swim-gutter {
+  flex: 0 0 var(--lane-w);
+  position: sticky;
+  left: 0;
+  z-index: 5;
+  background: var(--bg);
+  border-right: 1px solid var(--line);
+}
+.swim-axis-track { position: relative; height: 30px; flex: 0 0 auto; }
+.swim-year {
+  position: absolute;
+  top: 7px;
+  transform: translateX(-50%);
+  font-size: 0.8rem;
+  font-weight: 650;
+  color: var(--ink-faint);
+}
+.swim-now-label {
+  position: absolute;
+  top: 7px;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--st-withdrawn);
+}
+
+.swim-lanes { position: relative; }
+.swim-lane { display: flex; border-top: 1px solid var(--line-soft); }
+.swim-lane-label {
+  flex: 0 0 var(--lane-w);
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  background: var(--bg-tint);
+  border-right: 1px solid var(--line);
+  padding: 0.5rem 0.65rem;
+  display: flex;
+  align-items: center;
+  font-size: 0.82rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+.swim-lane-track {
+  position: relative;
+  flex: 0 0 auto;
+  /* faint vertical gridline at each year boundary */
+  background-image: repeating-linear-gradient(
+    90deg, var(--line-soft) 0, var(--line-soft) 1px,
+    transparent 1px, transparent var(--year-w)
+  );
+}
+
+/* The "now" line, drawn across all lanes. Sticky labels (z3) cover it on the left. */
+.swim-now {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--st-withdrawn);
+  opacity: 0.5;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* A pill = one initiative, positioned absolutely by date within its lane track. */
+.swim-pill {
+  position: absolute;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.6rem;
+  border: 1.5px solid;
+  border-radius: 999px;
+  background: var(--bg);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  transition: box-shadow 0.12s ease, transform 0.08s ease;
+}
+.swim-pill:hover { box-shadow: var(--shadow); transform: translateY(-1px); z-index: 6; }
+.swim-pill:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; z-index: 6; }
+
+/* Status drives the pill colour (matching the legend + badges elsewhere). */
+.swim-pill.status-announced       { color: var(--st-announced);      background: var(--st-announced-bg);      border-color: var(--st-announced);      border-style: dashed; }
+.swim-pill.status-in-preparation  { color: var(--st-in-preparation); background: var(--st-in-preparation-bg); border-color: var(--st-in-preparation); }
+.swim-pill.status-tabled          { color: var(--st-tabled);         background: var(--st-tabled-bg);         border-color: var(--st-tabled); }
+.swim-pill.status-published       { color: var(--st-published);      background: var(--st-published-bg);      border-color: var(--st-published); }
+.swim-pill.status-adopted         { color: var(--st-adopted);        background: var(--st-adopted-bg);        border-color: var(--st-adopted); }
+.swim-pill.status-withdrawn       { color: var(--st-withdrawn);      background: var(--st-withdrawn-bg);      border-color: var(--st-withdrawn); }
+
+.swim-undated {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  margin: 0.7rem 0 0;
+}
+.swim-undated a { color: var(--accent); }
+
+/* ============================================================== Cards index */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  margin: 1.25rem 0;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+.control { display: flex; flex-direction: column; gap: 0.3rem; }
+.control label {
+  font-size: 0.78rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-faint);
+}
+.control select {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--ink);
+  min-width: 14rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+.card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem 1rem 1rem;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+.card:hover { border-color: var(--ink-faint); box-shadow: var(--shadow); }
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.5rem; }
+.card-date { font-size: 0.78rem; color: var(--ink-faint); text-align: right; }
+.card-link { text-decoration: none; color: var(--ink); flex: 1; }
+.card-title { font-size: 1.05rem; margin: 0 0 0.6rem; font-weight: 620; }
+.card-link:hover .card-title { color: var(--accent); }
+.card-foot { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: space-between; margin-top: auto; }
+.card-ref { font-size: 0.78rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.card-ref.is-unverified { color: var(--ink-faint); font-style: italic; }
+.card.is-pending { background: var(--bg-tint); }
+.card-pending {
+  font-size: 0.76rem;
+  color: var(--ink-faint);
+  margin: 0.6rem 0 0;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--line);
+}
+
+/* ========================================================== Initiative page */
+.initiative-header { margin-bottom: 1.5rem; }
+.initiative-eyebrow { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem; align-items: center; }
+.initiative-title { max-width: 32ch; }
+.initiative-meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.2rem 1rem;
+  margin: 1rem 0 0;
+  font-size: 0.95rem;
+}
+.initiative-meta dt { color: var(--ink-faint); font-weight: 600; }
+.initiative-meta dd { margin: 0; color: var(--ink); }
+.announced-flag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--st-announced);
+}
+
+.stub-note {
+  background: var(--bg-tint);
+  border: 1px solid var(--line-soft);
+  border-left: 4px solid var(--st-announced);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.1rem;
+  color: var(--ink-soft);
+  max-width: 46rem;
+}
+
+.claims { margin-top: 1rem; }
+.claim-list { list-style: none; margin: 0; padding: 0; counter-reset: claim; }
+.claim {
+  border-left: 3px solid var(--st-adopted);
+  padding: 0.4rem 0 0.6rem 1.1rem;
+  margin: 0 0 1.4rem;
+  max-width: 50rem;
+}
+/* The verified marker — provenance is the product, so make it explicit per claim. */
+.claim-verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--st-adopted);
+  margin: 0 0 0.3rem;
+}
+.claim-verified-mark { font-weight: 700; }
+.claim-text { font-size: 1.05rem; color: var(--ink); margin-bottom: 0.4rem; }
+.claim-cite { font-size: 0.88rem; color: var(--ink-soft); margin: 0; }
+.claim-cite-label { color: var(--ink-faint); }
+.claim-cite-link { font-weight: 600; }
+.claim-cite-meta { color: var(--ink-faint); }
+.ext { font-size: 0.85em; }
+.claim-evidence { margin-top: 0.5rem; }
+.claim-evidence summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--accent);
+  width: max-content;
+}
+.claim-evidence summary:hover { color: var(--accent-ink); }
+.claim-quote {
+  margin: 0.5rem 0 0;
+  padding: 0.5rem 0.9rem;
+  border-left: 3px solid var(--accent);
+  background: var(--bg-tint);
+  color: var(--ink);
+  font-style: italic;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+.claim-locator {
+  margin: 0.5rem 0 0;
+  font-size: 0.88rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color: var(--ink-soft);
+  background: var(--bg-tint);
+  padding: 0.4rem 0.7rem;
+  border-radius: var(--radius-sm);
+}
+
+.primary-docs, .related { margin-top: 2rem; }
+.doc-list, .related-list { padding-left: 1.2rem; margin: 0.5rem 0; }
+.doc-list li, .related-list li { margin: 0.3rem 0; }
+.doc-note { font-size: 0.88rem; color: var(--ink-faint); margin-top: 0.5rem; }
+
+/* ============================================================== Sources page */
+.source {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  margin: 0 0 1rem;
+  background: var(--bg);
+}
+.source-head { display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.4rem; }
+.source-type { font-size: 0.82rem; color: var(--ink-faint); }
+.source-title { font-size: 1.1rem; margin: 0 0 0.5rem; }
+.source-meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.15rem 1rem;
+  font-size: 0.9rem;
+  margin: 0 0 0.6rem;
+}
+.source-meta dt { color: var(--ink-faint); font-weight: 600; }
+.source-meta dd { margin: 0; }
+.source-links { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0; }
+.source-link { font-size: 0.9rem; }
+.source-note { font-size: 0.85rem; color: var(--ink-faint); margin: 0.6rem 0 0; font-style: italic; }
+
+/* ============================================================== Prose pages */
+.prose { max-width: 46rem; }
+.prose h2 { border-bottom: 1px solid var(--line-soft); padding-bottom: 0.35rem; }
+.prose ul, .prose ol { padding-left: 1.3rem; }
+.prose li { margin: 0.35rem 0; }
+.prose .callout {
+  background: var(--bg-tint);
+  border: 1px solid var(--line-soft);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.1rem;
+  margin: 1.25rem 0;
+}
+.prose .callout.warn { border-left-color: var(--st-withdrawn); }
+.disclaimer {
+  background: var(--st-in-preparation-bg);
+  border: 1px solid #e6cd9a;
+  border-radius: var(--radius);
+  padding: 1rem 1.2rem;
+  margin: 1.5rem 0;
+}
+.disclaimer strong { color: var(--st-in-preparation); }
+
+/* =============================================================== Legend/key */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 1rem 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+.legend-item { display: inline-flex; align-items: center; gap: 0.4rem; }
+.legend-swatch { width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--bg); box-shadow: 0 0 0 1px var(--line); }
+.legend-swatch.status-announced       { background: var(--st-announced); }
+.legend-swatch.status-in-preparation  { background: var(--st-in-preparation); }
+.legend-swatch.status-tabled          { background: var(--st-tabled); }
+.legend-swatch.status-published       { background: var(--st-published); }
+.legend-swatch.status-adopted         { background: var(--st-adopted); }
+.legend-swatch.status-withdrawn       { background: var(--st-withdrawn); }
+
+/* ================================================================== Errors */
+.load-error {
+  background: var(--st-withdrawn-bg);
+  border: 1px solid #e0b3ba;
+  border-radius: var(--radius);
+  padding: 1rem 1.2rem;
+  margin: 1rem 0;
+  color: var(--ink);
+}
+.empty { color: var(--ink-faint); padding: 2rem 0; text-align: center; }
+
+/* ================================================================== Footer */
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--bg-tint);
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+}
+.site-footer a { color: var(--accent); }
+.site-footer p { margin: 0.3rem 0; }
+
+/* ============================================================== Responsive */
+@media (max-width: 600px) {
+  .site-header > div { gap: 0.75rem; }
+  .dev-flag { margin-left: 0; }
+  .control select { min-width: 0; width: 100%; }
+  .control { width: 100%; }
+}
+
+/* ================================================================== Print */
+@media print {
+  .site-header, .site-footer, .filters, .controls, .dev-flag,
+  .skip-link, .related, .back-nav { display: none !important; }
+  body { color: #000; font-size: 11pt; }
+  a { color: #000; text-decoration: underline; }
+  /* Print the destination URL after citation links so the page is self-sourcing. */
+  .claim-cite-link::after, .source-link::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    word-break: break-all;
+    color: #333;
+  }
+  .claim-evidence[open] summary { list-style: none; }
+  .claim-evidence summary { display: none; }
+  .claim-evidence::before { content: "Evidence:"; font-weight: 700; font-size: 0.85em; }
+  details { display: block; }
+  details > *:not(summary) { display: block !important; }
+  .claim, .source { break-inside: avoid; }
+  main { padding: 0; }
+}
+
+/* Respect reduced-motion: transitions are subtle but disable them anyway. */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+/* ========================================================= Roadmap selector */
+.roadmap-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0 0;
+}
+.roadmap-tab {
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.4rem 0.95rem;
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.roadmap-tab:hover { color: var(--ink); border-color: var(--ink-faint); }
+.roadmap-tab.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+.roadmap-tab:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* ============================================================ Theme toggle */
+.theme-toggle {
+  margin-left: auto;
+  background: var(--bg-tint);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.32rem 0.75rem;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.theme-toggle:hover { color: var(--ink); border-color: var(--ink-faint); }
+.theme-toggle:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* ================================================================ Dark theme
+   Token-only override; every component reads these vars, so the whole site adapts. */
+html[data-theme="dark"] {
+  --ink: #e7e9ef;
+  --ink-soft: #b6bdcb;
+  --ink-faint: #99a1b2;
+  --line: #2c3340;
+  --line-soft: #20262f;
+  --bg: #13161d;
+  --bg-tint: #1a1e27;
+  --bg-tint-2: #222836;
+  --accent: #82a9ef;
+  --accent-ink: #a9c5ff;
+  --focus: #6aa6ff;
+  --on-accent: #0e1117;
+  --st-announced: #aeb6c6;        --st-announced-bg: #272d39;
+  --st-in-preparation: #e7b561;   --st-in-preparation-bg: #322811;
+  --st-tabled: #8ab6ff;           --st-tabled-bg: #17243b;
+  --st-published: #4fcccc;        --st-published-bg: #0f2f2f;
+  --st-adopted: #6fd095;          --st-adopted-bg: #143120;
+  --st-withdrawn: #f2929f;        --st-withdrawn-bg: #3a1a22;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+html[data-theme="dark"] .disclaimer { border-color: #4a3d1c; }
+html[data-theme="dark"] .load-error { border-color: #5a2f39; }
+html[data-theme="dark"] .dev-flag { color: #f2929f; background: #3a1a22; }
+html[data-theme="dark"] .legend-swatch { border-color: var(--bg); }

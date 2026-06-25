@@ -1,0 +1,145 @@
+[
+  {
+    "initiative_id": "cybersecurity-act-revision",
+    "claim_id": "c1",
+    "source_id": "com-2025-148",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Quote 'review and revise the Cybersecurity Act in 2025' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 (Resilience against hybrid threats / cyber) of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. is_primary=true. Announcement claim (2025 target)."
+    }
+  },
+  {
+    "initiative_id": "cybersecurity-act-revision",
+    "claim_id": "c2",
+    "source_id": "com-2026-11",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed from EUR-Lex CELEX 52026PC0011: title verbatim 'Proposal for a Regulation ... on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2)'; cover header 'Strasbourg, 20.1.2026'; repeals Regulation (EU) 2019/881. is_primary=true. Delivery one year after the strategy's 2025 target."
+    }
+  },
+  {
+    "initiative_id": "cybersecurity-act-revision",
+    "claim_id": "c3",
+    "source_id": "com-2026-13",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed from EUR-Lex CELEX 52026PC0013: title verbatim 'Proposal for a Directive ... amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the Cybersecurity Act'; cover header 'Strasbourg, 20.1.2026'; amends NIS2 (Directive (EU) 2022/2555). DG CNECT mirror and IP/26/105 confirm it is part of the same 20 Jan 2026 cybersecurity package. is_primary=true."
+    }
+  },
+  {
+    "initiative_id": "cybersecurity-act-revision",
+    "claim_id": "c4",
+    "source_id": "ip-26-105",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Title 'Commission strengthens EU cybersecurity resilience and capabilities' confirmed VERBATIM from the official DG CNECT mirror (digital-strategy.ec.europa.eu, published 20 Jan 2026) AND from the presscorner print/API PDF (IP_26_105_EN.pdf), which decoded this pass and showed the same headline. IP/26/105 ref confirmed from presscorner URL path. Both sources is_primary=true; presscorner detail page itself is a JS app and is not used for the quote."
+    }
+  },
+  {
+    "initiative_id": "eu-ports-strategy",
+    "claim_id": "c1",
+    "source_id": "com-2025-148",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Quote 'propose an EU Ports Strategy in 2025' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. (Note: the body narrative uses different wording 'In developing the upcoming EU Ports Strategy ...'; the exact quoted clause is the Key-actions bullet.) is_primary=true. Announcement claim (2025 target)."
+    }
+  },
+  {
+    "initiative_id": "eu-ports-strategy",
+    "claim_id": "c2",
+    "source_id": "com-2026-112",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Confirmed from EUR-Lex CELEX 52026DC0112: title verbatim 'Communication from the Commission ... - EU Ports Strategy'; COM(2026) 112 final; cover header 'Brussels, 4.3.2026'. Document addresses competitiveness, resilience, security and sustainability of ports. is_primary=true. Delivery one year after the strategy's 2025 target."
+    }
+  },
+  {
+    "initiative_id": "eu-ports-strategy",
+    "claim_id": "c3",
+    "source_id": "dg-move-ports-strategy-2026",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Quote 'a comprehensive framework to step up the competitiveness, resilience, security and sustainability of Europe's ports' confirmed VERBATIM in the first paragraph of the DG MOVE news page (transport.ec.europa.eu, 4 Mar 2026): 'The European Commission today adopted the EU Ports Strategy, a comprehensive framework to step up the competitiveness, resilience, security and sustainability of Europe's ports.' is_primary=true."
+    }
+  },
+  {
+    "initiative_id": "cloud-cybersecure-measures",
+    "claim_id": "c1",
+    "source_id": "com-2025-148",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Quote 'develop measures to ensure cybersecure use of Cloud services' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. is_primary=true. Announcement claim; no discrete delivery asserted."
+    }
+  },
+  {
+    "initiative_id": "defence-security-procurement-revision",
+    "claim_id": "c1",
+    "source_id": "com-2025-148",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Quote 'revise EU procurement rules for defence and security in 2026' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. is_primary=true. Announcement claim (2026 target)."
+    }
+  },
+  {
+    "initiative_id": "defence-security-procurement-revision",
+    "claim_id": "c2",
+    "source_id": "dg-defis-defence-procurement-simplification-2025",
+    "verification": {
+      "status": "partially-verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "DG DEFIS news page (defence-industry-space.ec.europa.eu, 25 Nov 2025) CONFIRMS verbatim: 'a call for evidence and public consultation have been launched on the Have your Say portal on 24th of November 2025', closing '16th of February 2026', and names 'The Defence and Sensitive Security Procurement Directive (Directive 2009/81/EC)'. UNCONFIRMABLE DETAIL: the phrase 'impact assessment' does NOT appear anywhere on the cited page (it speaks of assessing 'further potential to strengthen ... the EU defence procurement framework'), so 'to feed the impact assessment' is not supported by this primary source. Verifying rewrite (drop 'impact assessment'): 'On 24 November 2025 the Commission launched a call for evidence and public consultation (open until 16 February 2026) on revising the Defence and Sensitive Security Procurement Directive (Directive 2009/81/EC).' No COM proposal number exists yet; in-preparation. is_primary=true."
+    }
+  },
+  {
+    "initiative_id": "cbrn-preparedness-response-action-plan",
+    "claim_id": "c1",
+    "source_id": "com-2025-148",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Quote 'present a new CBRN Preparedness and Response Action Plan in 2026' confirmed VERBATIM in the 'Key actions' bullet box of Section 4 of COM(2025) 148 final, via EUR-Lex CELEX 52025DC0148 full-text HTML. is_primary=true. Announcement claim (2026 target). No standalone CBRN Action Plan document located as of 2026-06-25; this claim asserts only the announcement, which holds."
+    }
+  },
+  {
+    "initiative_id": "online-fraud-action-plan",
+    "claim_id": "c1",
+    "source_id": "com-2025-148",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Sentence 'These efforts will be formalised in an Action Plan on Online Fraud.' confirmed VERBATIM in COM(2025) 148 final (Section on serious/organised crime, online-fraud subsection), via EUR-Lex CELEX 52025DC0148 full-text HTML. Full surrounding sentence corroborated. is_primary=true. Announcement claim."
+    }
+  },
+  {
+    "initiative_id": "online-fraud-action-plan",
+    "claim_id": "c2",
+    "source_id": "dg-home-brunner-fraud-summit-2026",
+    "verification": {
+      "status": "verified",
+      "checked_by": "FC-8",
+      "checked_date": "2026-06-25",
+      "note": "Quote 'Commissioner Brunner announced that the Commission will present an EU action plan against digital fraud before summer.' confirmed VERBATIM on the DG HOME news page (home-affairs.ec.europa.eu, 16 Mar 2026, 2nd Global Fraud Summit Vienna). The page uses 'digital fraud' (claim text reflects this accurately). Web search (June 2026) found no published COM document for the action plan, consistent with in-preparation status; HYS initiative 16313 corroborates but its page is a JS app and did not render (does not affect this verdict, since the claim's source_id is the Brunner page, not HYS). is_primary=true."
+    }
+  }
+]

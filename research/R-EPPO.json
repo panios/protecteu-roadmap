@@ -1,0 +1,247 @@
+{
+  "sources": [
+    {
+      "id": "com-2025-685",
+      "title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 685 final",
+      "date": "2025-11-14",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+      "archive_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52025PC0685",
+      "is_primary": true,
+      "note": "Procedure 2025/0348(CNS), Article 113 TFEU, special legislative procedure (Council unanimity, EP+EESC consulted). New Articles 49a (EPPO) and 49b (OLAF) inserted into Reg. 904/2010. All verbatim quotes taken from the EUR-Lex PDF (42 pages). NOT YET ADOPTED — application dates are as proposed by the Commission."
+    },
+    {
+      "id": "mex-25-2691",
+      "title": "Daily News 14 / 11 / 2025 — Commission proposes strengthened cooperation to combat tax fraud",
+      "issuer": "European Commission",
+      "type": "memo",
+      "ref_number": "MEX/25/2691",
+      "date": "2025-11-14",
+      "date_precision": "day",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2691",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/mex_25_2691/MEX_25_2691_EN.pdf",
+      "is_primary": true,
+      "note": "Detail page is a JS app; verbatim text taken from the print/API PDF (archive_url). Contains the official one-paragraph announcement of the EPPO/OLAF VAT-data-access proposal."
+    },
+    {
+      "id": "dgtaxud-eppo-olaf-vat-2025-11-12",
+      "title": "European Commission strengthens cooperation of Eurofisc, EPPO and OLAF to combat fraud",
+      "issuer": "European Commission (DG Taxation and Customs Union)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "url": "https://taxation-customs.ec.europa.eu/news/european-commission-strengthens-cooperation-eurofisc-eppo-and-olaf-combat-fraud-2025-11-12_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG TAXUD news item on COM(2025) 685 final. Confirms 'a specific, direct and centralised access to relevant VAT information' for EPPO and OLAF. Page slug dated 2025-11-12; the proposal itself is dated 14.11.2025. Does not name VIES/CESOP/SURVEILLANCE or the application dates — those come from com-2025-685."
+    },
+    {
+      "id": "dgtaxud-council-position-2026-05-05",
+      "title": "Member States move ahead with Commission proposal to reinforce data sharing in fight against cross-border tax fraud",
+      "issuer": "European Commission (DG Taxation and Customs Union)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2026-05-05",
+      "date_precision": "day",
+      "url": "https://taxation-customs.ec.europa.eu/news/member-states-move-ahead-commission-proposal-reinforce-data-sharing-fight-against-cross-border-tax-2026-05-05_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG TAXUD news item confirming the ECOFIN Council agreed its position (general approach) on the reform, 'largely maintaining the objectives and approach of the Commission proposal with some precisions'. CNS file: Council may adjust the proposed application dates before adoption."
+    },
+    {
+      "id": "ep-legtrain-eurofisc-eppo-olaf-vat",
+      "title": "Strengthening cooperation of Eurofisc, EPPO and OLAF to combat VAT fraud (Legislative Train Schedule)",
+      "issuer": "European Parliament (Legislative Train Schedule)",
+      "type": "parliament-doc",
+      "ref_number": "2025/0348(CNS)",
+      "date": "2026-06-01",
+      "date_precision": "month",
+      "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-strengthening-cooperation-of-eurofisc-eppo-and-olaf-to-combat-vat-fraud",
+      "archive_url": null,
+      "is_primary": false,
+      "note": "Official-secondary. Corroborates status ('Tabled'), COM(2025)685, procedure 2025/0348(CNS). NOT to be used as the sole basis for any verified claim."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "eppo-olaf-vat-access-2025",
+      "name": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+      "short_name": "EPPO/OLAF VAT data access",
+      "ref_type": "com",
+      "ref_number": "COM(2025) 685 final",
+      "ref_status": "confirmed",
+      "date": "2025-11-14",
+      "target_year": null,
+      "status": "tabled",
+      "theme": "eu-security-agencies",
+      "summary": "On 14 November 2025 the Commission tabled a proposal (COM(2025) 685 final, 2025/0348(CNS)) to amend Regulation (EU) No 904/2010 giving the EPPO and OLAF direct, centralised access for targeted searches to VAT data exchanged at Union level — through VIES, the SURVEILLANCE system and CESOP — to fight cross-border VAT fraud. It is stated to be consistent with ProtectEU.",
+      "related": ["protecteu-strategy", "lawful-access-roadmap", "europol-eurojust-package-2026"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 14 November 2025 the Commission tabled a Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the EPPO and OLAF to value added tax information at Union level (COM(2025) 685 final, 2025/0348(CNS)).",
+          "source_id": "com-2025-685",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+          "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+          "source_date": "2025-11-14",
+          "quote": "Brussels, 14.11.2025 COM(2025) 685 final 2025/0348 (CNS) Proposal for a COUNCIL REGULATION amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+          "locator": null,
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim from the EUR-Lex CELEX 52025PC0685 PDF cover page. Reference, procedure number and date all confirmed."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The proposal grants the EPPO and OLAF centralised access, for targeted searches, to VAT information through the VAT Information Exchange System (VIES), the SURVEILLANCE system and the CESOP system.",
+          "source_id": "com-2025-685",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+          "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+          "source_date": "2025-11-14",
+          "quote": "The legal provisions in Article 49a and 49b cover the EPPO's and OLAF's access: (a) Through the VAT Information Exchange System (VIES) ... (b) Through the SURVEILLANCE system ... (c) Through the CESOP system to payment information (Article 24b(3)).",
+          "locator": "COM(2025) 685 final, Explanatory Memorandum, Article-by-article section (Articles 49a/49b)",
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim from the Explanatory Memorandum. VIES = Art. 17(1)(a)-(c); SURVEILLANCE = Art. 17(1)(e)-(f); CESOP = Art. 24b(3). VAT One-Stop-Shop and SME-scheme data are NOT granted direct access (obtained via Eurofisc under amended Art. 36)."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "Access is granted as a single-entry-point access for targeted searches only (not random or bulk searches), under the oversight of Eurofisc Liaison officials, with technical details to be set by Commission implementing acts.",
+          "source_id": "com-2025-685",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+          "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+          "source_date": "2025-11-14",
+          "quote": "That centralised access shall be an access through a single-entry point, to all the information concerning an investigation, even if that information concerns several Member States.",
+          "locator": "COM(2025) 685 final, new Article 49a(3) (EPPO) and Article 49b(3) (OLAF); targeted-search limitation in 49a(1)/49b(1)",
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim from new Articles 49a(3)/49b(3). 'Targeted searches' and 'not for random searches' confirmed in the Explanatory Memorandum article-by-article text; oversight by Eurofisc Liaison officials in 49a(2)(c)/49b(2)(c)."
+          }
+        },
+        {
+          "id": "c4",
+          "text": "The proposal is stated to be consistent with ProtectEU, the European Internal Security Strategy (COM(2025) 148 final).",
+          "source_id": "com-2025-685",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+          "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+          "source_date": "2025-11-14",
+          "quote": "This proposal is also consistent with ProtectEU, a European Internal Security Strategy, in so far as it allows better use of both criminal and administrative means, interoperability of IT systems and improved cooperation in the fight against fraud and organised crime.",
+          "locator": "COM(2025) 685 final, Explanatory Memorandum §1 (Consistency with existing policy); footnote 15 cites COM/2025/148 final",
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim. Footnote 15 explicitly references COM/2025/148 final (ProtectEU strategy). Also references the overhaul of Europol's mandate 'as envisaged under ProtectEU'."
+          }
+        },
+        {
+          "id": "c5",
+          "text": "Under the proposal, the EPPO's and OLAF's centralised access to legacy VIES (intra-Community transactions and VAT identification numbers), the SURVEILLANCE system and CESOP would apply from 1 September 2026.",
+          "source_id": "com-2025-685",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+          "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+          "source_date": "2025-11-14",
+          "quote": "(a) From 1 September 2026 until 30 June 2032, the information referred to in Article 17(1), points (a), (b) and (c) ... (b) From 1 September 2026, the information referred to in Article 17(1), points (e) and (f) ... (c) From 1 September 2026, the information referred to in Article 24b(3)",
+          "locator": "COM(2025) 685 final, new Article 49a(1)(a)-(c) (EPPO) and Article 49b(1)(a)-(c) (OLAF); Article 2 'Article 1, points (1), (2), (4) and (5) shall apply from 1 September 2026'",
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim from Articles 49a(1)/49b(1) and Article 2. This is the Commission's PROPOSED application date in a not-yet-adopted CNS file; not enacted law. Legacy-VIES access window runs 1 Sep 2026 until 30 Jun 2032; SURVEILLANCE and CESOP from 1 Sep 2026 with no stated end."
+          }
+        },
+        {
+          "id": "c6",
+          "text": "Under the proposal, the EPPO's and OLAF's access to the central VIES (which replaces the legacy VIES) would apply from 1 July 2030, when the central VIES is planned to start full-scale operations.",
+          "source_id": "com-2025-685",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+          "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+          "source_date": "2025-11-14",
+          "quote": "Legal provisions are adapted as of 1 July 2030 to accommodate for the central VIES, which will start operations at that moment and will replace the legacy VIES.",
+          "locator": "COM(2025) 685 final, Explanatory Memorandum; new Article 49a(1)(d)/49b(1)(d) 'From 1 July 2030, the information referred to in Article 24g(2)'; Article 2 'Article 1, point (3), shall apply from 1 July 2030'",
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim. PROPOSED date (CNS file, not adopted). The financial statement adds: 'The full-scale operations are planned after July 2030, when the central VIES system will become available.' This is access to central VIES, NOT publication of 'specs'."
+          }
+        },
+        {
+          "id": "c7",
+          "text": "Under the proposal, the EPPO's and OLAF's access to legacy-VIES information (Article 17(1)(a)-(c)) would end on 30 June 2032.",
+          "source_id": "com-2025-685",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+          "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+          "source_date": "2025-11-14",
+          "quote": "From 1 September 2026 until 30 June 2032, the information referred to in Article 17(1), points (a), (b) and (c), of this Regulation",
+          "locator": "COM(2025) 685 final, new Article 49a(1)(a) (EPPO) and Article 49b(1)(a) (OLAF)",
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim. 30 June 2032 is the PROPOSED END of the legacy-VIES access window (legacy VIES replaced by central VIES from 1 Jul 2030). It is NOT a 'full VIES/CESOP access' go-live; CESOP access is proposed from 1 Sep 2026."
+          }
+        },
+        {
+          "id": "c8",
+          "text": "On 30 April 2026 the ECOFIN Council agreed its position on the reform, largely maintaining the objectives and approach of the Commission proposal with some precisions.",
+          "source_id": "dgtaxud-council-position-2026-05-05",
+          "source_url": "https://taxation-customs.ec.europa.eu/news/member-states-move-ahead-commission-proposal-reinforce-data-sharing-fight-against-cross-border-tax-2026-05-05_en",
+          "source_title": "Member States move ahead with Commission proposal to reinforce data sharing in fight against cross-border tax fraud",
+          "source_date": "2026-05-05",
+          "quote": "Member States meeting at the ECOFIN Council agreed their position on the reform, largely maintaining the objectives and approach of the Commission proposal with some precisions.",
+          "locator": "DG TAXUD news, 5 May 2026",
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim from the DG TAXUD news page (primary). NOTE 'with some precisions': as a CNS file the Council can alter the proposed application dates; the 1 Sep 2026 / 1 Jul 2030 / 30 Jun 2032 dates are the Commission's PROPOSED dates and may not be the final enacted dates. Whether the Council text retained them verbatim was not confirmed from a consolidated Council document."
+          }
+        },
+        {
+          "id": "c9",
+          "text": "The Commission announced the proposal in its Daily News of 14 November 2025, describing it as providing a legal basis for the exchange of information and access to VAT data to combat fraud against the Union's financial interests.",
+          "source_id": "mex-25-2691",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2691",
+          "source_title": "Daily News 14 / 11 / 2025 — Commission proposes strengthened cooperation to combat tax fraud",
+          "source_date": "2025-11-14",
+          "quote": "Today, the European Commission proposed an amendment to strengthen cooperation between the European Public Prosecutor's Office ('EPPO'), the European Anti-Fraud Office ('OLAF'), and Member States. The proposal provides a legal basis for the exchange of information and access to VAT data, enhancing the EU's ability to combat fraud against the financial interests of the Union.",
+          "locator": "MEX/25/2691 print PDF, section 'Commission proposes strengthened cooperation to combat tax fraud'",
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim from the presscorner print/API PDF (detail page is a JS app). Confirms the official Commission announcement and dating of the proposal."
+          }
+        },
+        {
+          "id": "c10",
+          "text": "The proposal does not grant Europol or Eurojust access to VIES or CESOP; it concerns only the EPPO and OLAF, and mentions Europol only as a possible future enhancement of cooperation with Eurofisc under ProtectEU.",
+          "source_id": "com-2025-685",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0685",
+          "source_title": "Proposal for a Council Regulation amending Regulation (EU) No 904/2010 as regards the access of the European Public Prosecutor's Office (EPPO) and the European Anti-Fraud Office (OLAF) to value added tax information at Union level",
+          "source_date": "2025-11-14",
+          "quote": "It is coherent with the possibility of a future enhancement of cooperation between Europol and Eurofisc in the framework of the comprehensive assessment of Council Regulation (EU) No 904/2010 and in the framework of the overhaul of Europol's mandate, as envisaged under ProtectEU.",
+          "locator": "COM(2025) 685 final, Explanatory Memorandum §1 (Consistency with ProtectEU)",
+          "verification": {
+            "status": "verified",
+            "checked_by": "R-EPPO",
+            "checked_date": "2026-06-25",
+            "note": "Verbatim. Confirms the file's scope is EPPO + OLAF only; Europol involvement is forward-looking and not part of this proposal. No tabled file gives Europol/Eurojust VIES/CESOP access."
+          }
+        }
+      ]
+    }
+  ]
+}

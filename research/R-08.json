@@ -1,0 +1,455 @@
+{
+  "sources": [
+    {
+      "id": "com-2025-148",
+      "title": "Communication on ProtectEU: a European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 148 final",
+      "date": "2025-04-01",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Anchor strategy. Forward-looking 'the Commission will...' language; announcements treated as separate claims from deliveries. Full text HTML: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0148"
+    },
+    {
+      "id": "com-2026-11",
+      "title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2)",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 11 final",
+      "date": "2026-01-20",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026PC0011",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Title confirmed verbatim from EUR-Lex CELEX 52026PC0011. This is the ProtectEU 'review and revise the Cybersecurity Act' deliverable. Repeals Reg (EU) 2019/881."
+    },
+    {
+      "id": "com-2026-13",
+      "title": "Proposal for a Directive of the European Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the Cybersecurity Act",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 13 final",
+      "date": "2026-01-20",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026PC0013",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "NIS2 (Directive (EU) 2022/2555) amendment accompanying the Cybersecurity Act 2. Title confirmed verbatim from EUR-Lex CELEX 52026PC0013."
+    },
+    {
+      "id": "ip-26-105",
+      "title": "Commission strengthens EU cybersecurity resilience and capabilities",
+      "issuer": "European Commission",
+      "type": "press-release",
+      "ref_number": "IP/26/105",
+      "date": "2026-01-20",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_105",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_105/IP_26_105_EN.pdf",
+      "is_primary": true,
+      "note": "Presscorner detail page is a JS app. Print/API PDF returned undecodable binary to fetch helper. Substance corroborated from DG CNECT mirror digital-strategy.ec.europa.eu. IP number confirmed from presscorner URL and package factsheet."
+    },
+    {
+      "id": "dg-cnect-cybersecurity-package-2026",
+      "title": "Commission strengthens EU cybersecurity resilience and capabilities",
+      "issuer": "European Commission (DG CNECT, Shaping Europe's digital future)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2026-01-20",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-strengthens-eu-cybersecurity-resilience-and-capabilities",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Official DG CNECT mirror of the cybersecurity package announcement. Used to corroborate IP/26/105 substance since the presscorner print PDF would not decode."
+    },
+    {
+      "id": "dg-cnect-cybersecurity-package-qanda-2026",
+      "title": "Cybersecurity Package - Questions & Answers",
+      "issuer": "European Commission (DG CNECT, Shaping Europe's digital future)",
+      "type": "qanda",
+      "ref_number": null,
+      "date": "2026-01-20",
+      "url": "https://digital-strategy.ec.europa.eu/en/faqs/cybersecurity-package-questions-answers",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Q&A for the 20 Jan 2026 cybersecurity package. Contains the cloud-security framing: Cybersecurity Act complemented by CADA fills cloud sovereignty/non-technical-risk gaps; EUCS scheme work expected to resume."
+    },
+    {
+      "id": "com-2026-112",
+      "title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions - EU Ports Strategy",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 112 final",
+      "date": "2026-03-04",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0112",
+      "archive_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52026DC0112",
+      "is_primary": true,
+      "note": "EU Ports Strategy Communication. COM number and title confirmed verbatim from EUR-Lex CELEX 52026DC0112. Accompanied by SWD(2026) 81. The ProtectEU 'propose an EU Ports Strategy' deliverable."
+    },
+    {
+      "id": "dg-move-ports-strategy-2026",
+      "title": "Commission unveils EU Ports Strategy to strengthen competitiveness, security and sustainability of European ports",
+      "issuer": "European Commission (DG MOVE, Mobility and Transport)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2026-03-04",
+      "url": "https://transport.ec.europa.eu/news-events/news/commission-unveils-eu-ports-strategy-strengthen-competitiveness-security-and-sustainability-european-2026-03-04_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG MOVE news page for the 4 Mar 2026 launch. No IP/ reference number surfaced for this launch."
+    },
+    {
+      "id": "dg-defis-defence-procurement-simplification-2025",
+      "title": "Simplifying EU rules for defence and sensitive security procurement",
+      "issuer": "European Commission (DG DEFIS, Defence Industry and Space)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-11-25",
+      "url": "https://defence-industry-space.ec.europa.eu/simplifying-eu-rules-defence-and-sensitive-security-procurement-2025-11-25_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Announces the call for evidence + public consultation launched 24 Nov 2025 on Have-Your-Say (open until 16 Feb 2026) to feed the impact assessment for revising Directive 2009/81/EC. In-preparation status for the defence/security procurement revision."
+    },
+    {
+      "id": "dg-home-brunner-fraud-summit-2026",
+      "title": "Commissioner Brunner at the 2nd Global Fraud Summit in Vienna",
+      "issuer": "European Commission (DG HOME, Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2026-03-16",
+      "url": "https://home-affairs.ec.europa.eu/news/commissioner-brunner-2nd-global-fraud-summit-vienna-2026-03-16_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG HOME news: Commissioner Brunner announced the Commission will present an EU action plan against digital fraud 'before summer' (2026). Supports in-preparation status for the Action Plan on Online Fraud."
+    },
+    {
+      "id": "hys-16313-online-fraud-action-plan",
+      "title": "Fighting online fraud - action plan",
+      "issuer": "European Commission",
+      "type": "have-your-say",
+      "ref_number": "16313",
+      "date": "2026-01-01",
+      "date_precision": "year",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16313-Fighting-online-fraud-action-plan_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Have-Your-Say initiative for the online fraud action plan. Page is a JS app and did not render verbatim; initiative ID 16313 confirmed from URL path. Exact opening date/quarter not pinned (date_precision year, placeholder)."
+    },
+    {
+      "id": "com-2026-502",
+      "title": "Proposal for a Regulation of the European Parliament and of the Council establishing a framework of measures for strengthening Europe's cloud and AI ecosystem (Cloud and AI Development Act)",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 502 final",
+      "date": "2026-06-03",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0502",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Cloud and AI Development Act (CADA). Title/COM confirmed verbatim from EUR-Lex CELEX 52026PC0502. Context only for the ProtectEU 'cybersecure use of cloud services' item: addresses cloud/AI capacity, dependencies and a sovereignty framework, NOT a discrete named cybersecurity-of-cloud measure."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "cybersecurity-act-revision",
+      "name": "Cybersecurity Act review and revision (Cybersecurity Act 2)",
+      "short_name": "Cybersecurity Act 2",
+      "ref_type": "com",
+      "ref_number": "COM(2026) 11 final",
+      "ref_status": "confirmed",
+      "date": "2026-01-20",
+      "target_year": 2025,
+      "status": "published",
+      "theme": "resilience-hybrid-cyber",
+      "summary": "ProtectEU announced a review and revision of the Cybersecurity Act in 2025; the Commission delivered it on 20 January 2026 as a Regulation repealing Regulation (EU) 2019/881 (the 'Cybersecurity Act 2'), reinforcing ENISA, simplifying certification and adding an ICT supply-chain security framework, accompanied by a NIS2 amendment directive.",
+      "related": ["protecteu-strategy", "cloud-cybersecure-measures"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "In ProtectEU (April 2025) the Commission announced it would review and revise the Cybersecurity Act in 2025.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "review and revise the Cybersecurity Act in 2025",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim clause confirmed via EUR-Lex full-text fetch of CELEX 52025DC0148. Add precise section/page locator from the HTML full text when re-checking."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "On 20 January 2026 the Commission proposed a revised Cybersecurity Act: a Regulation on ENISA, the European cybersecurity certification framework and ICT supply chain security, repealing Regulation (EU) 2019/881.",
+          "source_id": "com-2026-11",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026PC0011",
+          "source_title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2)",
+          "source_date": "2026-01-20",
+          "quote": null,
+          "locator": "COM(2026) 11 final, cover page (Strasbourg, 20.1.2026); title verbatim from EUR-Lex CELEX 52026PC0011",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "COM number, title and date confirmed from EUR-Lex CELEX 52026PC0011. Delivery is one year after the strategy's '2025' target."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "The 20 January 2026 cybersecurity package also includes a proposal for a Directive amending the NIS 2 Directive (Directive (EU) 2022/2555) for simplification measures and alignment with the Cybersecurity Act.",
+          "source_id": "com-2026-13",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026PC0013",
+          "source_title": "Proposal for a Directive of the European Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the Cybersecurity Act",
+          "source_date": "2026-01-20",
+          "quote": null,
+          "locator": "COM(2026) 13 final, cover page (Strasbourg, 20.1.2026); title verbatim from EUR-Lex CELEX 52026PC0013",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "COM number, title and date confirmed from EUR-Lex CELEX 52026PC0013."
+          }
+        },
+        {
+          "id": "c4",
+          "text": "The Commission presented the cybersecurity package on 20 January 2026 under the title 'Commission strengthens EU cybersecurity resilience and capabilities' (IP/26/105).",
+          "source_id": "ip-26-105",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_105",
+          "source_title": "Commission strengthens EU cybersecurity resilience and capabilities",
+          "source_date": "2026-01-20",
+          "quote": "Commission strengthens EU cybersecurity resilience and capabilities",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Presscorner detail page is a JS app; print/API PDF returned undecodable binary. Title corroborated from DG CNECT mirror (source dg-cnect-cybersecurity-package-2026). Re-fetch the print PDF with a binary-capable tool for a verbatim IP/26/105 quote before marking verified."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloud-cybersecure-measures",
+      "name": "Measures for the cybersecure use of cloud services",
+      "short_name": "Cybersecure cloud measures",
+      "ref_type": "none",
+      "ref_number": null,
+      "ref_status": "unverified",
+      "date": null,
+      "target_year": null,
+      "status": "announced",
+      "theme": "resilience-hybrid-cyber",
+      "summary": "ProtectEU announced that the Commission would develop measures to ensure the cybersecure use of cloud services. No discrete named measure has been delivered; the area is being addressed indirectly via the revised Cybersecurity Act and the Cloud and AI Development Act.",
+      "related": ["protecteu-strategy", "cybersecurity-act-revision"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "In ProtectEU (April 2025) the Commission announced it would develop measures to ensure the cybersecure use of cloud services.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "develop measures to ensure cybersecure use of Cloud services",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim clause confirmed via EUR-Lex full-text fetch of CELEX 52025DC0148. Add precise section/page locator when re-checking. No discrete delivery to assert; Cybersecurity Act 2 and CADA only partially address this area."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eu-ports-strategy",
+      "name": "EU Ports Strategy",
+      "short_name": "EU Ports Strategy",
+      "ref_type": "com",
+      "ref_number": "COM(2026) 112 final",
+      "ref_status": "confirmed",
+      "date": "2026-03-04",
+      "target_year": 2025,
+      "status": "published",
+      "theme": "resilience-hybrid-cyber",
+      "summary": "ProtectEU announced an EU Ports Strategy for 2025; the Commission adopted it on 4 March 2026 as a Communication (COM(2026) 112 final) to strengthen the competitiveness, resilience, security and sustainability of Europe's ports.",
+      "related": ["protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "In ProtectEU (April 2025) the Commission announced it would propose an EU Ports Strategy in 2025.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "propose an EU Ports Strategy in 2025",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim clause confirmed via EUR-Lex full-text fetch of CELEX 52025DC0148. Add precise section/page locator when re-checking."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "On 4 March 2026 the Commission adopted the EU Ports Strategy, a Communication to strengthen the competitiveness, resilience, security and sustainability of Europe's ports.",
+          "source_id": "com-2026-112",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026DC0112",
+          "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions - EU Ports Strategy",
+          "source_date": "2026-03-04",
+          "quote": null,
+          "locator": "COM(2026) 112 final, cover page (Brussels, 4.3.2026); title and COM number verbatim from EUR-Lex CELEX 52026DC0112",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "COM number, title and date confirmed from EUR-Lex CELEX 52026DC0112. Delivery is one year after the strategy's '2025' target. Accompanied by SWD(2026) 81."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "DG MOVE described the EU Ports Strategy as 'a comprehensive framework to step up the competitiveness, resilience, security and sustainability of Europe's ports.'",
+          "source_id": "dg-move-ports-strategy-2026",
+          "source_url": "https://transport.ec.europa.eu/news-events/news/commission-unveils-eu-ports-strategy-strengthen-competitiveness-security-and-sustainability-european-2026-03-04_en",
+          "source_title": "Commission unveils EU Ports Strategy to strengthen competitiveness, security and sustainability of European ports",
+          "source_date": "2026-03-04",
+          "quote": "a comprehensive framework to step up the competitiveness, resilience, security and sustainability of Europe's ports",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote from DG MOVE news page first paragraph. Primary DG mirror."
+          }
+        }
+      ]
+    },
+    {
+      "id": "defence-security-procurement-revision",
+      "name": "Revision of EU procurement rules for defence and security",
+      "short_name": "Defence/security procurement revision",
+      "ref_type": "none",
+      "ref_number": null,
+      "ref_status": "pending",
+      "date": null,
+      "target_year": 2026,
+      "status": "in-preparation",
+      "theme": "resilience-hybrid-cyber",
+      "summary": "ProtectEU announced a revision of EU procurement rules for defence and security in 2026. The Commission launched a call for evidence and public consultation on 24 November 2025 (open until 16 February 2026) to feed the impact assessment for revising Directive 2009/81/EC.",
+      "related": ["protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "In ProtectEU (April 2025) the Commission announced it would revise EU procurement rules for defence and security in 2026.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "revise EU procurement rules for defence and security in 2026",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim clause confirmed via EUR-Lex full-text fetch of CELEX 52025DC0148. Add precise section/page locator when re-checking."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "On 24 November 2025 the Commission launched a call for evidence and public consultation (open until 16 February 2026) to feed the impact assessment for revising the Defence and Sensitive Security Procurement Directive (Directive 2009/81/EC).",
+          "source_id": "dg-defis-defence-procurement-simplification-2025",
+          "source_url": "https://defence-industry-space.ec.europa.eu/simplifying-eu-rules-defence-and-sensitive-security-procurement-2025-11-25_en",
+          "source_title": "Simplifying EU rules for defence and sensitive security procurement",
+          "source_date": "2025-11-25",
+          "quote": null,
+          "locator": "DG DEFIS news page (published 25 Nov 2025); consultation launch 24 Nov 2025, open until 16 Feb 2026; targets Directive 2009/81/EC",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Dates and Directive 2009/81 reference from DG DEFIS news page. No COM number for the revision proposal exists yet; status in-preparation. The 2026 strategy target aligns with the planned 2026 revision."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cbrn-preparedness-response-action-plan",
+      "name": "New CBRN Preparedness and Response Action Plan",
+      "short_name": "CBRN Action Plan",
+      "ref_type": "none",
+      "ref_number": null,
+      "ref_status": "unverified",
+      "date": null,
+      "target_year": 2026,
+      "status": "announced",
+      "theme": "resilience-hybrid-cyber",
+      "summary": "ProtectEU announced that the Commission would present a new CBRN Preparedness and Response Action Plan in 2026. No standalone CBRN Action Plan document has been found as of June 2026.",
+      "related": ["protecteu-strategy", "counter-terrorism-agenda-2026"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "In ProtectEU (April 2025) the Commission announced it would present a new CBRN Preparedness and Response Action Plan in 2026.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "present a new CBRN Preparedness and Response Action Plan in 2026",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim clause confirmed via EUR-Lex full-text fetch of CELEX 52025DC0148. Add precise section/page locator when re-checking. No standalone CBRN Action Plan document located as of 2026-06-24; CBRN content also appears embedded in the Counter-terrorism Agenda COM(2026) 101 (R-05 dossier)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "online-fraud-action-plan",
+      "name": "Action Plan on Online Fraud",
+      "short_name": "Online Fraud Action Plan",
+      "ref_type": "none",
+      "ref_number": null,
+      "ref_status": "pending",
+      "date": null,
+      "target_year": 2026,
+      "status": "in-preparation",
+      "theme": "resilience-hybrid-cyber",
+      "summary": "ProtectEU announced that anti-online-fraud efforts would be formalised in an Action Plan on Online Fraud. A Have-Your-Say initiative (16313) is open, and in March 2026 the Commission announced it would present an EU action plan against digital fraud before summer 2026.",
+      "related": ["protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "In ProtectEU (April 2025) the Commission announced that its anti-online-fraud efforts would be formalised in an Action Plan on Online Fraud.",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "These efforts will be formalised in an Action Plan on Online Fraud.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Verbatim sentence confirmed via EUR-Lex full-text fetch of CELEX 52025DC0148. Add precise section/page locator when re-checking."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "On 16 March 2026 the Commission announced it would present an EU action plan against digital fraud before summer.",
+          "source_id": "dg-home-brunner-fraud-summit-2026",
+          "source_url": "https://home-affairs.ec.europa.eu/news/commissioner-brunner-2nd-global-fraud-summit-vienna-2026-03-16_en",
+          "source_title": "Commissioner Brunner at the 2nd Global Fraud Summit in Vienna",
+          "source_date": "2026-03-16",
+          "quote": "Commissioner Brunner announced that the Commission will present an EU action plan against digital fraud before summer.",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote from DG HOME news page. Note wording difference: strategy says 'Action Plan on Online Fraud'; March 2026 announcement says 'digital fraud'. Treat as same workstream; delivered document's exact title not yet pinned. Have-Your-Say initiative 16313 corroborates (source hys-16313-online-fraud-action-plan)."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "sources": [
+    {
+      "id": "com-2025-148",
+      "title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2025) 148 final",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Anchor strategy. Cover header verbatim: 'EUROPEAN COMMISSION / Strasbourg, 1.4.2025 / COM(2025) 148 final'. EUR-Lex fetch returned cover/metadata only; full Communication body (incl. any annex with per-deliverable years) not yet extracted. Forward-looking 'the Commission will...' language; treat announcements as separate claims from deliveries."
+    },
+    {
+      "id": "ip-25-920",
+      "title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "press-release",
+      "ref_number": "IP/25/920",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_920/IP_25_920_EN.pdf",
+      "is_primary": true,
+      "note": "Detail page is a JS app. Verbatim text taken from the print/API PDF (archive_url). Dateline 'Strasbourg, 1 April 2025'. Contains the full 'Key objectives and actions' deliverables list under 7 headings."
+    },
+    {
+      "id": "qanda-25-921",
+      "title": "Questions and answers on ProtectEU - a new European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "qanda",
+      "ref_number": "QANDA/25/921",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_25_921",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_25_921/QANDA_25_921_EN.pdf",
+      "is_primary": true,
+      "note": "Detail page is a JS app. Verbatim text taken from the print/API PDF (archive_url). Source of the '85% of criminal investigations' figure and the 2025 age-verification commitment."
+    },
+    {
+      "id": "fs-25-922",
+      "title": "Factsheet: ProtectEU - A new European Internal Security Strategy",
+      "issuer": "European Commission",
+      "type": "factsheet",
+      "ref_number": "FS/25/922",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_25_922",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Confirmed to exist (listed under 'For More Information' in IP/25/920; presscorner detail page resolves). The print/API endpoint .../print/en/fs_25_922/FS_25_922_EN.pdf returned HTTP 404 during R-00 research; verbatim body NOT yet retrieved. Do not base a verified claim on the factsheet until a clean PDF text is captured."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "protecteu-strategy",
+      "name": "ProtectEU: a European Internal Security Strategy",
+      "short_name": "ProtectEU Strategy",
+      "ref_type": "com",
+      "ref_number": "COM(2025) 148 final",
+      "ref_status": "confirmed",
+      "date": "2025-04-01",
+      "target_year": null,
+      "status": "published",
+      "theme": "companion-context",
+      "summary": "On 1 April 2025 the Commission presented ProtectEU, a European Internal Security Strategy (COM(2025) 148 final), setting out a workplan of deliverables and a new internal-security governance for the years ahead. It is the anchor that the rest of this roadmap tracks against.",
+      "related": [
+        "europol-eurojust-package-2026",
+        "lawful-access-roadmap",
+        "counter-terrorism-agenda-2026"
+      ],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 1 April 2025 the European Commission presented ProtectEU, a European Internal Security Strategy, as a Communication (COM(2025) 148 final).",
+          "source_id": "com-2025-148",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0148",
+          "source_title": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions on ProtectEU: a European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": null,
+          "locator": "COM(2025) 148 final, cover page header: 'EUROPEAN COMMISSION / Strasbourg, 1.4.2025 / COM(2025) 148 final / ... on ProtectEU: a European Internal Security Strategy'",
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": null }
+        },
+        {
+          "id": "c2",
+          "text": "The strategy aims to foster a change of culture on internal security, with a whole-of-society approach involving citizens, businesses, researchers and civil society, supported by a new European internal security governance framework.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "The Strategy aims to foster a change of culture on internal security, with a whole of society approach involving citizens, businesses, researchers and civil society.",
+          "locator": null,
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "Verbatim from IP/25/920 print PDF." }
+        },
+        {
+          "id": "c3",
+          "text": "The strategy's key objectives and actions are organised under seven headings: a new European internal security governance; anticipating security threats through new ways of sharing intelligence; more effective tools for law enforcement and stronger JHA agencies; building resilience against hybrid threats; fighting serious and organised crime; combatting terrorism and violent extremism; and the EU as a strong global player on security.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": null,
+          "locator": "IP/25/920 print PDF, section headings under 'Key objectives and actions'",
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "The seven headings appear as bold section titles in the press release; confirm each verbatim from the print PDF." }
+        },
+        {
+          "id": "c4",
+          "text": "ProtectEU complements the Preparedness Union Strategy and the European Defence White Paper and, together with the forthcoming European Democracy Shield, forms a comprehensive framework for a safe, secure and resilient EU.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "The European Internal Security Strategy complements the Preparedness Union Strategy and the European Defence White Paper. Together with the forthcoming European Democracy Shield, they form a comprehensive framework for a safe, secure and resilient EU.",
+          "locator": null,
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "Verbatim from IP/25/920 print PDF. Companion strategies are context, not ProtectEU deliverables (PLAN.md §6.8)." }
+        },
+        {
+          "id": "c5",
+          "text": "The strategy announces a new mandate for Europol to turn it into a truly operational police agency, and the strengthening of Frontex, Eurojust and ENISA with closer cooperation between agencies.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "A new mandate for Europol to turn it into a truly operational police agency to reinforce support to Member States, Strengthening Frontex, Eurojust and ENISA and ensuring close cooperation between agencies",
+          "locator": null,
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "ANNOUNCEMENT claim ('will'), not delivery. Note ENISA is named alongside Europol/Eurojust/Frontex. Verbatim from IP/25/920 print PDF." }
+        },
+        {
+          "id": "c6",
+          "text": "The strategy announces a Roadmap on lawful and effective access to data for law enforcement, a Technology Roadmap on encryption, and an impact assessment with a view to updating the EU's data retention rules.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "A Roadmap on lawful and effective access to data for law enforcement, A Technology Roadmap on encryption, and an impact assessment with a view to updating the EU's data retention rules.",
+          "locator": null,
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "ANNOUNCEMENT claim. The lawful-access Roadmap was later delivered as COM(2025) 349 — that delivery is a separate claim in the data/encryption dossier. Verbatim from IP/25/920 print PDF." }
+        },
+        {
+          "id": "c7",
+          "text": "Under resilience against hybrid threats the strategy announces a new Cybersecurity Act, measures to secure cloud and telecom services, a revision of procurement rules, an EU Ports Strategy, and an Action Plan against chemical, biological, radiological and nuclear (CBRN) threats.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "A new Cybersecurity Act, and new measures to secure cloud and telecom services ... revision of procurement rules ... an EU Ports Strategy ... An Action Plan against chemical, biological, radiological and nuclear (CBRN) threats.",
+          "locator": "IP/25/920 print PDF, 'Building resilience against hybrid threats' section",
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "ANNOUNCEMENT claims, bundled. Quote is condensed across consecutive bullets; check ellipses against the print PDF and split per-item if the fact-check swarm prefers atomic claims." }
+        },
+        {
+          "id": "c8",
+          "text": "Under serious and organised crime the strategy announces a new legal framework on organised crime, a new Strategy and Action Plan on Drugs and Drugs Trafficking, an Action Plan on the Protection of Children against Crime, a strengthened 'Follow the Money' approach, and new legislation against firearms trafficking plus new EU Strategies on Trafficking in Human Beings and on Victims' Rights.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": null,
+          "locator": "IP/25/920 print PDF, 'Fighting serious and organised crime' section (five bullets)",
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "ANNOUNCEMENT claims, bundled. The Drugs Strategy/Action Plan were later delivered as COM(2025) 743 / 744 (separate delivery claims). Split per-item if atomic claims are preferred." }
+        },
+        {
+          "id": "c9",
+          "text": "Under counter-terrorism the strategy announces a new EU Agenda on preventing and countering terrorism and violent extremism, a new toolbox to prevent radicalisation, and a feasibility study for a new EU-wide system to track terrorist financing.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "A new EU Agenda on preventing and countering terrorism and violent extremism, A new toolbox to prevent radicalization, Feasibility study for a new EU-wide system to track terrorist financing.",
+          "locator": null,
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "ANNOUNCEMENT claims. The CT Agenda was later delivered as COM(2026) 101 (separate delivery claim). Verbatim from IP/25/920 print PDF." }
+        },
+        {
+          "id": "c10",
+          "text": "The strategy states that around 85% of criminal investigations rely on lawful access to data, and that its actions are backed by evidence from the EU Serious and Organised Crime Threat Assessment (EU-SOCTA) presented on 18 March 2025.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": "with 85% of criminal investigations relying on digital information, this includes lawful access to data",
+          "locator": "IP/25/920 print PDF, 'More effective tools...' and 'Background' sections",
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "85% figure also stated in QANDA/25/921. EU-SOCTA presented 18 March per the press release 'Background'. Two facts bundled; split if atomic claims preferred." }
+        },
+        {
+          "id": "c11",
+          "text": "The strategy was accompanied at launch by a press release (IP/25/920), a Q&A (QANDA/25/921) and a factsheet (FS/25/922), all dated 1 April 2025.",
+          "source_id": "ip-25-920",
+          "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_920",
+          "source_title": "Commission unveils ProtectEU – a new European Internal Security Strategy",
+          "source_date": "2025-04-01",
+          "quote": null,
+          "locator": "IP/25/920 print PDF footer ref 'IP/25/920' and 'For More Information' list (Factsheet, Questions and answers); QANDA/25/921 print PDF footer ref",
+          "verification": { "status": "unchecked", "checked_by": null, "checked_date": null, "note": "IP and QANDA refs confirmed verbatim from print PDFs. FS/25/922 confirmed via presscorner detail page and the IP 'For More Information' list, but its print/API PDF returned HTTP 404 — factsheet body not yet retrieved." }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "sources": [
+    {
+      "id": "com-2026-101",
+      "title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 101 final",
+      "date": "2026-02-26",
+      "url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG Home document-download mirror of COM(2026) 101 final (22 pp). Cover page reads verbatim 'Brussels, 26.2.2026 / COM(2026) 101 final / ... ProtectEU: Agenda to prevent and counter terrorism'. Text extracted via pdftotext. Assembly swarm should add EUR-Lex CELEX 52026DC0101 canonical URL if live."
+    },
+    {
+      "id": "dghome-ct-agenda-news-2026-02-26",
+      "title": "ProtectEU: Commission presents new counterterrorism agenda",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2026-02-26",
+      "url": "https://home-affairs.ec.europa.eu/news/protecteu-commission-presents-new-counterterrorism-agenda-2026-02-26_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Official DG Home news mirror for the CT agenda. Use for verbatim summary text; cites factsheet FS/26/424."
+    },
+    {
+      "id": "ip-26-423",
+      "title": "Commission proposes new measures to prevent and counter terrorism",
+      "issuer": "European Commission",
+      "type": "press-release",
+      "ref_number": "IP/26/423",
+      "date": "2026-02-26",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_423",
+      "archive_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_423/IP_26_423_EN.pdf",
+      "is_primary": true,
+      "note": "Detail page is a JS app; use the print/API PDF (archive_url) for verbatim. Ref IP/26/423 and factsheet FS/26/424 surfaced on commission.europa.eu news 2026-02-26. NOTE on first fetch the print PDF rendered only a thin summary; full body verbatim NOT yet captured - re-confirm."
+    },
+    {
+      "id": "st-6763-2026",
+      "title": "Cover note: COM(2026) 101 final ProtectEU: Agenda to prevent and counter terrorism",
+      "issuer": "Council of the EU",
+      "type": "council-doc",
+      "ref_number": "ST 6763/2026",
+      "date": "2026-02-27",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-6763-2026-INIT/en/pdf",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Council cover note (internal number 6763/26, Brussels 27 Feb 2026) transmitting COM(2026) 101 final to the Council. 'No. Cion doc.' field = 'COM(2026) 101 final'; Subject field repeats the verbatim title. Corroborates ref/title; receipt date 27 Feb 2026 (one day after the COM)."
+    },
+    {
+      "id": "com-2026-102",
+      "title": "Proposal for a Directive on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260",
+      "issuer": "European Commission",
+      "type": "com-document",
+      "ref_number": "COM(2026) 102 final",
+      "date": "2026-02-26",
+      "url": "https://home-affairs.ec.europa.eu/document/download/a4bd99f2-6ac0-4092-96ab-eb9d59ffdf55_en?filename=Proposal+for+a+directive+to+combat+firearms+trafficking.pdf",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG Home mirror of COM(2026) 102 final, 2026/0059 (COD), Brussels 26.2.2026; accompanying {SWD(2026) 102-103 final} - {SEC(2026) 102 final}. Companion item (firearms theme) tabled same day as COM(2026) 101 and announced in its s.2.4.2. Presscorner leads: IP/26/421, FS/26/422."
+    },
+    {
+      "id": "dghome-firearms-news-2026-02-26",
+      "title": "Commission proposes new rules to combat the trafficking of illicit firearms",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2026-02-26",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-proposes-new-rules-combat-trafficking-illicit-firearms-2026-02-26_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG Home news mirror for the firearms-trafficking Directive proposal. Cites IP/26/421 and FS/26/422. Source of the 3D-printed-blueprints penalty wording (verify against the COM(2026) 102 PDF)."
+    },
+    {
+      "id": "jap-western-balkans-2025",
+      "title": "The new Joint Action Plan on Preventing and Countering of Terrorism and Violent Extremism for the Western Balkans",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-10-30",
+      "url": "https://home-affairs.ec.europa.eu/document/download/3ea6f8be-5967-4fb8-95ad-28d9e9bf11de_en?filename=The+new+Joint+Action+Plan+on+PCTVE+for+the+Western+Balkans.pdf",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "Full text of the signed Joint Action Plan (DG Home document-download). Validity 'will extend until December 2030' (text). Non-binding political action plan, no COM/OJ ref. Builds on the 2018 JAP."
+    },
+    {
+      "id": "dghome-wb-security-news-2025-10-30",
+      "title": "Commission strengthens security cooperation with Western Balkans",
+      "issuer": "European Commission (DG Migration and Home Affairs)",
+      "type": "dg-page",
+      "ref_number": null,
+      "date": "2025-10-30",
+      "url": "https://home-affairs.ec.europa.eu/news/commission-strengthens-security-cooperation-western-balkans-2025-10-30_en",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "DG Home news confirming signature of the JAP on 30 Oct 2025 in Sarajevo by Commissioner Magnus Brunner, in the margins of the EU-Western Balkans Ministerial Forum on JHA."
+    },
+    {
+      "id": "reg-2019-1148-explosives-precursors",
+      "title": "Regulation (EU) 2019/1148 on the marketing and use of explosives precursors",
+      "issuer": "European Parliament and Council of the EU",
+      "type": "oj-act",
+      "ref_number": "Regulation (EU) 2019/1148",
+      "date": "2019-06-20",
+      "url": "https://eur-lex.europa.eu/eli/reg/2019/1148/oj/eng",
+      "archive_url": null,
+      "is_primary": true,
+      "note": "The Regulation that COM(2026) 101 s.2.4.2 (footnote 43) says the Commission 'is reviewing'. Article 21 set an evaluation deadline of 2 Feb 2026; no revision COM proposal tabled as of 2026-06-24."
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "counter-terrorism-agenda-2026",
+      "name": "ProtectEU: Agenda to prevent and counter terrorism",
+      "short_name": "Counter-terrorism Agenda",
+      "ref_type": "com",
+      "ref_number": "COM(2026) 101 final",
+      "ref_status": "confirmed",
+      "date": "2026-02-26",
+      "target_year": null,
+      "status": "published",
+      "theme": "counter-terrorism",
+      "summary": "On 26 February 2026 the Commission presented COM(2026) 101 final, 'ProtectEU: Agenda to prevent and counter terrorism', structured around six pillars; among its priority actions are a prevention toolbox against radicalisation of minors, a possible strengthening of the Terrorist Content Online Regulation, a Schengen Information System 'post-hit procedure', and a new EU Financial Data Retrieval System.",
+      "related": ["protecteu-strategy", "firearms-trafficking-directive-2026", "western-balkans-jap-ct-2025", "lawful-access-roadmap", "europol-eurojust-package-2026"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 26 February 2026 the Commission presented the ProtectEU Agenda to prevent and counter terrorism (COM(2026) 101 final).",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": "Brussels, 26.2.2026 COM(2026) 101 final ... ProtectEU: Agenda to prevent and counter terrorism",
+          "locator": "COM(2026) 101 final, cover page",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Cover-page quote condensed across two lines; verbatim title on the title page is 'ProtectEU: Agenda to prevent and counter terrorism'. Corroborated by Council cover note ST 6763/2026 ('No. Cion doc.: COM(2026) 101 final')."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The Agenda is structured around six pillars: anticipating threats; preventing radicalisation; protecting people online; protecting people in the physical environment; responding to threats and attacks; and cooperating with international partners.",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": null,
+          "locator": "COM(2026) 101 final, section 2 headings 2.1-2.6 (pp. 3-19)",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Pillar titles taken verbatim from the COM section headings. Presscorner/DG Home summaries paraphrase pillars 4 and 6; use the COM headings for the verified wording."
+          }
+        },
+        {
+          "id": "c3",
+          "text": "The Agenda announces that the Commission will conclude the evaluation of the Terrorist Content Online (TCO) Regulation by the end of 2026 and, based on it, explore a further strengthening of the Regulation.",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": "The Commission will conclude the evaluation of the TCO Regulation by the end of 2026. Based on the evaluation, the Commission will explore a further strengthening of the TCO Regulation",
+          "locator": "COM(2026) 101 final, s.2.3.1",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Announcement (forward-looking), not a delivery."
+          }
+        },
+        {
+          "id": "c4",
+          "text": "The Agenda announces a Schengen Information System 'post-hit procedure' to further share hits on terrorism-related alerts with volunteering Member States, to be proposed in the SIS evaluation.",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": "the Commission will propose a way forward on a 'post-hit procedure' to further share hits on terrorism-related alerts with volunteering Member States",
+          "locator": "COM(2026) 101 final, s.2.4.1",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Announcement. Key-actions box repeats: 'Propose a way forward on a post-hit procedure in the SIS evaluation'."
+          }
+        },
+        {
+          "id": "c5",
+          "text": "The Agenda announces a Prevention Toolbox for Minors, including a Parents' Guide, to counter the radicalisation of minors.",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": "Develop a Prevention Toolbox for Minors, including a Parents' Guide to Protecting Young Minds from Radicalisation in the online environment",
+          "locator": "COM(2026) 101 final, s.2.2.1 key-actions box",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Conclusion s.3 lists 'a prevention toolbox to counter the radicalisation of minors' as a priority initiative."
+          }
+        },
+        {
+          "id": "c6",
+          "text": "The Agenda announces an EU-wide system to enable the retrieval of financial data for tracking terrorist financing and organised crime proceeds (an EU Financial Data Retrieval System), with a study to be launched in early 2026 and the system to be established by 2030.",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": "the Commission will launch a study in early 2026 to assess and identify the measures necessary to establish a future new EU-wide system to enable the retrieval of financial data ... This system should be established by 2030",
+          "locator": "COM(2026) 101 final, s.2.5.1",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Announcement only; no instrument tabled."
+          }
+        },
+        {
+          "id": "c7",
+          "text": "The Agenda addresses new technologies including drones (unmanned aircraft systems) and 3D-printed weapons, and announces a legislative proposal to harmonise the criminalisation of firearms trafficking and firearms-related offences in early 2026, including blueprints to manufacture 3D-printed firearms.",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": "The Commission will present a legislative proposal to harmonise the criminalisation of firearms trafficking and other firearms-related offences in early 2026, including the illicit creation, possession and dissemination of blueprints to manufacture 3-D printed firearms",
+          "locator": "COM(2026) 101 final, s.2.4.2",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "This proposal was delivered the same day as COM(2026) 102 (see initiative firearms-trafficking-directive-2026). Drones addressed in s.2.4.3 ('EU Action Plan on drone and counter drone security')."
+          }
+        },
+        {
+          "id": "c8",
+          "text": "The Agenda announces that the Commission is reviewing the EU Regulation on the marketing and use of explosives precursors (Regulation (EU) 2019/1148).",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": "the Commission is reviewing the EU Regulation on explosives precursors",
+          "locator": "COM(2026) 101 final, s.2.4.2 (footnote 43 identifies Regulation (EU) 2019/1148)",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Announcement of a review only; no revision COM proposal tabled as of 2026-06-24. See initiative explosives-precursors-revision."
+          }
+        },
+        {
+          "id": "c9",
+          "text": "The Agenda announces that the Commission will propose revisions of the mandates of Europol and Eurojust to strengthen their roles in the law enforcement and judicial response to terrorism.",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": "Propose revisions of the mandates of Europol and Eurojust, strengthening their roles in law enforcement and judicial response to terrorism",
+          "locator": "COM(2026) 101 final, s.2.5 key-actions box",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Links to the Europol/Eurojust package (IP/26/1420, 24 Jun 2026) tracked separately."
+          }
+        }
+      ]
+    },
+    {
+      "id": "firearms-trafficking-directive-2026",
+      "name": "Directive on combating firearms trafficking and other firearms-related offences",
+      "short_name": "Firearms trafficking Directive",
+      "ref_type": "com",
+      "ref_number": "COM(2026) 102 final",
+      "ref_status": "confirmed",
+      "date": "2026-02-26",
+      "target_year": null,
+      "status": "tabled",
+      "theme": "organised-crime-drugs-firearms",
+      "summary": "On 26 February 2026, alongside the counter-terrorism Agenda, the Commission tabled COM(2026) 102 final, a proposed Directive combating firearms trafficking and other firearms-related offences, covering the illicit creation and dissemination of blueprints for 3D-printed firearms.",
+      "related": ["counter-terrorism-agenda-2026", "protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 26 February 2026 the Commission tabled a proposal for a Directive on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260 (COM(2026) 102 final, 2026/0059 (COD)).",
+          "source_id": "com-2026-102",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/a4bd99f2-6ac0-4092-96ab-eb9d59ffdf55_en?filename=Proposal+for+a+directive+to+combat+firearms+trafficking.pdf",
+          "source_title": "Proposal for a Directive on combating firearms trafficking and other firearms-related offences and amending Directive (EU) 2024/1260",
+          "source_date": "2026-02-26",
+          "quote": "Brussels, 26.2.2026 COM(2026) 102 final 2026/0059 (COD) Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on combating firearms trafficking and other firearms-related offences",
+          "locator": "COM(2026) 102 final, cover page",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Cover page verbatim. Accompanied by {SWD(2026) 102-103 final} - {SEC(2026) 102 final}. Companion item tabled same day as COM(2026) 101 and announced in its s.2.4.2. Presscorner leads IP/26/421, FS/26/422 (verify)."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The proposed Directive covers the illicit creation, acquisition, possession and dissemination of blueprints to manufacture 3D-printed firearms.",
+          "source_id": "dghome-firearms-news-2026-02-26",
+          "source_url": "https://home-affairs.ec.europa.eu/news/commission-proposes-new-rules-combat-trafficking-illicit-firearms-2026-02-26_en",
+          "source_title": "Commission proposes new rules to combat the trafficking of illicit firearms",
+          "source_date": "2026-02-26",
+          "quote": "3D printing of firearms: illicit creation, acquisition, possession and dissemination of blueprints (maximum penalty of at least 2 years)",
+          "locator": null,
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Quote is from the DG Home news mirror; fact-check should confirm the exact wording and penalty against the COM(2026) 102 PDF operative articles before marking verified."
+          }
+        }
+      ]
+    },
+    {
+      "id": "western-balkans-jap-ct-2025",
+      "name": "Joint Action Plan on Preventing and Countering of Terrorism and Violent Extremism for the Western Balkans",
+      "short_name": "Western Balkans CT Joint Action Plan",
+      "ref_type": "none",
+      "ref_number": null,
+      "ref_status": "confirmed",
+      "date": "2025-10-30",
+      "target_year": null,
+      "status": "adopted",
+      "theme": "counter-terrorism",
+      "summary": "On 30 October 2025 the Commission and the Western Balkan partners signed a new Joint Action Plan on Preventing and Countering of Terrorism and Violent Extremism for the Western Balkans, valid until December 2030, building on the 2018 plan.",
+      "related": ["counter-terrorism-agenda-2026", "protecteu-strategy"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "On 30 October 2025 the EU and the Western Balkan partners signed a new Joint Action Plan on Preventing and Countering of Terrorism and Violent Extremism for the Western Balkans.",
+          "source_id": "dghome-wb-security-news-2025-10-30",
+          "source_url": "https://home-affairs.ec.europa.eu/news/commission-strengthens-security-cooperation-western-balkans-2025-10-30_en",
+          "source_title": "Commission strengthens security cooperation with Western Balkans",
+          "source_date": "2025-10-30",
+          "quote": null,
+          "locator": "DG Home news 2025-10-30 (signed in Sarajevo by Commissioner Magnus Brunner in the margins of the EU-Western Balkans Ministerial Forum on JHA)",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Signing date/place/signatory from DG Home news; cross-check exact verbatim wording on the page."
+          }
+        },
+        {
+          "id": "c2",
+          "text": "The Joint Action Plan's validity extends until December 2030 and it builds on the previous Joint Action Plan signed in 2018.",
+          "source_id": "jap-western-balkans-2025",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/3ea6f8be-5967-4fb8-95ad-28d9e9bf11de_en?filename=The+new+Joint+Action+Plan+on+PCTVE+for+the+Western+Balkans.pdf",
+          "source_title": "The new Joint Action Plan on Preventing and Countering of Terrorism and Violent Extremism for the Western Balkans",
+          "source_date": "2025-10-30",
+          "quote": "through the actions foreseen in this plan, whose validity will extend until December 2030",
+          "locator": "Joint Action Plan PDF, p.2",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "'Building on the achievements of the previous Joint Action Plan signed in 2018' also verbatim in the PDF. COM(2026) 101 s.2.6.3 labels it 'for the Western Balkans 2025-2030'. Plan is non-binding (no COM/OJ ref)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "explosives-precursors-revision",
+      "name": "Revision of the Regulation on the marketing and use of explosives precursors",
+      "short_name": "Explosives precursors revision",
+      "ref_type": null,
+      "ref_number": null,
+      "ref_status": "unverified",
+      "date": null,
+      "target_year": 2026,
+      "status": "in-preparation",
+      "theme": "counter-terrorism",
+      "summary": "The Commission announced in the counter-terrorism Agenda that it is reviewing the EU Regulation on the marketing and use of explosives precursors (Regulation (EU) 2019/1148); as of June 2026 no revision proposal has been tabled.",
+      "related": ["counter-terrorism-agenda-2026"],
+      "claims": [
+        {
+          "id": "c1",
+          "text": "The Commission announced that it is reviewing the EU Regulation on the marketing and use of explosives precursors (Regulation (EU) 2019/1148); no revision proposal had been tabled as of June 2026.",
+          "source_id": "com-2026-101",
+          "source_url": "https://home-affairs.ec.europa.eu/document/download/d8cee954-5df6-4566-a520-6d59cfef347e_en?filename=ProtectEU+-+Agenda+to+prevent+and+counter+terrorism.pdf",
+          "source_title": "Communication ProtectEU: Agenda to prevent and counter terrorism",
+          "source_date": "2026-02-26",
+          "quote": "the Commission is reviewing the EU Regulation on explosives precursors",
+          "locator": "COM(2026) 101 final, s.2.4.2 (footnote 43: Regulation (EU) 2019/1148)",
+          "verification": {
+            "status": "unchecked",
+            "checked_by": null,
+            "checked_date": null,
+            "note": "Only a review/announcement is supported. The 'no revision proposal tabled' clause is an absence-of-evidence statement (searched EUR-Lex/presscorner/Have-your-say, 2026-06-24); fact-check should split it from the verifiable review-announcement or mark the absence clause unverified. Reg. 2019/1148 Art.21 evaluation due 2 Feb 2026; call for evidence opened 23 Jul 2024."
+          }
+        }
+      ]
+    }
+  ]
+}
