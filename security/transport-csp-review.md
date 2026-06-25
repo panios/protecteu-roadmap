@@ -1,5 +1,11 @@
 # Transport / HTTP-Header / CSP / Hosting / Supply-Chain Review
 
+> ✅ **RESOLVED — recommendations applied in commit `6f3c2d8` (2026-06-25).** This is the
+> point-in-time review, kept as-is for transparency; report files are not rewritten after
+> remediation. The Content-Security-Policy and referrer-policy `<meta>` tags are live on all
+> pages. Header-only controls that GitHub Pages cannot deliver (e.g. `frame-ancestors`/
+> `X-Frame-Options`) remain documented as residual risk in [`../SECURITY.md`](../SECURITY.md).
+
 **Target:** https://panios.github.io/protecteu-roadmap/
 **Repo:** panios/protecteu-roadmap (branch `main`, source `/`)
 **Date:** 2026-06-25

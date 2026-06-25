@@ -1,5 +1,11 @@
 # Outbound Links Security Review
 
+> ✅ **RESOLVED — all actionable findings fixed in commit `6f3c2d8` (2026-06-25).** This is the
+> point-in-time review, kept as-is for transparency; report files are not rewritten after
+> remediation. The `http://web.archive.org` URLs were upgraded to HTTPS and external links now
+> carry `rel="noopener noreferrer"` plus a site-wide referrer policy. See
+> [`../SECURITY.md`](../SECURITY.md).
+
 **Scope:** Every external URL a visitor of the ProtectEU Roadmap static site can be sent to.
 **Date:** 2026-06-25
 **Reviewer note:** Audit only — no files were edited. Fixes are for the lead.

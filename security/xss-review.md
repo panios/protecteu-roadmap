@@ -1,5 +1,12 @@
 # Client-side XSS / Injection Review — ProtectEU Roadmap
 
+> ✅ **RESOLVED — all actionable findings fixed in commit `6f3c2d8` (2026-06-25).** This is the
+> point-in-time review, kept as-is for transparency; report files are not rewritten after
+> remediation. The live site now applies the recommended fixes (URL-scheme guard on external
+> links that blocks `javascript:`/`data:`, `rel="noopener noreferrer"` + referrer policy, strict
+> Content-Security-Policy, and removal of the `innerHTML` branch). The exploits described below
+> no longer apply. See [`../SECURITY.md`](../SECURITY.md).
+
 **Scope:** DOM-based / reflected / stored XSS and client-side injection on a static
 GitHub Pages site (plain HTML/CSS/vanilla-JS). Sources of untrusted input treated as
 tainted: URL params (`?id`, `?roadmap`, `?data`), URL hash, and **all string fields in
